@@ -1,6 +1,6 @@
-# Retro Deluxe 3DS · 505
+# Retro Deluxe course list
 
-52 racing cups · 208 tracks · 402 selectable racing layouts · 40 battle arenas
+**443 catalog entries** across 52 racing cups and 10 battle cups. The catalog covers 208 tracks, 195 additional versions and 40 battle arenas. One of the additional versions is a download-only archive.
 
 GP, GP2 and GPDX can also appear as ARC. TT = Time Trials only.
 
@@ -295,7 +295,7 @@ GP, GP2 and GPDX can also appear as ARC. TT = Time Trials only.
 ## 42 · Tour Propeller Cup
 
 - Tour New York Minute (Route1) / Tour New York Minute (Route3) / Tour New York Minute (Route2) / Tour New York Minute (Route4) / Tour New York Minute (Optimized (Route 1))
-- Tour Tokyo Blur (Route1) / Tour Tokyo Blur (Route2) / Tour Tokyo Blur (Route3) / Tour Tokyo Blur (Route4) / Tour Tokyo Blur (Dynamic)
+- Tour Tokyo Blur (Route1) / Tour Tokyo Blur (Route2) / Tour Tokyo Blur (Route3) / Tour Tokyo Blur (Route4) / Tour Tokyo Blur (Dynamic) / Tour Tokyo Blur (Legacy Dynamic, download only)
 - Tour Paris Promenade (Route1) / Tour Paris Promenade (Route4) / Tour Paris Promenade (Route2) / Tour Paris Promenade (Route3)
 - Tour London Loop (Route1) / Tour London Loop (Route2) / Tour London Loop (Route3) / Tour London Loop (Dynamic) / Tour London Loop (Optimized (Route 1))
 

@@ -83,9 +83,6 @@ def load_manifest(path):
         if source["kind"] == "retail":
             if not re.fullmatch(r"[A-Za-z0-9_]+\.szs", source["file"]):
                 raise ValueError(f"Invalid disc file for {key}")
-        elif source["kind"] == "local_dx":
-            if key != "dx:191:0" or source["file"] != "191.szs":
-                raise ValueError(f"Invalid Deluxe X source for {key}")
         elif source["kind"] in ("wbz", "direct"):
             if urlsplit(source["url"]).scheme != "https":
                 raise ValueError(f"HTTPS download required for {key}")
@@ -347,10 +344,8 @@ def stage(row, args):
                 base = args.output / ("rd_" + base_key.replace(":", "_") + ".szs")
                 check_course(base, args.by_key[base_key])
                 candidate.write_bytes(lap_variant(base, source["laps"]))
-            elif kind == "local_dx":
-                if args.dx_tracks is None:
-                    raise ValueError("GP DK Jungle (ARC DK Jungle) requires --dx-tracks pointing to your Deluxe X mkwdx/Tracks directory")
-                shutil.copyfile(args.dx_tracks / source["file"], candidate)
+            elif key == "dx:191:0" and args.dx_tracks is not None and (args.dx_tracks / "191.szs").is_file():
+                shutil.copyfile(args.dx_tracks / "191.szs", candidate)
             elif kind == "retail":
                 if args.retail_courses is None:
                     return key, "set --retail-courses to the extracted Race/Course directory", False
@@ -447,7 +442,7 @@ def main():
     parser.add_argument("--include-package-only", action="store_true",
                         help="Also include the two historical Ancient Lake archives")
     parser.add_argument("--retail-courses", type=Path, help="Race/Course from your own Wii disc")
-    parser.add_argument("--dx-tracks", type=Path, help="Local Mario Kart Wii Deluxe X mkwdx/Tracks directory for ARC DK Jungle")
+    parser.add_argument("--dx-tracks", type=Path, help="Optional local Deluxe X Tracks directory to reuse ARC DK Jungle offline")
     parser.add_argument("--autoadd", type=Path, help="Wiimms SZS Tools auto-add directory")
     parser.add_argument("--wszst", default="wszst", help="Wiimms SZS Tool executable")
     parser.add_argument("--jobs", type=int, default=3)

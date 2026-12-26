@@ -164,3 +164,8 @@ outputs/
 /include/mkw/rd_rain_assets.hpp
 /include/mkw/rd_optimized_ink.inc
 /include/mkw/rd_meltdown_ink.inc
+
+# Local build shortcuts and development notes
+/docs/BUILD-FROM-DISC.md
+/docs/CHANGELOG-CARDS.md
+/docs/NOTIFICATION_LED.md

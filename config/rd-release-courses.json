@@ -5,8 +5,8 @@
     "new3ds": 371,
     "course_packages": 421,
     "release_inputs": 445,
-    "playable": 442,
-    "default_inputs": 443
+    "default_inputs": 443,
+    "download_only": 1
   },
   "excluded_from_release": [],
   "courses": [
@@ -5887,8 +5887,14 @@
       "u8_sha256": "7a8efd46aa949a6610d8818daeb43a993478a105d5903b2aae57fbad56eb7b37",
       "members_sha256": "a5b7b426eed1ca5e8700d536fafa7d9a32f976a1051d2cf3e486c68aef784ffe",
       "source": {
-        "kind": "local_dx",
-        "file": "191.szs"
+        "kind": "wbz",
+        "id": 8555,
+        "page": "https://library.mkwiiki.org/track.php?id=8555",
+        "url": "https://library.mkwiiki.org/scripts/download.php?id=8555",
+        "author": "Pointy Pighead Games, FJRoyet",
+        "version": "RC2b",
+        "source_u8_sha1": "4ff26bff4093ce7e4e27d8e6ab0cdabd103c5406",
+        "laps": 5
       }
     },
     {

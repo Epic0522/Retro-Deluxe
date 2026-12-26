@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="tools/release/artwork/logo.png" alt="Mario Kart Retro Deluxe" width="460">
+</p>
+
 # Retro Deluxe
 
 Retro Deluxe brings [Mario Kart Wii 3DS Redux](https://github.com/Epic0522/MarioKartWii-3DS-Redux) to courses from across the Mario Kart series.
@@ -8,7 +12,7 @@ Retro Deluxe brings [Mario Kart Wii 3DS Redux](https://github.com/Epic0522/Mario
 
 ## Features
 
-- **Courses.** 208 tracks with 402 layouts, plus 40 battle arenas. Filter by platform or version.
+- **Courses.** 52 cups, 208 tracks and 40 battle arenas. The [443-entry catalog](docs/COURSES.md) includes alternate layouts and one download-only archive. Filter by platform or version.
 - **Modes.** Grand Prix, Time Trials, solo or team VS, Balloon Battle and Coin Runners. Choose Mirror or 200cc as the extra class.
 - **Free Roam.** Practise with a chosen item or random item boxes.
 - **VS items.** Item Switch, Fever and Meltdown.
@@ -44,7 +48,6 @@ Choose **Off**, **Course** (matching platform only) or **All**. **Display Range*
 
 - Your own US Mario Kart Wii disc image (RMCE01, ISO or WBFS) and your own 3DS `CFL_Res.dat`.
 - The separate `Retro-Deluxe-3DS-Music` folder with the [499 listed audio files](config/rd-music.json).
-- `mkwdx/Tracks/191.szs` from Mario Kart Wii Deluxe X for **GP DK Jungle**, also displayed as **ARC DK Jungle**.
 - Python 3, Node.js, npm, Git, FFmpeg, a host C/C++ compiler, Wiimms SZS Tools, devkitARM, libctru, picasso, tex3ds and 3dsxtool. CIA builds also need makerom and bannertool.
 
 ### Steps
@@ -52,7 +55,7 @@ Choose **Off**, **Course** (matching platform only) or **All**. **Display Range*
 1. [Prepare the workspace and extract the disc](docs/MANUAL-BUILD.md#1-prepare-the-workspace).
 2. [Fetch and verify 443 course inputs](docs/RD-DISTRIBUTION.md). The legacy Tokyo Blur Dynamic archive is download-only.
 3. [Convert resources](docs/MANUAL-BUILD.md#2-convert-resources).
-4. [Pack 442 playable entries](docs/MANUAL-BUILD.md#3-pack-the-sd-resources).
+4. [Pack the SD resources](docs/MANUAL-BUILD.md#3-pack-the-sd-resources).
 5. [Build the 3DSX](docs/MANUAL-BUILD.md#4-compile-the-game).
 6. [Build the CIA](docs/MANUAL-BUILD.md#5-optional-cia) (optional).
 
@@ -148,9 +151,9 @@ Keep game assets, generated files, saves and system resources out of source chan
 
 ### Course authors
 
-[Full credits by course and version](docs/COURSE-CREDITS.md) cover all 402 racing layouts and 40 battle arenas. Thanks to the Mario Kart Wii Deluxe and Retro Rewind teams for their course collections and to the MKWiiki Library and Wiimm for cataloguing the releases.
+[Full credits by course and version](docs/COURSE-CREDITS.md) cover all 403 racing layouts and 40 battle arenas. Thanks to the Mario Kart Wii Deluxe and Retro Rewind teams for their course collections and to the MKWiiki Library and Wiimm for cataloguing the releases.
 
--Frax-, acaruso, AltairYoshi, AndyK, Atlas, BBO214, Bear, Betelrama, Brawlboxgaming, Bri, Bruh de la Boi, bugsy, Cats4Life, ChaosShadow23, Cotni, cpFusion, CrazyManRick, Crile, CyrusTheYoshi, D-Turnip, Darkmario957, DarkyBenji, Demonz, Destiney13131vr, Diego Vapy, DJ Lowgey, Dylanmario, Ermelber, FJRoyet, Flint, Fraz, Fuffina, FunkyDude15, FunkyRacer, Gabriela, Golden RS, Hyruyoshi, Iggy Ze Koopa, ISwearChris, James, Jasperr, Jaunn666, JealCat, JorisMKW, Josei, KaneTheSnowman, KantoEpic, kHacker35000vr, King Boo Gaming, Kozakura, LTC 91, Luca, maczkopeti, MikuMK, Mr. Brian, MrFluffy, MrKoeikoei, MysterE99, Mystora, NiAlBlack, Nintendo, Numerosity, ordartz, Outlaw Runner, Paratroopa3, PlayersPurity, Quajeek99, Questorian, Retrostyle12, Riidefi, Ro, Saiveeon, SamanthaMK, ScyHigh, SeaOfPixels, Seeky, Skipper93653, Slimeserver, Sniki, Squadaloo, SquireTurnbolt, Strobenz, sup3rsmash8, Super-Daisy55, SuperMario64DS, TacoJosh, TailsCraft, the_j_d0c, TheBeefBai, TheGamingBram, Toadette Hack Fan, Tock, Torran, UltraWario, Vanillavaquita, Velo, Waltz, Wexos, xBlue98, xMeap826, Yoshidude4, Zachruff, Zeraora, zilly, ZPL.
+-Frax-, acaruso, AltairYoshi, AndyK, Atlas, BBO214, Bear, Betelrama, Brawlboxgaming, Bri, Bruh de la Boi, bugsy, Cats4Life, ChaosShadow23, Cotni, cpFusion, CrazyManRick, Crile, CyrusTheYoshi, D-Turnip, Darkmario957, DarkyBenji, Demonz, Destiney13131vr, Diego Vapy, DJ Lowgey, Dylanmario, Ermelber, FJRoyet, Flint, Fraz, Fuffina, FunkyDude15, FunkyRacer, Gabriela, Golden RS, Hyruyoshi, Iggy Ze Koopa, ISwearChris, James, Jasperr, Jaunn666, JealCat, JorisMKW, Josei, KaneTheSnowman, KantoEpic, kHacker35000vr, King Boo Gaming, Kozakura, LTC 91, Luca, maczkopeti, MikuMK, Mr. Brian, MrFluffy, MrKoeikoei, MysterE99, Mystora, NiAlBlack, Nintendo, Numerosity, ordartz, Outlaw Runner, Paratroopa3, PlayersPurity, Pointy Pighead Games, Quajeek99, Questorian, Retrostyle12, Riidefi, Ro, Saiveeon, SamanthaMK, ScyHigh, SeaOfPixels, Seeky, Skipper93653, Slimeserver, Sniki, Squadaloo, SquireTurnbolt, Strobenz, sup3rsmash8, Super-Daisy55, SuperMario64DS, TacoJosh, TailsCraft, the_j_d0c, TheBeefBai, TheGamingBram, Toadette Hack Fan, Tock, Torran, UltraWario, Vanillavaquita, Velo, Waltz, Wexos, xBlue98, xMeap826, Yoshidude4, Zachruff, Zeraora, zilly, ZPL.
 
 See [LICENSE](LICENSE), [NOTICE](NOTICE) and [licenses/](licenses/) for
 attribution and licensing, including unresolved original-port and CFL license

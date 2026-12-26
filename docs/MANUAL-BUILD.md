@@ -43,7 +43,7 @@ python3 tools/generate_startline_policy.py
 | Maps and effects | Prepare `build/rd-maps/<content>.json` and its textures, then `build/rd-effects/<content>/course-effects.json` and its banks. Use the map and race effect tools in the resource reference. Run `python3 tools/configure_rd_maps.py` after all maps exist. |
 | Interface | Prepare RD title, labels, cup icons and loading art using the corresponding `cook_rd_*` converters. Assemble preview movies with `tools/assemble_course_previews.py`. Keep movies and audio loose. |
 
-Try a single course before converting the complete set. The legacy Tokyo Blur Dynamic slot keeps save and preview indices stable. It is verified with the other 442 inputs, then skipped during conversion and packing. The current Dynamic version uses `dx:161:5`. Check the per-course receipt under `build/rd-courses/` for missing inputs.
+Try a single course before converting the complete set. The legacy Tokyo Blur Dynamic slot keeps save and preview indices stable. It counts toward the 443 verified inputs but is skipped during conversion and packing. The current Dynamic version uses `dx:161:5`. Check the per-course receipt under `build/rd-courses/` for missing inputs.
 
 ```sh
 python3 tools/cook_retro_deluxe.py --keys dx:11:0 --jobs 1

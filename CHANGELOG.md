@@ -4,7 +4,7 @@ See [features and controls](README.md). The source includes the latest wheel sha
 
 ## RD 505
 
-- Restored ARC DK Jungle to the source build at its original Acorn Cup position. This brings the build to 52 complete racing cups. The older Tokyo Blur Dynamic slot remains reserved.
+- The downloader now prepares the five-lap ARC DK Jungle automatically. The 443-entry catalog includes the legacy Tokyo Blur Dynamic archive for verification only.
 - Added directional air tricks, wall rides and charged jumps under Platform Features. Multiple tricks in one jump give one landing boost.
 - Added Fever and Meltdown VS rules, Auto spectator controls and a finish flag in the item display.
 - Updated wrong-way warnings, lap display, mushroom bounce recovery, Desert Hills fire snakes and local shadow lights.

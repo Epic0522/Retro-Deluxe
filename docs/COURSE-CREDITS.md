@@ -325,6 +325,7 @@ Credits follow the selected Wii course versions, including ports and edits. Name
 | [Tour New York Minute (Route3)](https://ct.wiimm.de/i/14889) | TheGamingBram | `dx:160:3` |
 | [Tour New York Minute (Route4)](https://ct.wiimm.de/i/14890) | TheGamingBram | `dx:160:4` |
 | [Tour New York Minute (Optimized (Route 1))](https://mkwiiki.org/wiki/Tour_New_York_Minute_%28Saiveeon%29) | Saiveeon | `dx:160:5` |
+| [Tour Tokyo Blur (Legacy Dynamic, download only)](https://library.mkwiiki.org/track.php?id=23486) | SamanthaMK, FJRoyet | `dx:161:0` |
 | [Tour Tokyo Blur (Route1)](https://ct.wiimm.de/i/19959) | Bruh de la Boi | `dx:161:1` |
 | [Tour Tokyo Blur (Route2)](https://ct.wiimm.de/i/19960) | Bruh de la Boi | `dx:161:2` |
 | [Tour Tokyo Blur (Route3)](https://ct.wiimm.de/i/19961) | Bruh de la Boi | `dx:161:3` |
@@ -391,7 +392,7 @@ Credits follow the selected Wii course versions, including ports and edits. Name
 | [GP Mario Highway](https://library.mkwiiki.org/track.php?id=24934) | Diego Vapy | `dx:189:0` |
 | [GP Mario Beach (Original)](https://library.mkwiiki.org/track.php?id=17258) | SuperMario64DS, DJ Lowgey, FJRoyet | `dx:190:0` |
 | [GP Mario Beach (7 Laps)](https://library.mkwiiki.org/track.php?id=17258) | SuperMario64DS, DJ Lowgey | `dx:190:1` |
-| GP DK Jungle (ARC DK Jungle) | Mario Kart Wii Deluxe X, local `mkwdx/Tracks/191.szs` | `dx:191:0` |
+| [GP DK Jungle (ARC DK Jungle)](https://library.mkwiiki.org/track.php?id=8555) | Pointy Pighead Games, FJRoyet | `dx:191:0` |
 | [GP Bananan Ruins](https://ct.wiimm.de/i/19304) | Dylanmario | `dx:192:0` |
 | [GP Diamond City](https://ct.wiimm.de/i/10401) | Atlas | `dx:193:0` |
 | [GP Snow Panic](https://library.mkwiiki.org/track.php?id=23038) | Dylanmario | `dx:194:0` |
