@@ -1,0 +1,507 @@
+#!/usr/bin/env python3
+"""Fetch the pinned Retro Deluxe course inputs into a clean local directory."""
+
+import argparse
+import hashlib
+import io
+import json
+import math
+import re
+import shutil
+import struct
+import subprocess
+import sys
+import tempfile
+from concurrent.futures import ThreadPoolExecutor
+from http.client import HTTPException
+from pathlib import Path
+from urllib.parse import urlencode, urlsplit
+from urllib.request import Request, urlopen
+from zipfile import BadZipFile, ZipFile
+
+ROOT = Path(__file__).resolve().parents[1]
+MANIFEST = ROOT / "config/rd-release-courses.json"
+MAX_DOWNLOAD = 128 * 1024 * 1024
+U8_MAGIC = b"U\xaa8-"
+USER_AGENT = "RetroDeluxe-3DS-Course-Fetch/1"
+
+
+def load_manifest(path):
+    manifest = json.loads(path.read_text(encoding="utf-8"))
+    if manifest["schema"] != 1:
+        raise ValueError("Unsupported course manifest schema")
+    rows = manifest["courses"]
+    keys = set()
+    for row in rows:
+        key = row["key"]
+        if not re.fullmatch(r"(dx|bt):[0-9]+:[0-9]+", key) or key in keys:
+            raise ValueError(f"Invalid or duplicate course key: {key}")
+        if (row["role"] == "download-only") != (key == "dx:161:0"):
+            raise ValueError(f"Invalid download-only role for {key}")
+        keys.add(key)
+        if row["role"] not in ("playable", "download-only", "package-only") or not row["name"]:
+            raise ValueError(f"Invalid course role or name for {key}")
+        for field in ("u8_sha256", "members_sha256"):
+            if not re.fullmatch(r"[0-9a-f]{64}", row[field]):
+                raise ValueError(f"Invalid {field} for {key}")
+        source = row["source"]
+        if "laps" in source and (
+                source["kind"] not in ("wbz", "manual_laps")
+                or type(source["laps"]) is not int or not 1 <= source["laps"] <= 9):
+            raise ValueError(f"Invalid lap count for {key}")
+        if "fix_checkpoint_links" in source and (
+                source["kind"] != "wbz" or source["fix_checkpoint_links"] is not True):
+            raise ValueError(f"Invalid checkpoint link fix for {key}")
+        if "speed_factor" in source:
+            speed = source["speed_factor"]
+            if (source["kind"] != "wbz" or type(speed) not in (int, float)
+                    or not math.isfinite(speed) or speed <= 0):
+                raise ValueError(f"Invalid speed factor for {key}")
+        if "move_directory" in source:
+            move = source["move_directory"]
+            if (source["kind"] != "wbz" or not re.fullmatch(r"[0-9a-f]{64}", move["u8_sha256"])
+                    or any(not re.fullmatch(r"[A-Za-z0-9_-]+(?:/[A-Za-z0-9_-]+)*", move[field])
+                           for field in ("from", "to"))):
+                raise ValueError(f"Invalid directory move for {key}")
+        if "restore_retail_itembox" in source and (
+                source["kind"] != "wbz" or "move_directory" in source
+                or not re.fullmatch(r"[0-9a-f]{64}", source["restore_retail_itembox"])):
+            raise ValueError(f"Invalid retail item box restoration for {key}")
+        if "ai_parameters" in source:
+            ai = source["ai_parameters"]
+            if (source["kind"] != "wbz" or "move_directory" in source or "restore_retail_itembox" in source
+                    or urlsplit(ai["action_url"]).scheme != "https"
+                    or any(not re.fullmatch(r"[0-9a-f]{64}", ai[field])
+                           for field in ("u8_sha256", "action_sha256"))
+                    or len(ai["speed"]) != 5
+                    or any(type(value) not in (int, float) or not math.isfinite(value)
+                           for value in ai["speed"])):
+                raise ValueError(f"Invalid AI parameters for {key}")
+        if "zip_range" in source and (source["kind"] != "direct" or "zip_member" not in source
+                                      or source["zip_range"] is not True):
+            raise ValueError(f"Invalid ZIP range setting for {key}")
+        if source["kind"] == "retail":
+            if not re.fullmatch(r"[A-Za-z0-9_]+\.szs", source["file"]):
+                raise ValueError(f"Invalid disc file for {key}")
+        elif source["kind"] == "local_dx":
+            if key != "dx:191:0" or source["file"] != "191.szs":
+                raise ValueError(f"Invalid Deluxe X source for {key}")
+        elif source["kind"] in ("wbz", "direct"):
+            if urlsplit(source["url"]).scheme != "https":
+                raise ValueError(f"HTTPS download required for {key}")
+            if "zip_member" in source and not source["zip_member"].lower().endswith(".szs"):
+                raise ValueError(f"Expected a .szs member for {key}")
+        elif source["kind"] == "manual_laps":
+            if "laps" not in source:
+                raise ValueError(f"Missing manual lap count for {key}")
+        elif source["kind"] != "unresolved":
+            raise ValueError(f"Unknown source kind for {key}: {source['kind']}")
+    for row in rows:
+        source = row["source"]
+        if source["kind"] == "manual_laps" and (
+                source["base_key"] not in keys or source["base_key"] == row["key"]):
+            raise ValueError(f"Invalid base course for {row['key']}")
+    return rows
+
+
+def read_u8(path):
+    with path.open("rb") as stream:
+        data = stream.read(MAX_DOWNLOAD + 1)
+    if len(data) > MAX_DOWNLOAD:
+        raise ValueError("Course archive exceeds the size limit")
+    if data[:4] == b"Yaz0":
+        from gclib.yaz0_yay0 import Yaz0
+
+        if len(data) < 16 or int.from_bytes(data[4:8], "big") > MAX_DOWNLOAD:
+            raise ValueError("Invalid Yaz0 header or decoded size")
+        data = Yaz0.decompress(io.BytesIO(data)).getvalue()
+    if not data.startswith(U8_MAGIC):
+        raise ValueError("Expected a U8 or Yaz0-compressed U8 course archive")
+    return data
+
+
+def u8_members(data):
+    root, fst_size, data_start = struct.unpack_from(">III", data, 4)
+    root_type, _, count = struct.unpack_from(">III", data, root)
+    strings = root + count * 12
+    fst_end = min(root + fst_size, data_start)
+    if (root < 16 or root_type >> 24 != 1
+            or not root + 12 <= strings <= fst_end <= data_start <= len(data)):
+        raise ValueError("Invalid U8 file table")
+    directories = [(b"", count)]
+    files = {}
+
+    for index in range(1, count):
+        while index >= directories[-1][1]:
+            directories.pop()
+        parent, parent_end = directories[-1]
+        info, offset, size = struct.unpack_from(">III", data, root + index * 12)
+        kind, name_start = info >> 24, strings + (info & 0xFFFFFF)
+        name_end = data.index(0, name_start, fst_end)
+        name = data[name_start:name_end]
+        if not name or b"/" in name or b"\\" in name or name == b"..":
+            raise ValueError("Invalid U8 member name")
+        path = parent + b"/" + name if parent else name
+
+        if kind == 1:
+            if not index < size <= count:
+                raise ValueError("Invalid U8 directory range")
+            if name == b".":
+                if index != 1 or parent:
+                    raise ValueError("Unexpected U8 point directory")
+                path = b""
+            # Some older archives record the root end for nested directories.
+            directories.append((path, min(size, parent_end)))
+        elif kind == 0:
+            if name == b"." or path in files or offset < data_start or offset + size > len(data):
+                raise ValueError("Invalid or duplicate U8 file")
+            files[path] = (offset, size)
+        else:
+            raise ValueError("Unknown U8 member type")
+
+    return files
+
+
+def member_sha256(data):
+    """Hash every file path and payload in a U8 archive, independent of packing."""
+    digest = hashlib.sha256()
+    view = memoryview(data)
+    for path, (offset, size) in sorted(u8_members(data).items()):
+        digest.update(struct.pack(">I", len(path)))
+        digest.update(path)
+        digest.update(hashlib.sha256(view[offset:offset + size]).digest())
+    return digest.hexdigest()
+
+
+def check_course(path, row):
+    data = read_u8(path)
+    actual = hashlib.sha256(data).hexdigest()
+    if actual == row["u8_sha256"]:
+        return
+    if member_sha256(data) != row["members_sha256"]:
+        raise ValueError(f"Course contents mismatch (decoded U8 SHA-256 {actual})")
+
+
+def fetch(url, destination, headers=None):
+    request = Request(url, headers={"User-Agent": USER_AGENT, **(headers or {})})
+    for attempt in range(3):
+        try:
+            with urlopen(request, timeout=25) as response, destination.open("wb") as output:
+                if urlsplit(response.geturl()).scheme != "https":
+                    raise ValueError("The download redirected to a non-HTTPS URL")
+                advertised = response.headers.get("Content-Length")
+                if advertised and int(advertised) > MAX_DOWNLOAD:
+                    raise ValueError("Download exceeds the size limit")
+                total = 0
+                while chunk := response.read(128 * 1024):
+                    total += len(chunk)
+                    if total > MAX_DOWNLOAD:
+                        raise ValueError("Download exceeds the size limit")
+                    output.write(chunk)
+                if advertised and total != int(advertised):
+                    raise OSError(f"Incomplete transfer ({total} of {advertised} bytes)")
+            return
+        except (OSError, HTTPException):
+            if attempt == 2:
+                raise
+
+
+def fetch_icedrive_share(url, destination):
+    headers = {"User-Agent": "Mozilla/5.0", "Referer": url, "Origin": "https://icedrive.net"}
+    with urlopen(Request(url, headers=headers), timeout=25) as page:
+        html = page.read(1024 * 1024).decode("utf-8", errors="replace")
+    match = re.search(r"downloadPublicItems\(\['(file-[0-9]+)'\]", html)
+    if not match:
+        raise ValueError("Expected a single public Icedrive file")
+    query = urlencode({"items": match.group(1), "public": 1})
+    api = "https://apis.icedrive.net/v3/webapp/download-multi?" + query
+    with urlopen(Request(api, headers={**headers, "Accept": "application/json"}), timeout=25) as response:
+        metadata = json.loads(response.read(1024 * 1024))
+    links = metadata.get("urls", [])
+    if len(links) != 1:
+        raise ValueError("Unable to resolve the single Icedrive download")
+    download = links[0]["url"]
+    address = urlsplit(download)
+    if address.scheme != "https" or not address.hostname:
+        raise ValueError("The Icedrive download is not an HTTPS URL")
+    fetch(download, destination, headers)
+
+
+class RemoteZip(io.RawIOBase):
+    """Read a public Riivolution ZIP's directory and selected entries over HTTPS."""
+
+    def __init__(self, url):
+        super().__init__()
+        self.url = url
+        self.position = 0
+        self.size = None
+        self.read_range(0, 64)
+
+    def seekable(self):
+        return True
+
+    def tell(self):
+        return self.position
+
+    def seek(self, offset, whence=io.SEEK_SET):
+        if whence == io.SEEK_CUR:
+            offset += self.position
+        elif whence == io.SEEK_END:
+            offset += self.size
+        elif whence != io.SEEK_SET:
+            raise ValueError("Invalid seek mode")
+        if offset < 0:
+            raise OSError("Invalid ZIP offset")
+        self.position = offset
+        return offset
+
+    def read(self, size=-1):
+        remaining = max(0, self.size - self.position)
+        size = remaining if size < 0 else min(size, remaining)
+        if size == 0:
+            return b""
+        data = self.read_range(self.position, size)
+        self.position += size
+        return data
+
+    def read_range(self, start, size):
+        if size > MAX_DOWNLOAD:
+            raise ValueError("ZIP range exceeds the size limit")
+        byte_range = f"{start}-{start + size - 1}"
+        request = Request(self.url, headers={"User-Agent": USER_AGENT, "Range": "bytes=" + byte_range})
+        for attempt in range(3):
+            try:
+                with urlopen(request, timeout=25) as response:
+                    if urlsplit(response.geturl()).scheme != "https":
+                        raise ValueError("The download redirected to a non-HTTPS URL")
+                    advertised = response.headers.get("Content-Range", "")
+                    match = re.fullmatch(f"bytes {byte_range}/([0-9]+)", advertised)
+                    if response.status != 206 or not match:
+                        raise ValueError("The ZIP server did not return the requested byte range")
+                    total = int(match[1])
+                    if total < start + size or self.size not in (None, total):
+                        raise ValueError("The size of the remote ZIP changed during the download")
+                    data = response.read(size + 1)
+                    if len(data) != size:
+                        raise OSError("Incomplete ZIP byte range")
+                    self.size = total
+                    return data
+            except (OSError, HTTPException):
+                if attempt == 2:
+                    raise
+
+
+def extract_zip_member(archive, member_name, candidate):
+    member = archive.getinfo(member_name)
+    if member.is_dir() or max(member.file_size, member.compress_size) > MAX_DOWNLOAD:
+        raise ValueError("Invalid course size in ZIP")
+    with archive.open(member) as content, candidate.open("wb") as output:
+        shutil.copyfileobj(content, output)
+
+
+def fetch_wbz(url, wbz):
+    fetch(url, wbz)
+    with wbz.open("rb") as stream:
+        if len(header := stream.read(16)) < 16 or header[:4] != b"WBZa":
+            raise ValueError("Download was not a WBZ archive")
+
+
+def lap_variant(base, laps):
+    """Edit only STGI's lap byte. The caller verifies the entire resulting U8."""
+    raw = read_u8(base)
+    start, size = u8_members(raw)[b"course.kmp"]
+    data = bytearray(raw)
+    kmp = memoryview(data)[start:start + size]
+    if kmp[:4] != b"RKMD":
+        raise ValueError("Invalid course.kmp")
+    sections, header = struct.unpack_from(">HH", kmp, 8)
+    if not 16 + 4 * sections <= header <= size:
+        raise ValueError("Invalid KMP section table")
+    for i in range(sections):
+        offset = header + struct.unpack_from(">I", kmp, 16 + 4 * i)[0]
+        if kmp[offset:offset + 4] == b"STGI" and offset + 9 <= size:
+            kmp[offset + 8] = laps
+            return data
+    raise ValueError("Missing STGI lap setting")
+
+
+def stage(row, args):
+    key = row["key"]
+    source = row["source"]
+    kind = source["kind"]
+    destination = args.output / ("rd_" + key.replace(":", "_") + ".szs")
+    try:
+        if destination.exists():
+            check_course(destination, row)
+            return key, "verified existing file", True
+        if args.verify_only:
+            return key, "missing", False
+        if kind == "unresolved":
+            return key, "public source still needs an exact match", False
+
+        with tempfile.TemporaryDirectory(prefix=".course-", dir=args.output) as temp:
+            work = Path(temp)
+            candidate = work / "course.szs"
+            if kind == "manual_laps":
+                base_key = source["base_key"]
+                base = args.output / ("rd_" + base_key.replace(":", "_") + ".szs")
+                check_course(base, args.by_key[base_key])
+                candidate.write_bytes(lap_variant(base, source["laps"]))
+            elif kind == "local_dx":
+                if args.dx_tracks is None:
+                    raise ValueError("GP DK Jungle (ARC DK Jungle) requires --dx-tracks pointing to your Deluxe X mkwdx/Tracks directory")
+                shutil.copyfile(args.dx_tracks / source["file"], candidate)
+            elif kind == "retail":
+                if args.retail_courses is None:
+                    return key, "set --retail-courses to the extracted Race/Course directory", False
+                shutil.copyfile(args.retail_courses / source["file"], candidate)
+            elif kind == "wbz":
+                if args.autoadd is None or not args.autoadd.is_dir():
+                    return key, "set --autoadd to the Wiimms SZS Tools auto-add directory", False
+                decoder = shutil.which(args.wszst)
+                if decoder is None:
+                    return key, "wszst is required to decode WBZ files", False
+                wbz = work / "course.wbz"
+                fetch_wbz(source["url"], wbz)
+                decompress = [
+                    str(Path(decoder).resolve()), "decompress", "--u8",
+                    "--autoadd-path", str(args.autoadd.resolve()),
+                ]
+                command = [*decompress, "--dest", candidate.name]
+                kmp_options = []
+                if "laps" in source:
+                    kmp_options.append(f"{source['laps']}LAPS")
+                if source.get("fix_checkpoint_links"):
+                    kmp_options.append("FIX-CKPH")
+                if kmp_options:
+                    command.extend(["--kmp", ",".join([*kmp_options, "INPLACE"])])
+                if "speed_factor" in source:
+                    command.extend(["--speed-mod", str(source["speed_factor"])])
+                subprocess.run(command + [wbz.name], cwd=work, check=True, capture_output=True,
+                               text=True, timeout=120)
+                move = source.get("move_directory")
+                retail_itembox = source.get("restore_retail_itembox")
+                ai = source.get("ai_parameters")
+                patch = move or ai
+                base_hash = patch["u8_sha256"] if patch else retail_itembox
+                if base_hash:
+                    if hashlib.sha256(read_u8(candidate)).hexdigest() != base_hash:
+                        raise ValueError("Decoded WBZ differs from the pinned patch input")
+                    extracted = work / "content"
+                    tool = command[0]
+                    subprocess.run([tool, "extract", "--dest", extracted.name, candidate.name],
+                                   cwd=work, check=True, capture_output=True, text=True, timeout=120)
+                    if move:
+                        (extracted / move["from"]).rename(extracted / move["to"])
+                    elif retail_itembox:
+                        shutil.copyfile(args.autoadd / "itembox.brres", extracted / "itembox.brres")
+                    else:
+                        donor = work / "ai-action.wbz"
+                        donor_u8 = work / "ai-action.u8"
+                        fetch_wbz(ai["action_url"], donor)
+                        subprocess.run([*decompress, "--dest", donor_u8.name, donor.name], cwd=work,
+                                       check=True, capture_output=True, text=True, timeout=120)
+                        data = read_u8(donor_u8)
+                        offset, size = u8_members(data)[b"AIParam/AIParam.baa"]
+                        action = data[offset:offset + size]
+                        if hashlib.sha256(action).hexdigest() != ai["action_sha256"]:
+                            raise ValueError("AI action parameters differ from the pinned input")
+                        directory = extracted / "AIParam"
+                        directory.mkdir()
+                        (directory / "AIParam.baa").write_bytes(action)
+                        (directory / "AIParam.bas").write_bytes(struct.pack(">5f", *ai["speed"]))
+                    candidate.unlink()
+                    subprocess.run([tool, "create", "--u8", "--dest", candidate.name, extracted.name],
+                                   cwd=work, check=True, capture_output=True, text=True, timeout=120)
+            elif source.get("zip_range"):
+                with RemoteZip(source["url"]) as download, ZipFile(download) as archive:
+                    extract_zip_member(archive, source["zip_member"], candidate)
+            else:
+                download = work / "download"
+                address = urlsplit(source["url"])
+                if address.hostname == "icedrive.net" and address.path.startswith("/s/"):
+                    fetch_icedrive_share(source["url"], download)
+                else:
+                    fetch(source["url"], download)
+                if "zip_member" in source:
+                    with ZipFile(download) as archive:
+                        extract_zip_member(archive, source["zip_member"], candidate)
+                else:
+                    download.rename(candidate)
+            check_course(candidate, row)
+            candidate.replace(destination)
+        return key, "staged and verified", True
+    except subprocess.CalledProcessError as error:
+        detail = (error.stderr or error.stdout).strip()
+        return key, f"wszst failed ({error.returncode}): {detail}", False
+    except (BadZipFile, HTTPException, ImportError, IndexError, KeyError, OSError,
+            RuntimeError, ValueError, struct.error, subprocess.TimeoutExpired) as error:
+        return key, str(error), False
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--manifest", type=Path, default=MANIFEST)
+    parser.add_argument("--output", type=Path, help="Local directory for verified course inputs")
+    parser.add_argument("--keys", nargs="+", help="Stage just these course keys")
+    parser.add_argument("--include-package-only", action="store_true",
+                        help="Also include the two historical Ancient Lake archives")
+    parser.add_argument("--retail-courses", type=Path, help="Race/Course from your own Wii disc")
+    parser.add_argument("--dx-tracks", type=Path, help="Local Mario Kart Wii Deluxe X mkwdx/Tracks directory for ARC DK Jungle")
+    parser.add_argument("--autoadd", type=Path, help="Wiimms SZS Tools auto-add directory")
+    parser.add_argument("--wszst", default="wszst", help="Wiimms SZS Tool executable")
+    parser.add_argument("--jobs", type=int, default=3)
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--list", action="store_true", help="List inputs without downloads")
+    mode.add_argument("--verify-only", action="store_true", help="Verify already staged files without downloads")
+    args = parser.parse_args()
+    if not args.list and args.output is None:
+        parser.error("--output is required for staging and verification")
+    if not 1 <= args.jobs <= 8:
+        parser.error("--jobs must be between 1 and 8")
+    try:
+        rows = load_manifest(args.manifest)
+    except (KeyError, OSError, TypeError, ValueError) as error:
+        parser.error(f"Invalid manifest: {error}")
+    args.by_key = by_key = {row["key"]: row for row in rows}
+    if args.keys:
+        unknown = set(args.keys) - by_key.keys()
+        if unknown:
+            parser.error("Unknown course keys: " + ", ".join(sorted(unknown)))
+        rows = [by_key[key] for key in dict.fromkeys(args.keys)]
+    elif not args.include_package_only:
+        rows = [row for row in rows if row["role"] != "package-only"]
+    if args.list:
+        for row in rows:
+            label = row["role"]
+            source = row["source"]
+            reference = source.get("page") or source.get("file") or source.get("base_key") or ""
+            print(row["key"], label, source["kind"], row["name"], reference, sep="\t")
+        return 0
+
+    args.output = args.output.resolve()
+    if not args.verify_only:
+        args.output.mkdir(parents=True, exist_ok=True)
+    failures = 0
+    with ThreadPoolExecutor(max_workers=args.jobs) as pool:
+        # Finish base downloads before derived variants, even with --jobs 1.
+        ready = [r for r in rows if r["source"]["kind"] != "manual_laps"]
+        variants = [r for r in rows if r["source"]["kind"] == "manual_laps"]
+        requested = {r["key"] for r in rows}
+        if not args.verify_only:
+            for row in variants:
+                base = row["source"]["base_key"]
+                target = args.output / ("rd_" + row["key"].replace(":", "_") + ".szs")
+                if base not in requested and not target.exists():
+                    ready.append(by_key[base])
+                    requested.add(base)
+        for batch in (ready, variants):
+            for key, status, ok in pool.map(lambda row: stage(row, args), batch):
+                print(f"{key}: {status}", flush=True)
+                failures += not ok
+    print(f"Verified {len(requested) - failures}/{len(requested)} course inputs.")
+    return 1 if failures else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

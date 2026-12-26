@@ -1,0 +1,785 @@
+{
+  "sourceUrl": "https://z.noclip.website/MarioKartDoubleDash/Course/Rainbow.arc",
+  "sourceArchiveSHA256": "061792368faad3d106a48e9b583973444548e67299d4856e218098e9b4145072",
+  "sourceParser": "pinned vendor/noclip/src/Common/JSYSTEM/J3D/J3DLoader.ts",
+  "sourceModel": "rainbow_course.bmd",
+  "material": {
+    "index": 14,
+    "name": "toumei10_v",
+    "materialMode": 1,
+    "translucent": false,
+    "textureIndexes": [
+      4,
+      5,
+      6,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "texMatrices": [
+      {
+        "info": 9,
+        "projection": 0,
+        "effectMatrix": {
+          "0": 1.9821127653121948,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 2.4142134189605713,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": -1,
+          "11": -1.0000010206567822e-06,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": -1.0000009536743164
+        },
+        "matrix": {
+          "0": 0.302734375,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0.810546875,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 1,
+          "11": 0,
+          "12": 1.393768548965454,
+          "13": 1.139862298965454,
+          "14": 0,
+          "15": 1
+        }
+      },
+      {
+        "info": 0,
+        "projection": 1,
+        "effectMatrix": {
+          "0": 1,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 1,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 1,
+          "11": 0,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 1
+        },
+        "matrix": {
+          "0": 0.25,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 1.1799999475479126,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 1,
+          "11": 0,
+          "12": 0.375,
+          "13": -0.0997655987739563,
+          "14": 0,
+          "15": 1
+        }
+      },
+      {
+        "info": 0,
+        "projection": 1,
+        "effectMatrix": {
+          "0": 1,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 1,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 1,
+          "11": 0,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 1
+        },
+        "matrix": {
+          "0": 0.08673491328954697,
+          "1": -0.19696784019470215,
+          "2": 0,
+          "3": 0,
+          "4": 0.49241960048675537,
+          "5": 0.03469396382570267,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 1,
+          "11": 0,
+          "12": -1.4306882619857788,
+          "13": -7.624419212341309,
+          "14": 0,
+          "15": 1
+        }
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "gxMaterial": {
+      "name": "toumei10_v",
+      "cullMode": 0,
+      "lightChannels": [
+        {
+          "alphaChannel": {
+            "lightingEnabled": false,
+            "matColorSource": 1,
+            "ambColorSource": 0,
+            "litMask": 0,
+            "diffuseFunction": 2,
+            "attenuationFunction": 1
+          },
+          "colorChannel": {
+            "lightingEnabled": false,
+            "matColorSource": 1,
+            "ambColorSource": 0,
+            "litMask": 0,
+            "diffuseFunction": 2,
+            "attenuationFunction": 1
+          }
+        }
+      ],
+      "texGens": [
+        {
+          "type": 0,
+          "source": 0,
+          "matrix": 30,
+          "normalize": false,
+          "postMatrix": 125
+        },
+        {
+          "type": 1,
+          "source": 4,
+          "matrix": 33,
+          "normalize": false,
+          "postMatrix": 125
+        },
+        {
+          "type": 1,
+          "source": 4,
+          "matrix": 36,
+          "normalize": false,
+          "postMatrix": 125
+        }
+      ],
+      "tevStages": [
+        {
+          "colorInA": 15,
+          "colorInB": 8,
+          "colorInC": 14,
+          "colorInD": 15,
+          "colorOp": 0,
+          "colorBias": 0,
+          "colorScale": 0,
+          "colorClamp": true,
+          "colorRegId": 0,
+          "alphaInA": 7,
+          "alphaInB": 4,
+          "alphaInC": 5,
+          "alphaInD": 7,
+          "alphaOp": 0,
+          "alphaBias": 0,
+          "alphaScale": 0,
+          "alphaClamp": true,
+          "alphaRegId": 0,
+          "texCoordId": 0,
+          "texMap": 0,
+          "channelId": 0,
+          "konstColorSel": 12,
+          "konstAlphaSel": 28,
+          "indTexStage": 0,
+          "indTexFormat": 0,
+          "indTexBiasSel": 7,
+          "indTexAlphaSel": 0,
+          "indTexMatrix": 1,
+          "indTexWrapS": 0,
+          "indTexWrapT": 0,
+          "indTexAddPrev": false,
+          "indTexUseOrigLOD": false,
+          "texSwapTable": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "rasSwapTable": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "colorInA": 2,
+          "colorInB": 14,
+          "colorInC": 8,
+          "colorInD": 0,
+          "colorOp": 0,
+          "colorBias": 0,
+          "colorScale": 0,
+          "colorClamp": true,
+          "colorRegId": 0,
+          "alphaInA": 5,
+          "alphaInB": 7,
+          "alphaInC": 7,
+          "alphaInD": 7,
+          "alphaOp": 0,
+          "alphaBias": 0,
+          "alphaScale": 0,
+          "alphaClamp": false,
+          "alphaRegId": 0,
+          "texCoordId": 2,
+          "texMap": 2,
+          "channelId": 0,
+          "konstColorSel": 13,
+          "konstAlphaSel": 28,
+          "indTexStage": 0,
+          "indTexFormat": 0,
+          "indTexBiasSel": 7,
+          "indTexAlphaSel": 0,
+          "indTexMatrix": 1,
+          "indTexWrapS": 0,
+          "indTexWrapT": 0,
+          "indTexAddPrev": false,
+          "indTexUseOrigLOD": false,
+          "texSwapTable": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "rasSwapTable": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "indTexStages": [
+        {
+          "texture": 1,
+          "texCoordId": 1,
+          "scaleS": 0,
+          "scaleT": 0
+        }
+      ],
+      "alphaTest": {
+        "compareA": 6,
+        "referenceA": 0.5019607843137255,
+        "op": 0,
+        "compareB": 3,
+        "referenceB": 1
+      },
+      "ropInfo": {
+        "fogType": 0,
+        "fogAdjEnabled": false,
+        "blendMode": 0,
+        "blendSrcFactor": 1,
+        "blendDstFactor": 0,
+        "blendLogicOp": 3,
+        "depthTest": true,
+        "depthFunc": 3,
+        "depthWrite": true,
+        "colorUpdate": true,
+        "alphaUpdate": false
+      },
+      "usePnMtxIdx": false,
+      "hasDynamicAlphaTest": false,
+      "hasPostTexMtxBlock": false,
+      "hasLightsBlock": false,
+      "hasFogBlock": false
+    },
+    "indTexMatrices": [
+      {
+        "0": 0.21467041969299316,
+        "1": 0,
+        "2": 0,
+        "3": 0.5,
+        "4": 0,
+        "5": 0.16681519150733948,
+        "6": 0,
+        "7": 0
+      }
+    ],
+    "colorMatRegs": [
+      {
+        "r": 0.8,
+        "g": 0.8,
+        "b": 0.8,
+        "a": 1
+      },
+      {
+        "r": 0.8,
+        "g": 0.8,
+        "b": 0.8,
+        "a": 1
+      }
+    ],
+    "colorAmbRegs": [
+      {
+        "r": 0.19607843137254902,
+        "g": 0.19607843137254902,
+        "b": 0.19607843137254902,
+        "a": 0.19607843137254902
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0
+      }
+    ],
+    "colorRegisters": [
+      {
+        "r": 0.09803921568627451,
+        "g": 0.09803921568627451,
+        "b": 0,
+        "a": 1
+      },
+      {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
+      },
+      {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0
+      }
+    ],
+    "colorConstants": [
+      {
+        "r": 0.5882352941176471,
+        "g": 0.5882352941176471,
+        "b": 0.5882352941176471,
+        "a": 1
+      },
+      {
+        "r": 0.7843137254901961,
+        "g": 0.7843137254901961,
+        "b": 0.7843137254901961,
+        "a": 1
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 1
+      },
+      {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
+      }
+    ],
+    "fogBlock": {
+      "Color": {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
+      },
+      "A": null,
+      "B": null,
+      "C": null,
+      "AdjTable": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "AdjCenter": 0
+    }
+  },
+  "animations": [
+    {
+      "file": "rainbow_course_02.btk",
+      "duration": 3600,
+      "loopMode": 2,
+      "isMaya": false,
+      "uvAnimationEntries": [
+        {
+          "materialName": "toumei10_v",
+          "texGenIndex": 0,
+          "centerS": 0.5,
+          "centerT": 0.5,
+          "centerQ": 0.5,
+          "scaleS": {
+            "frames": [
+              {
+                "time": 0,
+                "value": 0.302734375,
+                "tangentIn": 0,
+                "tangentOut": 0
+              }
+            ]
+          },
+          "rotationS": {
+            "frames": [
+              {
+                "time": 0,
+                "value": 0,
+                "tangentIn": 0,
+                "tangentOut": 0
+              }
+            ]
+          },
+          "translationS": {
+            "frames": [
+              {
+                "time": 0,
+                "value": 0,
+                "tangentIn": 0.00041666667675599456,
+                "tangentOut": 0.00041666667675599456
+              },
+              {
+                "time": 3600,
+                "value": 3,
+                "tangentIn": 0.00041666667675599456,
+                "tangentOut": 0.00041666667675599456
+              }
+            ]
+          },
+          "scaleT": {
+            "frames": [
+              {
+                "time": 0,
+                "value": 0.810546875,
+                "tangentIn": 0,
+                "tangentOut": 0
+              }
+            ]
+          },
+          "rotationT": {
+            "frames": [
+              {
+                "time": 0,
+                "value": 0,
+                "tangentIn": 0,
+                "tangentOut": 0
+              }
+            ]
+          },
+          "translationT": {
+            "frames": [
+              {
+                "time": 0,
+                "value": 0,
+                "tangentIn": 0.00041666667675599456,
+                "tangentOut": 0.00041666667675599456
+              },
+              {
+                "time": 3600,
+                "value": 3,
+                "tangentIn": 0.00041666667675599456,
+                "tangentOut": 0.00041666667675599456
+              }
+            ]
+          },
+          "scaleQ": {
+            "frames": [
+              {
+                "time": 0,
+                "value": 1,
+                "tangentIn": 0,
+                "tangentOut": 0
+              }
+            ]
+          },
+          "rotationQ": {
+            "frames": [
+              {
+                "time": 0,
+                "value": 0,
+                "tangentIn": 0,
+                "tangentOut": 0
+              }
+            ]
+          },
+          "translationQ": {
+            "frames": [
+              {
+                "time": 0,
+                "value": 0,
+                "tangentIn": 0,
+                "tangentOut": 0
+              },
+              {
+                "time": 3600,
+                "value": 0,
+                "tangentIn": 0,
+                "tangentOut": 0
+              }
+            ]
+          }
+        },
+        {
+          "materialName": "toumei10_v",
+          "texGenIndex": 2,
+          "centerS": 0.5,
+          "centerT": 0.5,
+          "centerQ": 0.5,
+          "scaleS": {
+            "frames": [
+              {
+                "time": 0,
+                "value": 0.5,
+                "tangentIn": 0,
+                "tangentOut": 0
+              }
+            ]
+          },
+          "rotationS": {
+            "frames": [
+              {
+                "time": 0,
+                "value": 0,
+                "tangentIn": 0,
+                "tangentOut": 0
+              }
+            ]
+          },
+          "translationS": {
+            "frames": [
+              {
+                "time": 0,
+                "value": 0,
+                "tangentIn": 0,
+                "tangentOut": -0.0011117287212982774
+              },
+              {
+                "time": 1799,
+                "value": -2,
+                "tangentIn": -0.0011117287212982774,
+                "tangentOut": 2
+              },
+              {
+                "time": 1800,
+                "value": 0,
+                "tangentIn": 2,
+                "tangentOut": -0.0011111111380159855
+              },
+              {
+                "time": 3600,
+                "value": -2,
+                "tangentIn": -0.0011111111380159855,
+                "tangentOut": 0
+              }
+            ]
+          },
+          "scaleT": {
+            "frames": [
+              {
+                "time": 0,
+                "value": 0.20000000298023224,
+                "tangentIn": 0,
+                "tangentOut": 0
+              }
+            ]
+          },
+          "rotationT": {
+            "frames": [
+              {
+                "time": 0,
+                "value": 0,
+                "tangentIn": 0,
+                "tangentOut": 0
+              }
+            ]
+          },
+          "translationT": {
+            "frames": [
+              {
+                "time": 0,
+                "value": 0,
+                "tangentIn": 0,
+                "tangentOut": -0.005558643490076065
+              },
+              {
+                "time": 1799,
+                "value": -10,
+                "tangentIn": -0.005558643490076065,
+                "tangentOut": 10
+              },
+              {
+                "time": 1800,
+                "value": 0,
+                "tangentIn": 10,
+                "tangentOut": -0.0055555556900799274
+              },
+              {
+                "time": 3600,
+                "value": -10,
+                "tangentIn": -0.0055555556900799274,
+                "tangentOut": 0
+              }
+            ]
+          },
+          "scaleQ": {
+            "frames": [
+              {
+                "time": 0,
+                "value": 1,
+                "tangentIn": 0,
+                "tangentOut": 0
+              }
+            ]
+          },
+          "rotationQ": {
+            "frames": [
+              {
+                "time": 0,
+                "value": 1.5555284279915769,
+                "tangentIn": 0,
+                "tangentOut": 0
+              }
+            ]
+          },
+          "translationQ": {
+            "frames": [
+              {
+                "time": 0,
+                "value": 0,
+                "tangentIn": 0,
+                "tangentOut": 0
+              },
+              {
+                "time": 1799,
+                "value": 0,
+                "tangentIn": 0,
+                "tangentOut": 0
+              },
+              {
+                "time": 1800,
+                "value": 0,
+                "tangentIn": 0,
+                "tangentOut": 0
+              },
+              {
+                "time": 3600,
+                "value": 0,
+                "tangentIn": 0,
+                "tangentOut": 0
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "textureOrder": [
+    "sky4",
+    "indwp13",
+    "rainbow02"
+  ],
+  "destination": "rd_dx_71_0/toumei10_v",
+  "scope": "Original GCN material and BTK parameters; existing Wii geometry/other17 materials/textures unchanged; target appearance pending",
+  "samplers": [
+    {
+      "index": 4,
+      "name": "sky4",
+      "wrapS": 1,
+      "wrapT": 1,
+      "minFilter": 1,
+      "magFilter": 1,
+      "minLOD": 0,
+      "maxLOD": 0,
+      "lodBias": 0,
+      "maxAnisotropy": 0,
+      "textureDataIndex": 4
+    },
+    {
+      "index": 5,
+      "name": "indwp13",
+      "wrapS": 1,
+      "wrapT": 1,
+      "minFilter": 1,
+      "magFilter": 0,
+      "minLOD": 0,
+      "maxLOD": 0,
+      "lodBias": 0,
+      "maxAnisotropy": 0,
+      "textureDataIndex": 5
+    },
+    {
+      "index": 6,
+      "name": "rainbow02",
+      "wrapS": 2,
+      "wrapT": 2,
+      "minFilter": 1,
+      "magFilter": 1,
+      "minLOD": 0,
+      "maxLOD": 0,
+      "lodBias": 0,
+      "maxAnisotropy": 0,
+      "textureDataIndex": 6
+    }
+  ],
+  "sourceTextures": [
+    {
+      "name": "indwp13",
+      "runtimeName": "rd_gcn_cloud_indwp13",
+      "path": "assets/gcn-cloud-original-20261106/indwp13.bin",
+      "format": 1,
+      "width": 128,
+      "height": 128,
+      "sha256": "a7f21ec121aa54e7954d6053ac0e8a5b372ea37099c526b823c94fdc8ef38d18"
+    },
+    {
+      "name": "rainbow02",
+      "runtimeName": "rd_gcn_cloud_rainbow02",
+      "path": "assets/gcn-cloud-original-20261106/rainbow02.bin",
+      "format": 4,
+      "width": 128,
+      "height": 128,
+      "sha256": "8369a90cb9c149604f3bb10f6056923e073a0f81302625c21272cd863524e794"
+    }
+  ]
+}

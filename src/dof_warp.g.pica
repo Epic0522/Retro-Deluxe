@@ -1,0 +1,41 @@
+.gsh point c0
+; Landscape400x240 -> portrait240x400, just like bloomQuad's OrthoTilt.
+.constf dimensions(-0.008333333333, -0.005, -0.5, 1.0)
+.out position position
+.out colour color
+.out tc0 texcoord0
+.out tc1 texcoord1
+.entry warp_gmain
+.proc warp_gmain
+    mul r0.x, dimensions.x, v0.y
+    mul r0.y, dimensions.y, v0.x
+    add r0.xy, dimensions.wwww, r0
+    mov r0.zw, dimensions
+
+    ; TL, TR, BL. All corners carry the same per-pixel source sample.
+    setemit 0
+    call vertex
+    emit
+    add r0.y, dimensions.y, r0.y
+    setemit 1
+    call vertex
+    emit
+    add r0.y, -dimensions.y, r0.y
+    add r0.x, dimensions.x, r0.x
+    setemit 2, prim
+    call vertex
+    emit
+
+    ; Replace TL by BR; culling is off, so the retained TR/BL finish the quad.
+    add r0.y, dimensions.y, r0.y
+    setemit 0, prim
+    call vertex
+    emit
+    end
+.end
+.proc vertex
+    mov position, r0
+    mov colour, dimensions.wwww
+    mov tc0, v1
+    mov tc1, v1
+.end

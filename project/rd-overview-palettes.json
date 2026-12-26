@@ -1,0 +1,427 @@
+[
+  {
+    "key": "flower",
+    "background": [
+      129,
+      80,
+      25
+    ],
+    "motif": [
+      143,
+      89,
+      29
+    ],
+    "reference": "assets/overview-patterns/reference-flower.png",
+    "reference_sha256": "3d4543db231c013516424e0cef60b8b53c42dbadc0c5a1eabd23e54384abe23d"
+  },
+  {
+    "key": "mushroom",
+    "background": [
+      86,
+      125,
+      34
+    ],
+    "motif": [
+      101,
+      144,
+      45
+    ],
+    "reference": "assets/overview-patterns/reference-mushroom.png",
+    "reference_sha256": "3bdd5bf68e1768487b3844ab3307cf3c198e0f8267aa1b94759a9957c3e2bc8c"
+  },
+  {
+    "key": "star",
+    "background": [
+      150,
+      149,
+      45
+    ],
+    "motif": [
+      166,
+      165,
+      56
+    ],
+    "reference": "assets/overview-patterns/reference-star.png",
+    "reference_sha256": "7e7143a47e198246aa501434cf5d88ddb5a090d8e076d238e22059a19a027595"
+  },
+  {
+    "key": "crown",
+    "background": [
+      92,
+      39,
+      113
+    ],
+    "motif": [
+      111,
+      55,
+      130
+    ],
+    "reference": "assets/overview-patterns/reference-crown.png",
+    "reference_sha256": "4c1aaed3b02c5655e6bb9dc2706ad30e99155a29dad9665b0fb6dd9e3bf9ecf7"
+  },
+  {
+    "key": "diamond",
+    "background": [
+      17,
+      24,
+      153
+    ],
+    "motif": [
+      34,
+      53,
+      204
+    ],
+    "reference": "assets/overview-patterns/reference-diamond.png",
+    "reference_sha256": "dfbc92eaffe0e90233f97d2d4e436d555472e7c850976bfaf57eb969bc2a42f3"
+  },
+  {
+    "key": "banana",
+    "background": [
+      165,
+      154,
+      100
+    ],
+    "motif": [
+      191,
+      180,
+      126
+    ],
+    "approvedProposal": "outputs/overview-palettes-proposal-20261105-v2/palette-proposal.json",
+    "proposalKey": "banana",
+    "cups": [
+      {
+        "index": 3,
+        "name": "SNES Banana Cup",
+        "name_zh": "SNES 香蕉杯"
+      },
+      {
+        "index": 51,
+        "name": "GP Banana Cup",
+        "name_zh": "GP 香蕉杯"
+      }
+    ],
+    "maskSha256": "814416524e311e788d5b212151cada9c72e69339362437c19532eb6abe01babf"
+  },
+  {
+    "key": "lightning",
+    "background": [
+      85,
+      101,
+      141
+    ],
+    "motif": [
+      111,
+      127,
+      167
+    ],
+    "approvedProposal": "outputs/overview-palettes-proposal-20261105-v2/palette-proposal.json",
+    "proposalKey": "unique_12",
+    "cups": [
+      {
+        "index": 12,
+        "name": "GBA Lightning Cup",
+        "name_zh": "GBA 闪电杯"
+      }
+    ],
+    "maskSha256": "0f86880fb92453d75d56293cd306284e063be2b92459be9c3362a9e72b2043f4"
+  },
+  {
+    "key": "egg",
+    "background": [
+      172,
+      138,
+      146
+    ],
+    "motif": [
+      198,
+      164,
+      172
+    ],
+    "approvedProposal": "outputs/overview-palettes-proposal-20261105-v2/palette-proposal.json",
+    "proposalKey": "unique_35",
+    "cups": [
+      {
+        "index": 35,
+        "name": "Wii U Egg Cup",
+        "name_zh": "Wii U 蛋杯"
+      }
+    ],
+    "maskSha256": "a35541dc2e3abc2e85bdfa0c288759b7be520a7a989dad294cd356e987ccf362"
+  },
+  {
+    "key": "triforce",
+    "background": [
+      73,
+      107,
+      86
+    ],
+    "motif": [
+      99,
+      133,
+      112
+    ],
+    "approvedProposal": "outputs/overview-palettes-proposal-20261105-v2/palette-proposal.json",
+    "proposalKey": "unique_36",
+    "cups": [
+      {
+        "index": 36,
+        "name": "Wii U Triforce Cup",
+        "name_zh": "Wii U 三角力量杯"
+      }
+    ],
+    "maskSha256": "88caae0b3917e80b02956ff7769f4e5df8a928bc49c64c27f6db66f0c298f130"
+  },
+  {
+    "key": "golden_dash",
+    "background": [
+      151,
+      94,
+      91
+    ],
+    "motif": [
+      177,
+      120,
+      117
+    ],
+    "approvedProposal": "outputs/overview-palettes-proposal-20261105-v2/palette-proposal.json",
+    "proposalKey": "unique_37",
+    "cups": [
+      {
+        "index": 37,
+        "name": "SW Golden Dash Cup",
+        "name_zh": "SW 黄金冲刺杯"
+      }
+    ],
+    "maskSha256": "e0f46300a202f69c6f441b31c2a0b1ce5ebdfeb99871f74298d45a10fbede286"
+  },
+  {
+    "key": "propeller",
+    "background": [
+      129,
+      168,
+      165
+    ],
+    "motif": [
+      155,
+      194,
+      191
+    ],
+    "approvedProposal": "outputs/overview-palettes-proposal-20261105-v2/palette-proposal.json",
+    "proposalKey": "unique_41",
+    "cups": [
+      {
+        "index": 41,
+        "name": "Tour Propeller Cup",
+        "name_zh": "Tour 螺旋桨杯"
+      }
+    ],
+    "maskSha256": "1960b3691430694828e196e1c436612333b33448c97f03440297b2b6098ca07b"
+  },
+  {
+    "key": "rock",
+    "background": [
+      71,
+      71,
+      71
+    ],
+    "motif": [
+      97,
+      97,
+      97
+    ],
+    "approvedProposal": "outputs/overview-palettes-proposal-20261105-v2/palette-proposal.json",
+    "proposalKey": "unique_42",
+    "cups": [
+      {
+        "index": 42,
+        "name": "Tour Rock Cup",
+        "name_zh": "Tour 岩石杯"
+      }
+    ],
+    "maskSha256": "2a27d5ef6480ddd58914b2c8fe45c0cea59280b4009486e53d2726bed49d892f"
+  },
+  {
+    "key": "moon",
+    "background": [
+      142,
+      130,
+      166
+    ],
+    "motif": [
+      168,
+      156,
+      192
+    ],
+    "approvedProposal": "outputs/overview-palettes-proposal-20261105-v2/palette-proposal.json",
+    "proposalKey": "unique_43",
+    "cups": [
+      {
+        "index": 43,
+        "name": "Tour Moon Cup",
+        "name_zh": "Tour 月亮杯"
+      }
+    ],
+    "maskSha256": "412e4eeda846b3826a0f95bbc213d95ef8dceb2b92b59b114d2a4d39758a6fda"
+  },
+  {
+    "key": "fruit",
+    "background": [
+      121,
+      91,
+      73
+    ],
+    "motif": [
+      147,
+      117,
+      99
+    ],
+    "approvedProposal": "outputs/overview-palettes-proposal-20261105-v2/palette-proposal.json",
+    "proposalKey": "unique_44",
+    "cups": [
+      {
+        "index": 44,
+        "name": "Tour Fruit Cup",
+        "name_zh": "Tour 水果杯"
+      }
+    ],
+    "maskSha256": "8771e63ef0be00b066923b25f64f68ecc6348c0a724e290180c9fb6fbb92f5f7"
+  },
+  {
+    "key": "boomerang",
+    "background": [
+      138,
+      149,
+      114
+    ],
+    "motif": [
+      164,
+      175,
+      140
+    ],
+    "approvedProposal": "outputs/overview-palettes-proposal-20261105-v2/palette-proposal.json",
+    "proposalKey": "unique_45",
+    "cups": [
+      {
+        "index": 45,
+        "name": "Tour Boomerang Cup",
+        "name_zh": "Tour 回旋镖杯"
+      }
+    ],
+    "maskSha256": "6e28337b9d5946b8eb9dd6463f713a8fc493f43b3f57c2ee0d6cfd6d1e791e94"
+  },
+  {
+    "key": "feather",
+    "background": [
+      158,
+      174,
+      180
+    ],
+    "motif": [
+      184,
+      200,
+      206
+    ],
+    "approvedProposal": "outputs/overview-palettes-proposal-20261105-v2/palette-proposal.json",
+    "proposalKey": "unique_46",
+    "cups": [
+      {
+        "index": 46,
+        "name": "Tour Feather Cup",
+        "name_zh": "Tour 羽毛杯"
+      }
+    ],
+    "maskSha256": "f5f21792acc7c3f3ad50aea58f957f5977a46d40e3968148fc048fd0777a65cb"
+  },
+  {
+    "key": "cherry",
+    "background": [
+      98,
+      66,
+      88
+    ],
+    "motif": [
+      124,
+      92,
+      114
+    ],
+    "approvedProposal": "outputs/overview-palettes-proposal-20261105-v2/palette-proposal.json",
+    "proposalKey": "unique_47",
+    "cups": [
+      {
+        "index": 47,
+        "name": "Tour Cherry Cup",
+        "name_zh": "Tour 樱桃杯"
+      }
+    ],
+    "maskSha256": "91dab818ffa2f8fb313ec953674db602709a5f4d9bbbad2b2ab8fda8484337b9"
+  },
+  {
+    "key": "acorn",
+    "background": [
+      128,
+      118,
+      110
+    ],
+    "motif": [
+      154,
+      144,
+      136
+    ],
+    "approvedProposal": "outputs/overview-palettes-proposal-20261105-v2/palette-proposal.json",
+    "proposalKey": "unique_48",
+    "cups": [
+      {
+        "index": 48,
+        "name": "GP Acorn Cup",
+        "name_zh": "GP 橡栗杯"
+      }
+    ],
+    "maskSha256": "cd0c64e099622e5ea3f8ab42505a1dc569b20ac42f3a8d93a62d6fdf7f87359b"
+  },
+  {
+    "key": "spiny_shell",
+    "background": [
+      52,
+      64,
+      77
+    ],
+    "motif": [
+      78,
+      90,
+      103
+    ],
+    "approvedProposal": "outputs/overview-palettes-proposal-20261105-v2/palette-proposal.json",
+    "proposalKey": "unique_49",
+    "cups": [
+      {
+        "index": 49,
+        "name": "GP Spiny Cup",
+        "name_zh": "GP 刺刺龟杯"
+      }
+    ],
+    "maskSha256": "aaea5b040bbf5ba7008daa9bed13b51b4f0d6b9ba042f502c22ad0817633cf93"
+  },
+  {
+    "key": "shell",
+    "background": [
+      82,
+      126,
+      133
+    ],
+    "motif": [
+      108,
+      152,
+      159
+    ],
+    "approvedProposal": "outputs/overview-palettes-proposal-20261105-v2/palette-proposal.json",
+    "proposalKey": "unique_50",
+    "cups": [
+      {
+        "index": 50,
+        "name": "GP Shell Cup",
+        "name_zh": "GP 龟壳杯"
+      }
+    ],
+    "maskSha256": "1f77bb05ff99048619a5994450bbb8885ef435a897b0f2db35e7d1a07b5fb046"
+  }
+]

@@ -1,0 +1,1384 @@
+{
+  "courses": {
+    "rd_bt_11_0": {
+      "geometry_receipt_sha256": "5fd7100adab23d0c79827841b0f5caba9a06374e271de44009287b94f5cbb6e9",
+      "kmp_sha256": "234df980d4736e1bcc96cbca62da44b476ffc22bc5d8e04a069cd4d65558522d",
+      "metadata_path": "models/rd_bt_11_0_water.bin",
+      "metadata_sha256": "3e894b550f0212ac4f80c03f056a3655ce4adc130fe6cf0d425aee37a7adf86f",
+      "model_json_sha256": "23dd8a9134cdfcee1e1ce39c4aef25ae73b729ebba12b1e43f2f0b934b6bbb9d",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_bt_22_0": {
+      "geometry_receipt_sha256": "a3cb9f509a3afbe995dc847a0217f4fb105ff3a07070fe771f60bb9c94d43381",
+      "kmp_sha256": "32816e99a72c62c5a52ee58fae0fbdb78cc0760b4601580c91cf5eb01b65e5cd",
+      "metadata_path": "models/rd_bt_22_0_water.bin",
+      "metadata_sha256": "ccbddf3d0d5b31e81a3fb1f4ddb7ea1c23eac86c15aee97833adfddefd83367d",
+      "model_json_sha256": "992666f9ed8c5b9a089ed583514efbbfde20252c5a98b3ed22e669ad1dbd02b3",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_bt_2_0": {
+      "geometry_receipt_sha256": "bb8c2eada5978788a58c51fe2f5d1b144b11002f2e7ea66adafd096d94778ea4",
+      "kmp_sha256": "bf0d58d617334265874db22a025b8d1e360766d2f86cef763eee1b763d3d5942",
+      "metadata_path": "models/rd_bt_2_0_water.bin",
+      "metadata_sha256": "a03235f9c0e30da17636c23e0d45dd99336f9bd85b6008fe559ea30c790c18c9",
+      "model_json_sha256": "6e649294ebbc5acccc01b9430cc6ff77cf3c0254114cd269c825c7abfc100981",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_bt_32_0": {
+      "geometry_receipt_sha256": "3b031543b9c1269da84459a7c2186b67f21e0444ec67fe91d4dbc40d440b7201",
+      "kmp_sha256": "613dd19cd2a1cbd471f1f2a3555adf1593ee0b3b165a1e10abf948d63d13cba5",
+      "metadata_path": "models/rd_bt_32_0_water.bin",
+      "metadata_sha256": "2cbdb2eda57ad01062e530e95b372a630b6026c9249c5524d18182befa7029d7",
+      "model_json_sha256": "30aee1d741a9741042ddf595db9de788a17a503df930171a5646a1dd71dc7313",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_bt_35_0": {
+      "geometry_receipt_sha256": "b9cfbf6288b90fbdb3ad2825fce632fcffa65c13d55d5f7e218d83d34db98955",
+      "kmp_sha256": "db3b0baa5e4b7c025f92e6c64a653fb99b1856c79e98163840e60211ed2e3314",
+      "metadata_path": "models/rd_bt_35_0_water.bin",
+      "metadata_sha256": "f73b73c2ad729adfd7af0b5feab834ead4140cb7138b7dee821c2131edbf6d36",
+      "model_json_sha256": "ec1d69c7b4e0135ae3f44ca8b06a68b5438eab312cd2262cbeb6d8bb10f375bd",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_bt_39_0": {
+      "geometry_receipt_sha256": "288f6138ed6f0c343c90e88d6916ce792b94fcbb2af6f93af9c2dc19ab98ea42",
+      "kmp_sha256": "36d96f39a586293a411a01bbf27966a2e8b23f74e15c89b6286012cb68ec5f21",
+      "metadata_path": "models/rd_bt_39_0_water.bin",
+      "metadata_sha256": "4beafdb8aa77f0bfa7c8744bc8243949db071b618e2332b9ae7def4f6569bae6",
+      "model_json_sha256": "2294fe55ed5d41ab70c7e7ba3e0f99a416a12f0c20191a76c004647c963d8c50",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_100_1": {
+      "geometry_receipt_sha256": "2f065c1864c9463a151e23e7fb893defcae078f6e97f320485415c90fec1633e",
+      "kmp_sha256": "eabaf61660579e551cb1206aea8178cf035499f1d7550c886f8f7ef3b1d67c2f",
+      "metadata_path": "models/rd_dx_100_1_water.bin",
+      "metadata_sha256": "978bdad52916648d1d0f2f5966e8e2cb4e778e8f81d34bdeab43ff29bb01e130",
+      "model_json_sha256": "c7b309cf032782002b423873ef440e94f37f11b5f5bc2cd785fde6d94862a3a3",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_105_0": {
+      "geometry_receipt_sha256": "d0f5c40523cfd388354d0cd4a5efb3e12d0bd80f85eee994121c480e410cf125",
+      "kmp_sha256": "2db9f955fbf0d349009261e7633db559b1ff19a0d6470af9aae318a8f24b6187",
+      "metadata_path": "models/rd_dx_105_0_water.bin",
+      "metadata_sha256": "2d7e9520aba7bcd432eba392c34fe6a039d978cda72acce7890ac2181d12808a",
+      "model_json_sha256": "d0d14e3b921063f195184d75039dc5f85cb8e0105f809310827f343a8cb0d60c",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_106_0": {
+      "course_recipe_path": "tools/cook_lagoon_water.py",
+      "course_recipe_sha256": "04e4ddd70c74a97dc7a636e4064ab9a92d9eb2f0a3bddc6f64d17547b6b4217a",
+      "geometry_receipt_sha256": "5b307a2e0065fd1454b3c8adb9c1c184d7a04d429354d726343a30d482fe66cf",
+      "kcl_sha256": "57620b7736c3a78b8961f4e8263a31141c7201f7990215aa0cc41f4a2581910a",
+      "kmp_sha256": "dac0c71f5692854985c4ff5ccbf085e5c9b6d24c42681bb87a296f7a186f3e1f",
+      "metadata_path": "models/rd_dx_106_0_water.bin",
+      "metadata_sha256": "868559f1cc02f2777fd53f8f0381376ea363e0649ec491e1ca4f2cae618ddc72",
+      "model_json_sha256": "e493c69cf80f4949bb6ab6fedb6b32b035337931e7b19b929ca93548f1805005",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_106_1": {
+      "geometry_receipt_sha256": "d4e0725ab55dcc349915d407288aade719be6d9cb934858545f688dc5d718f7e",
+      "kmp_sha256": "03a0ae3653a6d014baa4d6b4263ee55b6faf0717966fa03170f5d48ebfa071d1",
+      "metadata_path": "models/rd_dx_106_1_water.bin",
+      "metadata_sha256": "ba8f805db3a47d0ec53a31d673a41ed62ccb0058da5aefa9f734f78ba8819ad6",
+      "model_json_sha256": "0c41bda9bf33aa528c462831e7453e89a05778e9463897721b0dd09a70967126",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_10_1": {
+      "geometry_receipt_sha256": "26d163cb4709c4eea33ddd1af1455b0ecd7638945960c8d5ba1e998a49167331",
+      "kmp_sha256": "09fa00ab8da64df95ca401dfb7a28f74bb71c218317bc433472f89d0f1aa8855",
+      "metadata_path": "models/rd_dx_10_1_water.bin",
+      "metadata_sha256": "ca40a1019392166499f587b478a318ea59d024eb235d253a0ba803817d726dee",
+      "model_json_sha256": "f0db57ab028e2550a718a35ec79dd9caeef0c21ec02146504cd5c9e7fb46bcb7",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_10_2": {
+      "course_recipe_path": "tools/cook_missing_water_surfaces.py",
+      "course_recipe_sha256": "c44de27906adfd935f6d8fb8b19d791e0e0af07cac329356c83821fbb1706ec9",
+      "geometry_receipt_sha256": "a60a7834e7ae3bb8a9c96b6b4476986a71e184bdff12272df5e98bdbe4205be2",
+      "kcl_sha256": "c5c06ccac170c4aa1b72697c637c9764a316d2eb7550f8479f2a7f57d675cbf3",
+      "kmp_sha256": "2c719c8cea0c85c53cb17497dec69a4351fbf93e7aeece2ae733c23f93cc3106",
+      "metadata_path": "models/rd_dx_10_2_water.bin",
+      "metadata_sha256": "0c228cb4ff594ea275c88f75c0c221719c9c0127a829bed19bda9a5dbcc181c1",
+      "model_json_sha256": "7cada8991c68bb70d533e3a8a11b4c7967ac05b5b0047fc2ece9ee94a54f64c2",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d",
+      "sky_model_sha256": "5c58299c875c64fd290f50b07f0baf51bd6b0029feac0d16f4a19c9d6586251d"
+    },
+    "rd_dx_112_0": {
+      "course_recipe_path": "tools/cook_plant_slide_water.py",
+      "course_recipe_sha256": "300b8ee38b8b3ac088f3f20f70c095ac1d8bd5954c47fa34ca1a9c55019a1152",
+      "geometry_receipt_sha256": "4a3db85235ce631532150e4cd74541ab7f1e1c9d07271084dbf912f13c13dc04",
+      "kcl_sha256": "00974dc55a3a38d87e3d886d604a0d8b12bfa04e735bb25565aa195bb3852a54",
+      "kmp_sha256": "62f1f31b0e083fb7b801cbca39d9c23eac6151bf3dacc1ca2e21c5affec47164",
+      "metadata_path": "models/rd_dx_112_0_water.bin",
+      "metadata_sha256": "d75198adffc5b06faea8626d6d206cc3a3e503ecc114e39ceb85191aafd77c8f",
+      "model_json_sha256": "83acd0d09c57270f4f3bc335450127fa716e405a5a3d9df3f3c7d27b2f3d84b1",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d",
+      "tunnel_recipe_sha256": "1ad914854e5697857937363b48c3c6dba15286cb430fb0befe58414b437147ce"
+    },
+    "rd_dx_112_1": {
+      "course_recipe_path": "tools/cook_plant_slide_water.py",
+      "course_recipe_sha256": "300b8ee38b8b3ac088f3f20f70c095ac1d8bd5954c47fa34ca1a9c55019a1152",
+      "geometry_receipt_sha256": "3e25d69edf24edef66b2d4125a33cd0172cdcdee39b62476afdaaf3d0e985355",
+      "kcl_sha256": "00974dc55a3a38d87e3d886d604a0d8b12bfa04e735bb25565aa195bb3852a54",
+      "kmp_sha256": "fcf045090b089a55e40bfaf5e1dc2bf2be79544f429ed15ce5857a684060c5a0",
+      "metadata_path": "models/rd_dx_112_1_water.bin",
+      "metadata_sha256": "39b30703de948647f323343ffe660b7adf4399de9939c3616bde0e60c986e9ec",
+      "model_json_sha256": "31ad75bced590ee3241062d48a7fff24aa377fb5e9f8a3d01023a6f4b88af5b2",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d",
+      "tunnel_recipe_sha256": "1ad914854e5697857937363b48c3c6dba15286cb430fb0befe58414b437147ce"
+    },
+    "rd_dx_113_0": {
+      "geometry_receipt_sha256": "daa3fd5db0b3b15654a3bb35d243499c40f0a5b71cdde83ee545d4730c8377d6",
+      "kmp_sha256": "f25b504f9a4794b8b45c8b5e3a71a4e8e3b01718c2f18085da17b4ceccc8211e",
+      "metadata_path": "models/rd_dx_113_0_water.bin",
+      "metadata_sha256": "b038de164fc8814c9528b90fdc9a08ab94a45867dba5eb09bc488f6cd94f977c",
+      "model_json_sha256": "b4c61574ebae81f412a92959caaae0bd37fb96d8d72bd6049ad11b70973386d1",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_113_1": {
+      "course_recipe_path": "tools/cook_shipyard_water.py",
+      "course_recipe_sha256": "d69c0184b4879404023182f24f76dfaa2e7b77ab2691d85e4284fbb8610f0504",
+      "geometry_receipt_sha256": "562891669def8eba7309a20b0fca6662051e54c9d48daf0276a613a3d1916b6b",
+      "kcl_sha256": "5d28dcb639db09430f5dca91b14079849eb7fa2241aab3c1a6a9de93bd21d42d",
+      "kmp_sha256": "d54efbfce52202a4dde8533a3866b1fced747835f418034ca06185a6b760e140",
+      "metadata_path": "models/rd_dx_113_1_water.bin",
+      "metadata_sha256": "f6efc84847fd83162e2258512b5b7a7dc7239b95ae411c4dc7818b0b413a8041",
+      "model_json_sha256": "790ccce9f2718f4c17f6863b5749993231570784a0b5ef987f00253a08f4bbd1",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d",
+      "tunnel_recipe_sha256": "1ad914854e5697857937363b48c3c6dba15286cb430fb0befe58414b437147ce"
+    },
+    "rd_dx_115_0": {
+      "geometry_receipt_sha256": "e470c393a570e9145a396b0fc636fc0a8857af154687ca1f416b3869baec3226",
+      "kmp_sha256": "a56324835063a43663577e681e6f7b54746adf976f3e48c09cb5678df444950e",
+      "metadata_path": "models/rd_dx_115_0_water.bin",
+      "metadata_sha256": "a3d75c5d735ab6c057bbf3f1cd38146796776912b4ba11e5b1ed34239d047d19",
+      "model_json_sha256": "15627b8a2fa0cb1917d8b0622a0a123e2080a5b061eab1839510dee65a839393",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_115_1": {
+      "geometry_receipt_sha256": "de0f914a589fed97874829f4fd5357f59e9016288619add4f111b4edfc6a0771",
+      "kmp_sha256": "e7152e2adacef215040b1d1c7d6c6efccd9e6eec26b75c3e9584d6c578b385b6",
+      "metadata_path": "models/rd_dx_115_1_water.bin",
+      "metadata_sha256": "3360ac931600617e8e00468f7b0db1d0073220100bd9ba79b0fe05d8f31cc440",
+      "model_json_sha256": "b871ed4b27d999a0c8ae512c758d89cee47ed95af3bc9667f6f9bb9a76d2d83d",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_116_0": {
+      "geometry_receipt_sha256": "6a92635a370b5e4c0be39b2645a156e3e5ffe3f7d56fbb340e6c0229bdaa70ed",
+      "kmp_sha256": "3abbceed220db86accc36359c2353b7157ba6b7fda30c54db865084a3feed3df",
+      "metadata_path": "models/rd_dx_116_0_water.bin",
+      "metadata_sha256": "f75fd45627cf84fcd946ce6ddc4f3c4c7e5c6068458c102709e450dedbdaf83c",
+      "model_json_sha256": "8a3a06ce9ccddd48b5d8078f98ddaa2da3e1a897d3a02ca59530ba154ec0aed8",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_116_1": {
+      "geometry_receipt_sha256": "f8a39df711d540f4aa16fc3ade0fac538922b0f17a1102f9f7a7e3ab9f7f440d",
+      "kmp_sha256": "45f3e323d3e52176b628bd459740b24872157708eec1b03ccd5a76c9461ea51e",
+      "metadata_path": "models/rd_dx_116_1_water.bin",
+      "metadata_sha256": "f75fd45627cf84fcd946ce6ddc4f3c4c7e5c6068458c102709e450dedbdaf83c",
+      "model_json_sha256": "41f0ad3ab8d417f5ee38258f9aedd9a22462ee661eb4a1d5d190a4ba3048c919",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_117_1": {
+      "authored_gap_policy_sha256": "22aabc33f89ae50383db3f6c53c7e7ed40861060999fd7aaefcf364bd11a3a72",
+      "authored_gap_recipe_sha256": "8b4c9114a8679df60fee1ae1794e1396a7ac2f94dd7de9c770fde0ff736a4faa",
+      "geometry_receipt_sha256": "d6076b26de72b7089cd700b5c014d5512ba7e78d9a743f45ad55d8cb80ccce1a",
+      "kcl_sha256": "a0bfaa10072d75e539d2fac5e259cd14466198d7a0e00577fdf41be87806eb7b",
+      "kmp_sha256": "ec3763e0df281b0ffef87a35dab002b6353ff6d9ae611a55e42a6819633d15ac",
+      "metadata_path": "models/rd_dx_117_1_water.bin",
+      "metadata_sha256": "85a5249a68ef300141402403dcadc27726a7c1c012cfc7e39ec0ef1303df8b28",
+      "model_json_sha256": "e79af7329ebff292ae70b3f1e3209c73e768c023d35e85219647420e428a244e",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_117_2": {
+      "authored_gap_policy_sha256": "22aabc33f89ae50383db3f6c53c7e7ed40861060999fd7aaefcf364bd11a3a72",
+      "authored_gap_recipe_sha256": "8b4c9114a8679df60fee1ae1794e1396a7ac2f94dd7de9c770fde0ff736a4faa",
+      "geometry_receipt_sha256": "aa4393dd1402a26bc790309290e47b15675ab1b0e19ecde7251ef2c19d26f032",
+      "kcl_sha256": "0aa82199bc42330b3586eec7c162feec945dc3c80a7a6e0ccaca5d2983992e27",
+      "kmp_sha256": "94fe4d13c9d3a1de410327acc0cd611e10f61ff75e15b4d7e5af8cec40533cf5",
+      "metadata_path": "models/rd_dx_117_2_water.bin",
+      "metadata_sha256": "21f01cc18459456ba4ded0645b549c307bb2498b47e7edccea1e4eabbddf5f31",
+      "model_json_sha256": "d70a907a220d564368e3a1f22540c520d855c61b4c3174666068359ad19b2c93",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_118_0": {
+      "geometry_receipt_sha256": "e93a62fef88bb08ebefe254ce5f2b9cb128e73b37602054f06eccf1572106717",
+      "kmp_sha256": "d5eeeb33c9b4c34565e245dba4e4337b8bfdaf480ea195585259fd9d464d018e",
+      "metadata_path": "models/rd_dx_118_0_water.bin",
+      "metadata_sha256": "4d5572c2f2434d803b1e294de708cefe2dd8b14ff22659bd33d238ffe1658ab2",
+      "model_json_sha256": "b478a88bb8ebc112421d77e69eb2278168d859d5f562c958bc913671b8ebedad",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_121_0": {
+      "authored_gap_policy_sha256": "22aabc33f89ae50383db3f6c53c7e7ed40861060999fd7aaefcf364bd11a3a72",
+      "authored_gap_recipe_sha256": "8b4c9114a8679df60fee1ae1794e1396a7ac2f94dd7de9c770fde0ff736a4faa",
+      "geometry_receipt_sha256": "31c94520c1a312e8cdbf6f57dbf648da0a82def0c0c738db7008b790025077be",
+      "kcl_sha256": "41125ecc12112e994fa8c3cacfc43fabc8c52725d9b69d6c27575c1155d34125",
+      "kmp_sha256": "046e5b4556f6b3937c3faacb299b3fcd10ad1bf317386008ecd8c471f0ed5077",
+      "metadata_path": "models/rd_dx_121_0_water.bin",
+      "metadata_sha256": "5901db3e48e22e8463ac620ca637ddf40d6820b60a62fad2804d4d4bbda3126e",
+      "model_json_sha256": "b351817aab6211a006d714d242f72ad9593441e6e93d3eabb690d5945a21f9c7",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_122_0": {
+      "course_recipe_path": "tools/cook_missing_water_surfaces.py",
+      "course_recipe_sha256": "c44de27906adfd935f6d8fb8b19d791e0e0af07cac329356c83821fbb1706ec9",
+      "geometry_receipt_sha256": "48a3a16cb7f88d712eb761038fa9059fa0b2db40d2b9e3c92c4238539d58d6db",
+      "kcl_sha256": "6cc7e9e57d1de7dbf727e76ead544fb910dd50b49b6bde34f88f5b3266af0be8",
+      "kmp_sha256": "ef1858b15808d2a763fc8a31376516b248032bdd8e8d758d6398623eaf6fd812",
+      "metadata_path": "models/rd_dx_122_0_water.bin",
+      "metadata_sha256": "3f5579337f551582966b9ad699a39eefd569cdd1b9da0e9d611f62f8ddd95790",
+      "model_json_sha256": "46087013817679b5ea7a8daa202067786640dd1d44b609bc56fbc02465b227c4",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d",
+      "sky_model_sha256": "1f9213fe0a9eaddf9c83f90ca0f3a300d99a0830283865e796407c893787c9fe"
+    },
+    "rd_dx_123_1": {
+      "geometry_receipt_sha256": "cebdb22f2c2e5d40656732fc77bb45bf1e76a7a358829c9560e06b8422836c20",
+      "kmp_sha256": "e93702381333deff7a9eaf3156bc82eca6e1690bad8394fdfc285ae5b111b728",
+      "metadata_path": "models/rd_dx_123_1_water.bin",
+      "metadata_sha256": "a2056fe95705794601949c036bc200638c4be13010f19331876be82a41ce378a",
+      "model_json_sha256": "7bf7139925fd3f8fb841636e0b5dbba3ff490a3cff3e5c243d2eb4c8a0169d92",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_124_0": {
+      "course_recipe_path": "tools/cook_missing_water_surfaces.py",
+      "course_recipe_sha256": "c44de27906adfd935f6d8fb8b19d791e0e0af07cac329356c83821fbb1706ec9",
+      "geometry_receipt_sha256": "8abe98653ab1a6ccd61d123ea034b695d322ee3838cf3a89a9ee02c0193e8f20",
+      "kcl_sha256": "8609b2e7a39de9ad1c75a1c42d79a9bd0715338f86a10e46bfc902fe1448be93",
+      "kmp_sha256": "38775d9374c0e90546b0a772b07f213803300044a2ca53d6e1553b59ed14841b",
+      "metadata_path": "models/rd_dx_124_0_water.bin",
+      "metadata_sha256": "a6011ee61dcb8262ac4adc3144234c681acc5596561c286d33cc8e0d7ec6ba04",
+      "model_json_sha256": "9863db332dd2689cf0949376f05811239fb124dab1a1a3313a60d59e066cdee8",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d",
+      "sky_model_sha256": "8d9576d396f829d2bf69f7d97751abc353db0cf7ce7a02ac82f13124f9834234"
+    },
+    "rd_dx_129_0": {
+      "geometry_receipt_sha256": "524ab756cd05fae25e04dcac8dba0b78302d12148d7ff66bf0537e6bc112ea82",
+      "kmp_sha256": "588f00267dff4f9c3037b32cfa584e466ec2085ae10a3cee21728e5094967454",
+      "metadata_path": "models/rd_dx_129_0_water.bin",
+      "metadata_sha256": "7970b413aa32394a5d42fd3612888018d4742956dc2496b513ca902d61de370b",
+      "model_json_sha256": "13d2fcc3d0f17d9f4e8c724fbb58e3d5d4a20583f7182ca4fabc739f28b29e81",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_129_1": {
+      "geometry_receipt_sha256": "3402037252dca214d8720b89d2eece952ddcab06d36f48a097035f53c6f3db64",
+      "kmp_sha256": "78b46b9aec334f620d0e1db72ab68a9ed50dcb4e21efdc62225a2d43cdb2b549",
+      "metadata_path": "models/rd_dx_129_1_water.bin",
+      "metadata_sha256": "7970b413aa32394a5d42fd3612888018d4742956dc2496b513ca902d61de370b",
+      "model_json_sha256": "d2804151061b32504acab60c074a15ac6d3bee126dc06977b45f354e20693a4d",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_130_0": {
+      "geometry_receipt_sha256": "678a2778fac7a4249ee82c12bc34cc693a839cde3122ae9222822b530abc5706",
+      "kmp_sha256": "06bedfbb17dbe7e70883549412b811fd6319d44bcaf8bce096cb1e2c9249b21d",
+      "metadata_path": "models/rd_dx_130_0_water.bin",
+      "metadata_sha256": "0ffbdf5c677978311d02e1cd9f6fbe340ab5cadf077cc5a2108a2cdf7958c63b",
+      "model_json_sha256": "dc920462772d1863faf29df25d51af39b723121d01a00ae975a636bad92d3c59",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_130_1": {
+      "geometry_receipt_sha256": "24618737ece2deda47939306e24cd7963d374588ca7f648f0a90e82e1ccad0ad",
+      "kmp_sha256": "06bedfbb17dbe7e70883549412b811fd6319d44bcaf8bce096cb1e2c9249b21d",
+      "metadata_path": "models/rd_dx_130_1_water.bin",
+      "metadata_sha256": "0ffbdf5c677978311d02e1cd9f6fbe340ab5cadf077cc5a2108a2cdf7958c63b",
+      "model_json_sha256": "c484029c7b8aa9b801f7908808acb99a066acd8c375b9d88c5769e9b8e7a91dc",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_131_0": {
+      "geometry_receipt_sha256": "0acbc7a56a4e2e01d61445c19f1b21d87cba31751b22c17ca365ec9af9b87e38",
+      "kmp_sha256": "6f6a130b01ad15904c31d1402932f5be00c24ccca75ce180278a1bd73adcb263",
+      "metadata_path": "models/rd_dx_131_0_water.bin",
+      "metadata_sha256": "d8c4d53251cd967afd5ec73073aad1cde217e04ff4e74eb9ced57391edd0c508",
+      "model_json_sha256": "a3e18c20dad457e2c2b935f501ea6f564e32c4abeb444523095ec03a36488a31",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_131_1": {
+      "geometry_receipt_sha256": "762cb386087550ddcb0673e54d46345d6672f145920e267897ab14b113b629f6",
+      "kmp_sha256": "5ccbb588873b80a13b1b7f92c081dde9b15a9ae0c2e4eaa2b76483e199d3a723",
+      "metadata_path": "models/rd_dx_131_1_water.bin",
+      "metadata_sha256": "69b99ed93a2f7d30cd6c962271a3c48051baf26aead912d9a5d973f52801eea2",
+      "model_json_sha256": "b0c8ddd12aed0bb5ac6a28940003a410f90b4cb59331eaa82aa5b464bd1bc9dd",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_139_0": {
+      "geometry_receipt_sha256": "c7911976ded854fb19d0ea7cc166f5f3e48c189d544acea60221638f54aefe92",
+      "kmp_sha256": "f1514832dc782c11b3933e8141d7a9101453fe5bd21eb2a9b2e2e2045044fb19",
+      "metadata_path": "models/rd_dx_139_0_water.bin",
+      "metadata_sha256": "fd27238f6a35ac523604fe31e83bf8ac87ef4c4d322dd3fb00366efe08fbd9dc",
+      "model_json_sha256": "b2c576ad4813e58a2eb29c24da92b53cdcf2e2afa84b69a885952a5e1e171e65",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_13_3": {
+      "authored_gap_policy_sha256": "22aabc33f89ae50383db3f6c53c7e7ed40861060999fd7aaefcf364bd11a3a72",
+      "authored_gap_recipe_sha256": "8b4c9114a8679df60fee1ae1794e1396a7ac2f94dd7de9c770fde0ff736a4faa",
+      "geometry_receipt_sha256": "0f46d57135744becd37f83d954ae5cd6d1b03c854ba2820c8e6a8574aaf32de4",
+      "kcl_sha256": "ae14fc4efa5226b1075e6796abdfdf90df4c7d6a0843401c338c4e0b9c1bc836",
+      "kmp_sha256": "06d6c706582d76d87a9696c14dd1b7bbd9921bdb3d53776ca52485d44376e2aa",
+      "metadata_path": "models/rd_dx_13_3_water.bin",
+      "metadata_sha256": "aae2fecd4cf19a411740a3fbb5df22493ebc0f21b92e6aa4d6cc994d4ab7feb0",
+      "model_json_sha256": "39ba91f5a1529d41e25da1f58d265853129e7187d1c91bcc5b1a0c1f483859a6",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_141_0": {
+      "geometry_receipt_sha256": "95fec1d7721d31a5608b39bc624bd5635b4b4f55c38b9f7ed1fdc20176e2e114",
+      "kmp_sha256": "4133c5fc27e4ea2e0682e8be3ff859e33985bbd48b20c4d88ed20c1a40c69018",
+      "metadata_path": "models/rd_dx_141_0_water.bin",
+      "metadata_sha256": "5c432f0222576edd46d4e8c4d4dd9e9be4656f92e8cd54f57fe5478f77460f85",
+      "model_json_sha256": "6145b7a34d5ad05691cda8c5471294fdf021faa7c42d46ddc18a7d18188b2afc",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_141_1": {
+      "geometry_receipt_sha256": "8e0b94a272de836b499fcbb917e9a6e467da1b0b83a019e7a47089b75f9e42fc",
+      "kmp_sha256": "8040cf2df99967ce7ba35f89f83549c5781f7d48fc1b42d20a76c849a99b9442",
+      "metadata_path": "models/rd_dx_141_1_water.bin",
+      "metadata_sha256": "c226e9442120a971cc126511c3fa208a2af7fbcc757d5410c34be8ef1a985c31",
+      "model_json_sha256": "89510fd24a9a744fa6c9c77ef493591ca1d01100281a1646098c5114a2f1843d",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_143_0": {
+      "course_recipe_path": "tools/cook_missing_water_surfaces.py",
+      "course_recipe_sha256": "c44de27906adfd935f6d8fb8b19d791e0e0af07cac329356c83821fbb1706ec9",
+      "geometry_receipt_sha256": "a88e20199d2490dcfa615057d96a07a2ef8870fdcd78de750b98813a8d8156d8",
+      "kcl_sha256": "a3a7aaeea1c2389721b5b1668309be4b405fb7c1f7b7533b13c62c8852bef366",
+      "kmp_sha256": "aaeba705358f8da0348021358d3bf36a8334cad2930d6b60c6e37fef6ce46e1b",
+      "metadata_path": "models/rd_dx_143_0_water.bin",
+      "metadata_sha256": "921d2d6f6b8e40e6ef382895d794c1443632882ec021ea3c49c2b3f80defb60e",
+      "model_json_sha256": "a0ff353b4fdcd58ef0b8dbb73caa7f150b6cf09bb6776c4bca35d1d7757d697c",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d",
+      "sky_model_sha256": "7eea1e1b8dbe0d18d95f221c065a75f7060425934e6c1cc662d2d77ba65117f9"
+    },
+    "rd_dx_144_0": {
+      "geometry_receipt_sha256": "4826f683c11e2a3b133cafc78bc0c484d2a6371f78e6c45ce8470ff1387b61d1",
+      "kmp_sha256": "c1d3ac8f6103479866d8e3d779da74b62ca48e7303872d68cffd531044ba1aec",
+      "metadata_path": "models/rd_dx_144_0_water.bin",
+      "metadata_sha256": "790bb35c08c5d55adeee7ef7cce8667086cf6c46dde95b022e5421a412675d48",
+      "model_json_sha256": "e5595e858b4a29e16f65de4d28498cdad4506de6dd8e7103afc5bce2ba5704b1",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_144_1": {
+      "geometry_receipt_sha256": "fdf2ad22eafc0065b99e841d42d65e960a4c4179ea8a1c716a61da81adf33588",
+      "kmp_sha256": "27e8c629173bb746659f9fb1d7404c654d3be04e8781937fa92f3c94cde0584b",
+      "metadata_path": "models/rd_dx_144_1_water.bin",
+      "metadata_sha256": "429808fcac0968c7d981c9d1aa08a740929196aaf2ca15569012e6aec5f619dd",
+      "model_json_sha256": "75b234e572eaab19ba3fb03072ac888a9c084ea286c3042887d8c0f146ae6fb1",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_146_0": {
+      "authored_gap_policy_sha256": "22aabc33f89ae50383db3f6c53c7e7ed40861060999fd7aaefcf364bd11a3a72",
+      "authored_gap_recipe_sha256": "8b4c9114a8679df60fee1ae1794e1396a7ac2f94dd7de9c770fde0ff736a4faa",
+      "geometry_receipt_sha256": "4cb807701119e3746b139eb66722430857a726d85172003200365caddc2c199c",
+      "kcl_sha256": "fa5e0e4fa6648f30b9251c265f3201ea3acb33ed9ec5e299baac2c34cfe1627f",
+      "kmp_sha256": "4c86dcc8fe82cf8f03ae10c0df2b428d26bc87ebbccd369429eb8285f1bd85d4",
+      "metadata_path": "models/rd_dx_146_0_water.bin",
+      "metadata_sha256": "603049623c2a79b2d30696a2f76f26694f6d85a48848060fe1f8cce112fd0d06",
+      "model_json_sha256": "f4bb3382acda0144844e16326c3fa7a5164fe72221355723e22ae846e9f87f97",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_147_0": {
+      "course_recipe_path": "tools/rd_squeaky_clean_water.py",
+      "course_recipe_sha256": "f933284e69eea018958b3cf7a7e0af75d2a800fc8ad7ea2dcf004edaa3f7b1b0",
+      "geometry_receipt_sha256": "b24e0dbc8a2df783e706054ea6af585fb2f368d9241a53ff892dc8e1f5f65801",
+      "kcl_sha256": "f295eb040b4a092a6e4fd87967643c10b30d8a71ceca2dc87a36dfb21b005eff",
+      "kmp_sha256": "afedc93a93127215628004f84646cbf1a5c6121e5a743af9e2b3da7fd11df0cd",
+      "metadata_path": "models/rd_dx_147_0_water.bin",
+      "metadata_sha256": "6ec3c4a2e7a4a6936718d6e2caaacb28af7338b4e4c2b308eb8569d0981fcb7f",
+      "model_json_sha256": "a4878d1174f9f2ceb6f99e17545254fa5d69958cf4b352371521db56d40d2c15",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_152_0": {
+      "course_recipe_path": "tools/cook_oasis_water.py",
+      "course_recipe_sha256": "8792d50a81fb96f15ed184890ab0e49e53ac5c81e276eff8187e1759a7d48f53",
+      "geometry_receipt_sha256": "42834c07381292c51f1959c98a505c3a93e8b2607081538e4827b57c1d1fb6c5",
+      "kcl_sha256": "ef3bf517b2496c62804ee1b8acf6b19ffcd32f4ca26b85df917dd39d59a1cc33",
+      "kmp_sha256": "2dab5289ee986487323e5beef468b582526e2564ea78525fe61cd27936ddbb76",
+      "metadata_path": "models/rd_dx_152_0_water.bin",
+      "metadata_sha256": "a22b0dc8c91a74708186e7d9feb1649acdda6be5c518d5969c2519d8b9893e8d",
+      "model_json_sha256": "cb979f9c0dffa2dc6ddf11b26ec9daff743b58337cf4af5460770ecea47fbe21",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d",
+      "sky_model_sha256": "f7a04fcba012cde8aaa2b69feb3a48625625c5adc7fb0ee38c3be748ddd55f8b"
+    },
+    "rd_dx_153_0": {
+      "course_recipe_path": "tools/cook_missing_water_surfaces.py",
+      "course_recipe_sha256": "c44de27906adfd935f6d8fb8b19d791e0e0af07cac329356c83821fbb1706ec9",
+      "geometry_receipt_sha256": "348cfe59e5f4f4fe1be01a0abed68c58dfed6455dab4e38db6e8da59242a62f9",
+      "kcl_sha256": "0c9c52e0de5d03e416261ab59410ec5e2e8e601a48439d474dc33364c182ee57",
+      "kmp_sha256": "c4f5c90cc682479544d17f812006e082a216c499e961a71e1db3435a2b63b7e6",
+      "metadata_path": "models/rd_dx_153_0_water.bin",
+      "metadata_sha256": "9e3693d5628dc95431524bd04423691eb3f918262260fa532ef676d017746fd8",
+      "model_json_sha256": "b13d2d199ad636bd47af8623c93d340ea8a0c8e958324d4e11cbce1844bbea62",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d",
+      "sky_model_sha256": "2a767462d164c2ab50e2867968af798ba4c8cdd6c5e7077b07e86e75d41dc6ed"
+    },
+    "rd_dx_155_0": {
+      "course_recipe_path": "tools/cook_sw2_falls_water.py",
+      "course_recipe_sha256": "a00f6545e55b7dbd485feb2a36e9b517e31eb0d03eecbd9be41c222cf21bfd15",
+      "geometry_receipt_sha256": "0e8831e5113b6e6d36565afc0eace9c51e11d3af4c23a59d99aa0de5dc270b30",
+      "kcl_sha256": "ee0cd813c979dfbe3cd060b2515e5ce0d6e89b2c7779374d39a004a96b4fca7b",
+      "kmp_sha256": "40f62e0439070cc1de71568e190b4a69ad9b8721c1f07888e0e3c068f7fcc291",
+      "metadata_path": "models/rd_dx_155_0_water.bin",
+      "metadata_sha256": "98902c77e03abd5691c1f3886e9263dd9d7e77b9178ab6d6f059796956eff3d2",
+      "model_json_sha256": "838f7af4588c1eb062f7d6b4cd249e4897026066c58be60786ed0cd6d72cc8b4",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_15_1": {
+      "geometry_receipt_sha256": "2139f2578979a3457c865b35343841d79b88b74cc199e390e88ff2e30294067a",
+      "kmp_sha256": "e56139910639ca615ba7baf8b4602fbeeb6a51424666beb31dd8173fcd06129d",
+      "metadata_path": "models/rd_dx_15_1_water.bin",
+      "metadata_sha256": "fee9fe7fc78fb0252b5a6e4ab4dfda658dd803dc05f4ccc5cd026b5a54390371",
+      "model_json_sha256": "e7f76d52d0ee16b23d9f38b750e7f6589fef7114d6e8a08a88bc4c309ea08b15",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_15_2": {
+      "course_recipe_path": "tools/cook_missing_water_surfaces.py",
+      "course_recipe_sha256": "c44de27906adfd935f6d8fb8b19d791e0e0af07cac329356c83821fbb1706ec9",
+      "geometry_receipt_sha256": "299a55910d81cc8110a21cf335c3d510ccb73857fb413f0c23d7a15c157e8799",
+      "kcl_sha256": "7a0c461c2bf43e621c18952e79fe2dab24390e44b227d6edae876db72682c9fe",
+      "kmp_sha256": "5d4b97ee1303a5da8164f134f7e35bfe4e42988969621da13306f312f7759cb1",
+      "metadata_path": "models/rd_dx_15_2_water.bin",
+      "metadata_sha256": "5a2fe58d88faf792c7bcc86bb236c999a79d2d497d3ced67a6d9d2b73ff92b3a",
+      "model_json_sha256": "3ca113ff4698450a2adbd513dd7ce4729ec7d11a5ec55d561384d7b8276b7fe0",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_161_0": {
+      "geometry_receipt_sha256": "bf4fba1eec93aae17253937b0997fe72af0766a28729d1902022d6b3d755d5d4",
+      "kmp_sha256": "cdf224e4e3d3459cb8f33d89b7e312035d0a8a27a6324ad6d5d063fc74d15946",
+      "metadata_path": "models/rd_dx_161_0_water.bin",
+      "metadata_sha256": "bf451d3f2ba66ee23b4789d52859acdf655ddb157862f3fd8aac64c99d58513e",
+      "model_json_sha256": "c8e0726722722b2f14670e868487efcdd3a0f17f6b93c5f137f63390939d7199",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_161_1": {
+      "geometry_receipt_sha256": "b9a18f73bd653170e4dcfd59cc0655b6f863018604c4d727fb3f813851afee1f",
+      "kmp_sha256": "0f8f6ff78edb0471f0c9955811a77b1626b8dadcd910fcb3db6bf4aedf3fd3c4",
+      "metadata_path": "models/rd_dx_161_1_water.bin",
+      "metadata_sha256": "dbbe8638952ef33bed79538b432389bfdf12f849e7073fbdcd82644d57787a4c",
+      "model_json_sha256": "c8e0726722722b2f14670e868487efcdd3a0f17f6b93c5f137f63390939d7199",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_161_2": {
+      "geometry_receipt_sha256": "a886f37970dfc2811a6228a4cc0cf890fca57d888d076e1739f2ce532de5a754",
+      "kmp_sha256": "10e0008aaa4f696f682aba240d11e0f1d69e7b27a47d5d4f186dbf5d51823960",
+      "metadata_path": "models/rd_dx_161_2_water.bin",
+      "metadata_sha256": "9ecfcb7acfbb9a85516d0fc0c266e21f1b018ddc3ee96dc0fc9671dbdd1ce5c8",
+      "model_json_sha256": "c8e0726722722b2f14670e868487efcdd3a0f17f6b93c5f137f63390939d7199",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_161_3": {
+      "geometry_receipt_sha256": "4983f2f1ac45ebcec6f619a01b283f7817402c6c17fe5685b0acf2845d199598",
+      "kmp_sha256": "09457d60f65293928f1562657948dcb4fcb5580d9af9d1f321991293af343cf3",
+      "metadata_path": "models/rd_dx_161_3_water.bin",
+      "metadata_sha256": "0511aa269c999e8d30d293a35e5597afff981f24aa528fbe6918729ff9a2ccb3",
+      "model_json_sha256": "c8e0726722722b2f14670e868487efcdd3a0f17f6b93c5f137f63390939d7199",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_161_4": {
+      "geometry_receipt_sha256": "ec99e303a9fc65ffd5f4174c0ffdb39fba66952578b5fc9d93407fad802a746f",
+      "kmp_sha256": "041234bfdac73bd3168561d42f4af71de1212ba11cfab21a812db9f8138c1f29",
+      "metadata_path": "models/rd_dx_161_4_water.bin",
+      "metadata_sha256": "73e89fd2ef2d3ac3b3f8c251b08deff5d6213d1466cf7ff521f3c97196b3a455",
+      "model_json_sha256": "c8e0726722722b2f14670e868487efcdd3a0f17f6b93c5f137f63390939d7199",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_161_5": {
+      "geometry_receipt_sha256": "627dd30292543dee9e06cbe3a3f91c3cb4ab4d22ba5a6c34adebf819309728ca",
+      "kmp_sha256": "45c149d58c4f2141004ba708d60431e56d54c10bc53329082e3d7cb1e11d58af",
+      "metadata_path": "models/rd_dx_161_5_water.bin",
+      "metadata_sha256": "6750ebcf1a18cac4cdd83ab96bc6a4e397fc07675a8d431d75bbb4c5fcea57b6",
+      "model_json_sha256": "9e34a1037bf48f6f2050addf3b851c9f87199ba5351b25f3f9873d9867e28f79",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_164_0": {
+      "geometry_receipt_sha256": "8f8588a94cabdce1c7cb91f797016db909dab3be4cb1944c3b9baacf55bceafb",
+      "kmp_sha256": "e9b951a86799478845226dbf395f05c40a6500711b09df574e135707fb4bb3d1",
+      "metadata_path": "models/rd_dx_164_0_water.bin",
+      "metadata_sha256": "8f300a03c532d2fce2989f27720b809b3f3adae63bcd939977030ac7f8186a45",
+      "model_json_sha256": "e58e5ddf91733dfed6d9541fac6d300b9d97c143a95e27686505cd6ad626f971",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_164_1": {
+      "geometry_receipt_sha256": "9f2388748740af8b3332743e8c69d740095e37a6cf84a9d5ae1d9ea83343d553",
+      "kmp_sha256": "57b80e5ceddbbef303bc72da9b009ddc09f0b707585d8d9aa9b029ab9b6d6aec",
+      "metadata_path": "models/rd_dx_164_1_water.bin",
+      "metadata_sha256": "0ab304d5e3c88ffa6336cc3079adcc0f727f96555f35339edf5707ab862b9aab",
+      "model_json_sha256": "f70d766ba66e667dd464164622f4f63f74a23cc38d378c495732f7f5911d5c1c",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_164_2": {
+      "geometry_receipt_sha256": "ac93b0841a1d7ac216aa8dbafb59c63f14afb7e16d7c6be4eae205db4b43a4d2",
+      "kmp_sha256": "8bcf6237d07ec609008e28fd29db278cc04bcb83d3869d1b2464365ee468d2e3",
+      "metadata_path": "models/rd_dx_164_2_water.bin",
+      "metadata_sha256": "6ed57a616396703dc42ccbced18c183d45241eb8738c247d44adf35cb3d92542",
+      "model_json_sha256": "f70d766ba66e667dd464164622f4f63f74a23cc38d378c495732f7f5911d5c1c",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_164_3": {
+      "geometry_receipt_sha256": "b2b8a312fda56fa48d5582d1e269e00e5734b7849b86cbd98aaea80a3dce9e1c",
+      "kmp_sha256": "a83d3e8b46755a4de9f0fc47693252ad694d2ff1c6a8c46c434ad6e600c6cc52",
+      "metadata_path": "models/rd_dx_164_3_water.bin",
+      "metadata_sha256": "f54425fb91b76f8546266d0aebc85cf3ccb6793ab32b7ddd490aa890107c7de2",
+      "model_json_sha256": "f70d766ba66e667dd464164622f4f63f74a23cc38d378c495732f7f5911d5c1c",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_165_1": {
+      "geometry_receipt_sha256": "8b495dbc6b01c5c292b0b2089b074c8eda71d3df03e035e07e1ca23912195a8d",
+      "kmp_sha256": "c6399d6179c9f3a9f4a30b264f450b39c4081fb04661a0ffe84c5e837079a5c7",
+      "metadata_path": "models/rd_dx_165_1_water.bin",
+      "metadata_sha256": "f678a43f94d7419273dbe62ec3c4254ed11e7665bdc20b26be0f1e1d53adcaf4",
+      "model_json_sha256": "d1fe4a103aaa0954a3ccfe97dc1c6417099ce24081ce7e86852bcfe218ecfe4c",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_165_2": {
+      "geometry_receipt_sha256": "ca6d47ade2c0c15077ce7cee55e07c459a08d91e88134a2ba23d6ab3e208a834",
+      "kmp_sha256": "dfee17baa7eb61dcf75729836994a60f914ee8ce7069157d2885b4f470d92f00",
+      "metadata_path": "models/rd_dx_165_2_water.bin",
+      "metadata_sha256": "9201620fb2be66bba2cfbe877bcdcc72dde59b18ecc543d3f089710056bd14a5",
+      "model_json_sha256": "d8b38d2761800b7ae23f207852fca33f1d11729b2f8381b75c9d334c4bd85c95",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_166_0": {
+      "geometry_receipt_sha256": "6ef3eeff196c9627236befba55bd7dfee3233cf552de2586b4930d918322fc34",
+      "kmp_sha256": "434dcb57d0f026927e7697499ba1357c661cee22828af4b69d381bf2b738b9c1",
+      "metadata_path": "models/rd_dx_166_0_water.bin",
+      "metadata_sha256": "f651cb49dd1a67e1ba112d56f9a12d21384d8ccc4097f5c5f17962759484be3d",
+      "model_json_sha256": "1c4d17ee297048df06ee6a4ec51aa817b255cd43335122e77c365e76b50a4921",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_166_1": {
+      "geometry_receipt_sha256": "0271b9ffa4715b80c9c8e3a2aadb0406d59d0a5832c7345a61029b101d37bb99",
+      "kmp_sha256": "501bb1751378cc6f4596d69127a8f59590b7073fc89c67487d230e0fda318931",
+      "metadata_path": "models/rd_dx_166_1_water.bin",
+      "metadata_sha256": "716c791a18f32db3c3ec976a0c0a1459895346cc53027bca05c43e65fe5a51d4",
+      "model_json_sha256": "6ebb9f5cb734923637e265e47cc5646487e4f3f05b4ffbcb46806ab74e748def",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_166_2": {
+      "geometry_receipt_sha256": "3ff6954008b9614686bfba271f1e92320283235d7030d37c116afe2a508ade28",
+      "kmp_sha256": "8b33020f0917849abe49042803ecc106fdda3db7af3900dec4ce8de887f26eb4",
+      "metadata_path": "models/rd_dx_166_2_water.bin",
+      "metadata_sha256": "db331b88bf4127c3ff1ff10bba028cf8809504469083bce6dc92eba2545c5e81",
+      "model_json_sha256": "71ca8ee06c162656d3b842f4522c1891463387090f0f76dca0ffc84d6ce2b6fe",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_167_1": {
+      "geometry_receipt_sha256": "76c3798fd65d7a10ee28835f71a00a084d9789dd530d6fc6eef8f4d787649f6f",
+      "kmp_sha256": "36957724254c6a3e1455eb634ab9f67b5116518d50064ba36444afb8dc69e81a",
+      "metadata_path": "models/rd_dx_167_1_water.bin",
+      "metadata_sha256": "fcbbaccefca72c10eb6432338d96420948fb3ab80f08ac8a7e38acde8aa26dd7",
+      "model_json_sha256": "6180f4b3e722689971bed68f3b0a2b30a04b900f47b20af4b64b56fc3697845e",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_167_2": {
+      "geometry_receipt_sha256": "d62fc5892786db2f2c3fcf1a46bad7a952b216aacd81fcf957b6f68416bca829",
+      "kmp_sha256": "21175c2b0c96f378663d21318476e71ebc5b2872485d7c43aac0001f148c1342",
+      "metadata_path": "models/rd_dx_167_2_water.bin",
+      "metadata_sha256": "96cb5e4e9ee8330dbee376d2fe4ba4fd6c09caf48ff2444581f99b996e17c42a",
+      "model_json_sha256": "5815584daf370a4fea571231327fb119d8400cb5032de1afbdbdb094a130a03a",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_167_3": {
+      "geometry_receipt_sha256": "7db27f6d0a10dd64d9d7e8fb1e12d07c8cc479ef8732ad9c60811b51dbe8100a",
+      "kmp_sha256": "157d7bef3529dedfd695df881c817543a0d3e287a18e23a4636f4ac167e7279b",
+      "metadata_path": "models/rd_dx_167_3_water.bin",
+      "metadata_sha256": "31b58cb9793aa19170986ac5e6b140280d9d8c57436b675597e113356742b7d5",
+      "model_json_sha256": "4d93d10e8876878028da216f4d31186b69ffa64ddfe771fc050dd8ff37ccfe80",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_168_0": {
+      "geometry_receipt_sha256": "c6625b8896bbee86ea80d8f60a9ae1cfb26ae465ae9e8fdf1d835c980c524f66",
+      "kmp_sha256": "86b53a2babeffc4db7be316bd2fd505f4807b40b36663d5d859db498cfa4f820",
+      "metadata_path": "models/rd_dx_168_0_water.bin",
+      "metadata_sha256": "d5e74f4655e40d30e1f3db304b43cb40e7404b1fcc04c996e5471ba20a6714a9",
+      "model_json_sha256": "5156faa1f7b54abd3fc1a8991355f51f379f0ece65ce39f1ff1c08956c1d76e0",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_168_1": {
+      "geometry_receipt_sha256": "9809644b65e95aab9e2c02ae771418f0d422fac6fe34e44babc5d5a8044872d6",
+      "kmp_sha256": "b2db563ea933bfe95cf665cadb05745c751a46826407315f25ffc69a5c4766b5",
+      "metadata_path": "models/rd_dx_168_1_water.bin",
+      "metadata_sha256": "970223f7d50105cdb9dd1c645cb3806e06f7fd50138fcd7a484bff9fc5cb6628",
+      "model_json_sha256": "21a9f008ed92306cde2273ffc7c4d63a31202d9db3ee9862baaa3bfd79e64f14",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_168_2": {
+      "geometry_receipt_sha256": "54fbb50b8f48f3fa0de0e93149125cda5b84550a3b6781ff409666d5a5f41c57",
+      "kmp_sha256": "9eb3f78e89e2403974db1e6eb7ce3c9e7373bf1321aad686a7b451ea6ff1fc2a",
+      "metadata_path": "models/rd_dx_168_2_water.bin",
+      "metadata_sha256": "87b16c59c64ee5fc6f07fdd957f97d14556c94fe4b5a45abe402b4304511a4d3",
+      "model_json_sha256": "21a9f008ed92306cde2273ffc7c4d63a31202d9db3ee9862baaa3bfd79e64f14",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_168_3": {
+      "geometry_receipt_sha256": "0e20dd06a9f1acfcb8489f6cdf8fa61061f1c51b1a0d673cc430d65eac766f46",
+      "kmp_sha256": "35879dbfaa49b5db3252d1f88f59c2e0ee3e6fbd984060e45bb9badae78a8b64",
+      "metadata_path": "models/rd_dx_168_3_water.bin",
+      "metadata_sha256": "4f83eba7b06f04a7975d57bd186bf685683e738167101475c5b5265e5d26d69f",
+      "model_json_sha256": "21a9f008ed92306cde2273ffc7c4d63a31202d9db3ee9862baaa3bfd79e64f14",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_169_1": {
+      "geometry_receipt_sha256": "b63e7b5653181bd44353fbd39650b594460842f80e05604ad5e5c241e9fc20e8",
+      "kmp_sha256": "d9a137a63e071647fb993ec029e277557f0fbe9d7ab6ea81335395f40e032d7b",
+      "metadata_path": "models/rd_dx_169_1_water.bin",
+      "metadata_sha256": "86152a1075327af0179c29fe1339d101d66eea40c247c321e4ed91449b3e6e88",
+      "model_json_sha256": "219f460296aea249128aeeb8f0c9511ca33605f13ba9e9559b62a9d48cfe3f5d",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_169_2": {
+      "geometry_receipt_sha256": "88711bcc33bf0dd21c932614d0433098da88146cf15fa44f789fc0ea3b499ed8",
+      "kmp_sha256": "d9ba7ecbefe637f009a6c7520bb1f2c0e6f9f31222ecfc41d31292b795d590ff",
+      "metadata_path": "models/rd_dx_169_2_water.bin",
+      "metadata_sha256": "ab1cbcbe2bc0d803c344e329b131c3c25a0ac3dd649e976bf3e31a4657079c3e",
+      "model_json_sha256": "307f324127a20863fd200deb5d73ec77267c3cd951f9eb32fb17596fa7edfcf6",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_169_3": {
+      "geometry_receipt_sha256": "3fb15d44d48d8c2b0de1fa13989fbd9089ea4aba619677777e6a043c10b11c04",
+      "kmp_sha256": "e33ded50d92365cbe67c39b4166d06947f9b59e873442634547bb06e02f723ba",
+      "metadata_path": "models/rd_dx_169_3_water.bin",
+      "metadata_sha256": "1ffe4472c37dc85722ed09a72e6b8059b1335e13511aad3a6bdd2197231d1761",
+      "model_json_sha256": "19c354f7f666ef10b27632f8e2c27167d041f251b99ee758f85a7ce092b22066",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_16_1": {
+      "geometry_receipt_sha256": "5cc4f406d1341bfb995556a2b97f22a0ae1adf12d0ae48150cbb8b9f25767b68",
+      "kmp_sha256": "50d3406b6ccdad4f96d614393f72e5b579daed67b1137dfa53219c99d53bbe57",
+      "metadata_path": "models/rd_dx_16_1_water.bin",
+      "metadata_sha256": "2206df3db9d4db2a6afa85e226b897b9c393843c4bd9909b29e155710e5e2bb9",
+      "model_json_sha256": "75032ab6bdc7a727f244a02171f8c4352377a813dd1b808a115ad8135f1e77ef",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_16_2": {
+      "course_recipe_path": "tools/cook_missing_water_surfaces.py",
+      "course_recipe_sha256": "c44de27906adfd935f6d8fb8b19d791e0e0af07cac329356c83821fbb1706ec9",
+      "geometry_receipt_sha256": "72857f758bbd5cc9bf6246f953accf15b3b6ed466c887738c7873db130c4838a",
+      "kcl_sha256": "ef2a34b796cc781e61c207d3594e39e83c004beb6a9bd1e9b79ec6b2cda8c646",
+      "kmp_sha256": "d0d1131589629bfc1191acc4a56f777f8907404dd62c912b6885d5fa50d3dc77",
+      "metadata_path": "models/rd_dx_16_2_water.bin",
+      "metadata_sha256": "ad1cc673caf42bc2b4d62c0823371aed980deb811faf04a4330a7f9bf29b3686",
+      "model_json_sha256": "cdb457cfb838abcb37ecc01058d5bd3d8ad7c13017b39e7431301942197e507e",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d",
+      "sky_model_sha256": "e2ca9f7c53101b59d34fd66dfba9061227dba6936831784a7c390470081b2e82"
+    },
+    "rd_dx_170_1": {
+      "course_recipe_path": "tools/rd_bangkok_feedback.py",
+      "course_recipe_sha256": "502b30849c8bec4d897c3b80e02f7190c4343e3149819a077f4b77abb18d1339",
+      "geometry_receipt_sha256": "989c53b3907f98fb5020f7f0609d05da270c24b111e15d12337b41ac7059ba36",
+      "kcl_sha256": "2df811b900d094fd45d5b7426cb5572372df3479023d9b0cdd0c0244e4d34cff",
+      "kmp_sha256": "74d3561259f62cc3fdae1c4503dd64b587d8bd1ab48ba9e992e176ed5c4fa655",
+      "metadata_path": "models/rd_dx_170_1_water.bin",
+      "metadata_sha256": "11dd2edecfb1f95dad0364dfb6ce0aea83daefe8c3cecbf4818cfa39d3129380",
+      "model_json_sha256": "86a0e768b9cdc9ce5f174c716dd94ab297071f0166113e7091a3685928dc8140",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_173_0": {
+      "geometry_receipt_sha256": "b68580207f6f4b081fd26ab2502fc9eaf948b406706be10628c47ac28f4c1ba8",
+      "kmp_sha256": "640a19910b8af7314958e7e138a4271e0fe247a9dee922f474fb0dfe5486c2fa",
+      "metadata_path": "models/rd_dx_173_0_water.bin",
+      "metadata_sha256": "9ea9ad13707adcdc8eceeab1bed7004c9177b7320f27ddc9a09b21ef3fc0bb4a",
+      "model_json_sha256": "a920f0b6777d6c38df9a2ec063c21fc6621c4eeedd2d722557db9a8b61890b53",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_176_0": {
+      "course_recipe_path": "tools/cook_missing_water_surfaces.py",
+      "course_recipe_sha256": "c44de27906adfd935f6d8fb8b19d791e0e0af07cac329356c83821fbb1706ec9",
+      "geometry_receipt_sha256": "3aa3635088c8fc8e65774305a12e74d6e88b0ea82f3a9a12584ae3d0523c3a6f",
+      "kcl_sha256": "f2dd7b65b1901d032e6011396ab5ba1efbdaa599d574d2a2b98b8554295f26fe",
+      "kmp_sha256": "fddee8a56a98b47fd4ec8ba2c5fee84a9dd74650a47706382f39c4d296177a62",
+      "metadata_path": "models/rd_dx_176_0_water.bin",
+      "metadata_sha256": "f7b24035bfd74e489df32068f6f3a09172ff6c51da6aaacae6159cee5aa4b67e",
+      "model_json_sha256": "8d9dd10b7964aa52e869a853c9911ef94c0ec450a932f0a2eeca24edbe7023d5",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d",
+      "sky_model_sha256": "c67c446fd3c1fe19c40e46d9e2b536b05b6fcfc9ddf9df5447993583caf2d3c9"
+    },
+    "rd_dx_176_1": {
+      "geometry_receipt_sha256": "bf66d540def3bcf42af02cab7bd700098ad81e878569aa72893864a968bba99f",
+      "kmp_sha256": "e5aa0a501d36d1e05f9237343ae3fdca0ec31134c186f7417889e22048d681bc",
+      "metadata_path": "models/rd_dx_176_1_water.bin",
+      "metadata_sha256": "914f2f8931c1e4526e55c0697c82410a2e0b24523d1909a1b51150ba3419ef04",
+      "model_json_sha256": "0282afc614b812e93172cc9a18b50040d06e285ca348af9b991aaa11f9ca5db5",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_176_2": {
+      "geometry_receipt_sha256": "c3cdd9259ce9443d963fcad6f4987bc1cd853aa8efa26cd7a7525fe0b8b5fb4c",
+      "kmp_sha256": "c83bdfe19bc7cb8031fd4ff3e90736c8b192581db2e99091c7993f9a992c6297",
+      "metadata_path": "models/rd_dx_176_2_water.bin",
+      "metadata_sha256": "4793f43458de79e27662f436b1ced4dcba31f26e2b1a6ac336e745862265fe29",
+      "model_json_sha256": "0282afc614b812e93172cc9a18b50040d06e285ca348af9b991aaa11f9ca5db5",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_176_3": {
+      "geometry_receipt_sha256": "7a46665cd6c901d0391c504b7daf74a148a442dc60548544b85b5d212aa86972",
+      "kmp_sha256": "04f48e1bbf2cb982831c1b07e7115d6942829296392688c85dd3c28a0a970f47",
+      "metadata_path": "models/rd_dx_176_3_water.bin",
+      "metadata_sha256": "479db2b5950fc8bf4db55bd251c67f536c9e136f04207ed90096df3d519a1c5d",
+      "model_json_sha256": "0282afc614b812e93172cc9a18b50040d06e285ca348af9b991aaa11f9ca5db5",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_177_0": {
+      "authored_gap_policy_sha256": "22aabc33f89ae50383db3f6c53c7e7ed40861060999fd7aaefcf364bd11a3a72",
+      "authored_gap_recipe_sha256": "8b4c9114a8679df60fee1ae1794e1396a7ac2f94dd7de9c770fde0ff736a4faa",
+      "geometry_receipt_sha256": "4e0922ed657f5fc442a3722f131a5fc72b2b681da67d9be177a23ddb8f284e2a",
+      "kcl_sha256": "c128f5f8b90128a6f9b0e574b1d92ce44e3e5767fddb0e8304e9ae4b4643bac0",
+      "kmp_sha256": "6001121da10275996afaf2281161ad6857d4d8c12bfb5f708902313f8d5d26f1",
+      "metadata_path": "models/rd_dx_177_0_water.bin",
+      "metadata_sha256": "0d5a34104b1c1d3c68a7839201b3087e51942e745fa5372b358f964a6c380f2e",
+      "model_json_sha256": "cd9dc3cefc3cb6bc41619bec02ef125aa6120c65d958fe5fa3fbdf355ee92479",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_17_0": {
+      "geometry_receipt_sha256": "2ce8470d83dd2a6f9bf41842723fa93528ac4825c111adf5727a3df71d2ef028",
+      "kmp_sha256": "95655f3e5445a73f3f60aac7beddbeda0cca0e7f8bb6ad296dd82f868fb77e07",
+      "metadata_path": "models/rd_dx_17_0_water.bin",
+      "metadata_sha256": "443557ac0398ae1a0866640f47b83d9344224ac134e386ea08e7d8c14a53e3b3",
+      "model_json_sha256": "46d4b6c24d1e3ff44536497caef983339ce032d5b10b80ff19055b44b607fef3",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_184_1": {
+      "course_recipe_path": "tools/cook_missing_water_surfaces.py",
+      "course_recipe_sha256": "c44de27906adfd935f6d8fb8b19d791e0e0af07cac329356c83821fbb1706ec9",
+      "geometry_receipt_sha256": "d3ff19415ec1c42dbcb3a824fa9c63349d33fecf05b62ad804c9ca3ef5b12fbf",
+      "kcl_sha256": "9a951a6219d12ac8cdbd0e859c3967b456ac8929e34b7e12a8cc47c18668d589",
+      "kmp_sha256": "a2a6661d559be8a5dfcbdfae1bfefd880960840b87dfddf0525a05a35008e884",
+      "metadata_path": "models/rd_dx_184_1_water.bin",
+      "metadata_sha256": "845fbdd23cafa7cb2f75f7bd14d1b3e57561dce20ee41ec88958d45d2657aeae",
+      "model_json_sha256": "1982a26a44d06731961e2819f252c19dcc251d06097b5090aedd4403cc441831",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d",
+      "sky_model_sha256": "41b93dddd72cf609191e8f2aa8c4609365883566d64d8bfa09619d8fa62dc4ae"
+    },
+    "rd_dx_187_0": {
+      "course_recipe_path": "tools/cook_missing_water_surfaces.py",
+      "course_recipe_sha256": "c44de27906adfd935f6d8fb8b19d791e0e0af07cac329356c83821fbb1706ec9",
+      "geometry_receipt_sha256": "477622744faf3988ea50ee915a77295169ea6ffc1d89fd5d6b57a001c1ed9c80",
+      "kcl_sha256": "88cc2620d6271a98b331a3a9ee524335aa7c0e4914ec7f18bdcdcc5226875bf7",
+      "kmp_sha256": "58d6925c0dd0cd6a8602a4272568146738bb922e61ee9d59cefe4dafbba6da5c",
+      "metadata_path": "models/rd_dx_187_0_water.bin",
+      "metadata_sha256": "58cf24ed1e4dba69b5c9640efde904e9f8a3c359013921924b6c8cf2ca4724a1",
+      "model_json_sha256": "cea9e68a1d0431a75f5a27aacae547b96feb22e9f9b70d80a334e5fb153139fd",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d",
+      "sky_model_sha256": "2cdbfe89979fa2e5a304ca64760c3f4c767c7847cc696e193d730bf54f3354cf"
+    },
+    "rd_dx_188_0": {
+      "course_recipe_path": "tools/cook_missing_water_surfaces.py",
+      "course_recipe_sha256": "c44de27906adfd935f6d8fb8b19d791e0e0af07cac329356c83821fbb1706ec9",
+      "geometry_receipt_sha256": "129e520b5aa176472152b057214ec4e43dad62147b1f019213ec1a231dc96fe7",
+      "kcl_sha256": "f24108d7f2dd869dc82de15281c08fb638a17094d7d7f8851e848e3763aa0f81",
+      "kmp_sha256": "6512a451022b6cf6d3a82b940c1e4b028aa9a4085d4a42bcf741e1dce8cced1e",
+      "metadata_path": "models/rd_dx_188_0_water.bin",
+      "metadata_sha256": "23e5e4b94d27984071b9d938c185f4f53e2f199199dd3f028e7fc9bdbe8ad467",
+      "model_json_sha256": "ab21a6c946ea66c42d2f30a6f277319ed7bffd9639e3253ff24c98db19a4a107",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d",
+      "sky_model_sha256": "bdca5eb51b7ed87fcccdb588f28bdb20efdfa0ac96ff50317b8a829683825c48"
+    },
+    "rd_dx_18_0": {
+      "geometry_receipt_sha256": "0d7b3f7a1a82a8c7579979763b2b9f34a31901d3cb7e4f4d6de2aa35d872e377",
+      "kmp_sha256": "9dfa07675af0b69ed0f9fe5aa24baafb84f4b5fda734921ff747515d57cd6b27",
+      "metadata_path": "models/rd_dx_18_0_water.bin",
+      "metadata_sha256": "43b15b9d3c7fc37e60eb4a5426a86e6eca84594da8eae427add148bd14a8752f",
+      "model_json_sha256": "7d854e487f326dbc6d4766d6cf56fbb65824891674e7ea6c32bf60d45abc9b74",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_18_1": {
+      "geometry_receipt_sha256": "df98b211dba3e10110dcdf961830eae9e964ff03f635d8f257fcbde4d035d987",
+      "kmp_sha256": "b081b1619e6999e9511c8f09a5130cfc6a52202a1992b75e7b655977d587c0a6",
+      "metadata_path": "models/rd_dx_18_1_water.bin",
+      "metadata_sha256": "003cb924ad86b2f36043e41ebb033a36f06f93cfb49290c87819f99974362699",
+      "model_json_sha256": "ccf95218a8cb90f4c8e0d4a902237f1f4bbe0c68ebebf7bb5f3f6ddd725cb238",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_18_2": {
+      "geometry_receipt_sha256": "05e571778556b41a678cab974c0595034c5f1a08f0ef2729a176ec7e7e017fd9",
+      "kmp_sha256": "c2be902f66d7a9b9d1972c06b15bf6ddfaee33ffd8b7f4f34e3b01f050d353b1",
+      "metadata_path": "models/rd_dx_18_2_water.bin",
+      "metadata_sha256": "43b15b9d3c7fc37e60eb4a5426a86e6eca84594da8eae427add148bd14a8752f",
+      "model_json_sha256": "7d854e487f326dbc6d4766d6cf56fbb65824891674e7ea6c32bf60d45abc9b74",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_190_0": {
+      "course_recipe_path": "tools/cook_missing_water_surfaces.py",
+      "course_recipe_sha256": "c44de27906adfd935f6d8fb8b19d791e0e0af07cac329356c83821fbb1706ec9",
+      "geometry_receipt_sha256": "94028776407e5da730556afe999d1285ef4c269300b3f310e17b85ebcc5519a2",
+      "kcl_sha256": "4c6abe3fdc95857aa56fb2436ca45e46389e42a79e44e33b20f402034cbc58cc",
+      "kmp_sha256": "98d458bcd3b023b463b10f8c5af8df42e3f79049f7cc8db31d4da0f97ae6e802",
+      "metadata_path": "models/rd_dx_190_0_water.bin",
+      "metadata_sha256": "58b35bb635806792f89181e91de83a044377109f6d594720590a36e6c0b7e3ce",
+      "model_json_sha256": "65273ef2e63511524ff7bfb568d44b8ed8aadf98acd6a1d72bf42bc0f9f19ecc",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d",
+      "sky_model_sha256": "da4762a77d3d498341f707afb1d89f37000f8866bf47b8a20e8c95764e506759"
+    },
+    "rd_dx_190_1": {
+      "course_recipe_path": "tools/cook_missing_water_surfaces.py",
+      "course_recipe_sha256": "c44de27906adfd935f6d8fb8b19d791e0e0af07cac329356c83821fbb1706ec9",
+      "geometry_receipt_sha256": "44c734931df8960d8b7825c1a370f57bfcfbc1a25350f24a13548a75f5c5fafd",
+      "kcl_sha256": "4c6abe3fdc95857aa56fb2436ca45e46389e42a79e44e33b20f402034cbc58cc",
+      "kmp_sha256": "d84ab354f04835aecb48a0f912d0a028a78de796b86e31e8e042a9e87d221666",
+      "metadata_path": "models/rd_dx_190_1_water.bin",
+      "metadata_sha256": "58b35bb635806792f89181e91de83a044377109f6d594720590a36e6c0b7e3ce",
+      "model_json_sha256": "65273ef2e63511524ff7bfb568d44b8ed8aadf98acd6a1d72bf42bc0f9f19ecc",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d",
+      "sky_model_sha256": "da4762a77d3d498341f707afb1d89f37000f8866bf47b8a20e8c95764e506759"
+    },
+    "rd_dx_1_1": {
+      "geometry_receipt_sha256": "7ec191119eb5a1fddebe8566229e7e9a092747656b5ac367422f7fc420246521",
+      "kmp_sha256": "82d49196f9a8145d109ea74ce1bfb979b8b141f5e9ebbbed15b18636d6be7655",
+      "metadata_path": "models/rd_dx_1_1_water.bin",
+      "metadata_sha256": "de11a56ebd4845e084a71adb729ad3ffad5a509227d7863d7aa0c16e64ab3ac2",
+      "model_json_sha256": "46763b109dd4fe127a8e4663321e3311f8bb83a3dfc38e689a64377360ed3f81",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_1_2": {
+      "course_recipe_path": "tools/cook_missing_water_surfaces.py",
+      "course_recipe_sha256": "c44de27906adfd935f6d8fb8b19d791e0e0af07cac329356c83821fbb1706ec9",
+      "geometry_receipt_sha256": "d4bb57086206fda86ca1ecb7735a3d3bc569286fbde302e841954b4b4ae5257c",
+      "kcl_sha256": "98ee64f1ff7241a9e7ca4caa596b2ef8b57a2db220550e8b4b8125e36d0d7593",
+      "kmp_sha256": "9e8557820f353ea846fc33f64d91972a42d9eb5406750241cf2ee588cde9f1d6",
+      "metadata_path": "models/rd_dx_1_2_water.bin",
+      "metadata_sha256": "91162f5e329601f4f2b5771dafadcdebbb0c8a240265de644d2d98dd4509f454",
+      "model_json_sha256": "5f6981fd360178e145b5dd239721d48fa43791e6ad2d10b9e9c7cb4a1fd6adc2",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d",
+      "sky_model_sha256": "2dacb04028eee9c494143288d5f9e78f458df1f9396aea4cb245382d109e8c3e"
+    },
+    "rd_dx_203_0": {
+      "geometry_receipt_sha256": "6babbf846461cc88e045e371b4b5738db192662a7f9226376966cc9881d6f0f9",
+      "kmp_sha256": "a14cbab2383006794d2605613058771a9243c8ea23b509de86962f3e3e48a4ee",
+      "metadata_path": "models/rd_dx_203_0_water.bin",
+      "metadata_sha256": "9eeb9cff6f480c8efefe7ba64304eb6cc201675887ff245084bbd9f355e5f65e",
+      "model_json_sha256": "8afefe23730e65e6263c3be7f885a1a808938c289c1687df2870de0411ac13ce",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_203_1": {
+      "geometry_receipt_sha256": "8c6da67415eeb8dd6cfeb5d0d056afe2c1c5f0270e3bb5f1d1a7439902c4942c",
+      "kmp_sha256": "321fc0758270bb6f81665c4a578af883f15ae979a385a0efca73fb524ef10bdc",
+      "metadata_path": "models/rd_dx_203_1_water.bin",
+      "metadata_sha256": "18f99aa499215eab3c2d893d1f6a5503e1ca7cc9e77e325c537a84a9728d3169",
+      "model_json_sha256": "14c57a6e16065395bc195bd256b53be103d5f2a0b0f5b9a12a336628ead023d2",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_22_1": {
+      "course_recipe_path": "tools/cook_missing_water_surfaces.py",
+      "course_recipe_sha256": "c44de27906adfd935f6d8fb8b19d791e0e0af07cac329356c83821fbb1706ec9",
+      "geometry_receipt_sha256": "802106e53a8e393211fa30e4525d2f123e007e2f5ff1acf487639960c176eb99",
+      "kcl_sha256": "d60f2746efb0d2a959b10c8795e0d88abbc3f363d69a3b29d1b3092024158999",
+      "kmp_sha256": "473484a5531707f299c68805fb2ab6673cfdeaea744cf2d0fcf32be0c63ff02e",
+      "metadata_path": "models/rd_dx_22_1_water.bin",
+      "metadata_sha256": "4221443d8cd4ffddb7d5e5d068806b5eba9dacaa9b1fa0f5629058320f768768",
+      "model_json_sha256": "e2c03e7345abe6385a77bd6c992c77aa5cd54fc4c61da5a758b3c377c04c80d6",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d",
+      "sky_model_sha256": "c1f51d2a88f3bb27d5b72d261bdd9b3b2c2ff90042c2228c3ce31809ff952e01"
+    },
+    "rd_dx_24_0": {
+      "geometry_receipt_sha256": "7f3c5cce66285a791b91e078c447b3f21e6d6a928350871c7ee0eff1a1ea6dfe",
+      "kmp_sha256": "f5dafd2b8af9668abc3f9d4c7241ddc3605ef20f5deec43b13c025e0c92e0bbd",
+      "metadata_path": "models/rd_dx_24_0_water.bin",
+      "metadata_sha256": "83bb99d6d41f86dc2d9be62341d6ecff0a1389d267c50cdaa5b224698b64b9ea",
+      "model_json_sha256": "4a9970d5f72347b5d49c8270d3cbb9a01719fab5c608a15f1436960ed5359150",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_25_0": {
+      "geometry_receipt_sha256": "451f7286c06f7beaafe94f2d1009aa53b707f30e3dbba29a60a210c203826b22",
+      "kmp_sha256": "9a1aceca20c1bb8f777a8dfb76091b3acc103fe4d11ae529d0b32990538d919a",
+      "metadata_path": "models/rd_dx_25_0_water.bin",
+      "metadata_sha256": "8623a9023c7532ca46df94084fb9555ccc6ad487ca226ff23fddc9626e879f58",
+      "model_json_sha256": "91d9349ff655d05b3df3ccc77182f6e6887f24436a1225b9a064b99b38dccc9c",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_25_1": {
+      "course_recipe_path": "tools/cook_missing_water_surfaces.py",
+      "course_recipe_sha256": "c44de27906adfd935f6d8fb8b19d791e0e0af07cac329356c83821fbb1706ec9",
+      "geometry_receipt_sha256": "9ccf924b161973bb0867c678c119fb19a530e0bb138f579e3ca546105cbbe6af",
+      "kcl_sha256": "8e4707e91c318f770a5367c41780f7aedd2231bf51b9d2db0ef8b8815cab7594",
+      "kmp_sha256": "a43b00dab7f072459bcdd18c3dea3d78be8a62f727dd92e5cf199d25976ef5ac",
+      "metadata_path": "models/rd_dx_25_1_water.bin",
+      "metadata_sha256": "06defb3090129ceffbb9026019bfa0f02334717d2cfb145c131a472585b85c39",
+      "model_json_sha256": "57e505589193e89d8d58082b255987cb716abb58cd4b96bea1a596ae236e4aec",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d",
+      "sky_model_sha256": "af83322707f36e7f8bde5304b942f4e2547b7582d615d84b515b0b61bb0ecdc5"
+    },
+    "rd_dx_25_2": {
+      "geometry_receipt_sha256": "a3ad824a30e370c8df7054787f105384b0b326d15dab399497c046596c03d0f7",
+      "kmp_sha256": "d963d4546f80f1c58c11162f07861aa7626e3d91cef3378bb637dfb9ea19088f",
+      "metadata_path": "models/rd_dx_25_2_water.bin",
+      "metadata_sha256": "9a96c4f0a1cba28b7d98d8f0134c9aac4d57b93719cef7eab53f627423e7d337",
+      "model_json_sha256": "7f376d42c96f5062f5d3185d0bab51c59c6a96ad72f32d1731f96b1e628e5221",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_26_1": {
+      "geometry_receipt_sha256": "984fcaec114216bb3892d5bdedc4ebbbc9bd596655ff3983149c66cdd5b07074",
+      "kmp_sha256": "8166ebdfef480292c28664c880840b937f171d0d923763395a8b1fb891afd64b",
+      "metadata_path": "models/rd_dx_26_1_water.bin",
+      "metadata_sha256": "43458d85a46e48ec459e395c0427fc364f975ba32d1380ffb069b4532bbe8e99",
+      "model_json_sha256": "461cf9818fd4e39b21032871346d378180f5383aa7e67a0b197c999d0687e641",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_28_0": {
+      "geometry_receipt_sha256": "1a3b8cf151df7d14770bcfd74b3a6db3e2757b02b9927a37f6e3cf066140960c",
+      "kmp_sha256": "be87fd80701be53ae4c107d14c757bd929377b16fa49d03ef9594443994f2bdf",
+      "metadata_path": "models/rd_dx_28_0_water.bin",
+      "metadata_sha256": "d9f8c73d74f11ad53bd6a73634665760ff8c31ac733ce097dcf472bf9d5ce649",
+      "model_json_sha256": "da02c72fae971acc1ed6d9ed39fab04ef3748d29d83f76ab0588c8c3cde8eb6d",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_28_2": {
+      "geometry_receipt_sha256": "952ac715ea4be28626d315250c22cacc089c948c6d08985d2ec81c0e5e2d7e12",
+      "kmp_sha256": "75e409075bff03429c63d0c27f3e6edda8bae40cf0894eca1eeaf5464cff7aa1",
+      "metadata_path": "models/rd_dx_28_2_water.bin",
+      "metadata_sha256": "d1691a2f5e34af8d4d19b7277442b36cb82be8332aae97f3ef8c362817352600",
+      "model_json_sha256": "325b4be3535b5d32006b522384472adaa125cf21625b844a6fcddb595e51fada",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_2_0": {
+      "geometry_receipt_sha256": "87a7dd5178c49f3a637a2ddb8de1e49f99da5061880e93d64a686b4bb64cc62f",
+      "kmp_sha256": "d3679ff14fc62469d11fb3201d3ac3bec65db5f04250a55aefc301b22e5524bc",
+      "metadata_path": "models/rd_dx_2_0_water.bin",
+      "metadata_sha256": "3e8f415018389f98221a0e1a9a81278a5d98e2a8fe98af3fc234038797e011d9",
+      "model_json_sha256": "354e4d43d07de698d7e8a463713baedcaf74fde1075e01c089861393b233d5d6",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_2_2": {
+      "geometry_receipt_sha256": "f87aba31459887db34a32ff25cc3b495ebf26fed9f0ee4f12d9ca74d792c4e56",
+      "kmp_sha256": "f26d03e5770204d68508f40b12748dfad20e91c71f3fe274b5dc8f261784095f",
+      "metadata_path": "models/rd_dx_2_2_water.bin",
+      "metadata_sha256": "0e667b715f6e0dfd19abd3bf1e1915937b428e3c445174a086dc16e9afb511be",
+      "model_json_sha256": "35cc545a23ed8d32574d00a1979afbf1aaa8429ddf2c0f67459e3177a418fbf1",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_30_1": {
+      "geometry_receipt_sha256": "90c536cb7cfc6636870dea30e2223474e16cce3779ff9b1272e66b11a0830edd",
+      "kmp_sha256": "6b69c245d23add988812bb42d1726245a69f05ddb17f625c3a5b2d983523e8c9",
+      "metadata_path": "models/rd_dx_30_1_water.bin",
+      "metadata_sha256": "fd88e2499827899d1525db2526807669f04548bde420f6424ea9af853e72f254",
+      "model_json_sha256": "3cd947c310fe9897dee319c3851bb3c6bbc480c303f0170c948d272d518248e9",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_32_1": {
+      "geometry_receipt_sha256": "bb51225d27d2cc88a8771fcc29dfc1f11b5920932eeabfc4b17ee38b2ce3806e",
+      "kmp_sha256": "884141d3fe08296e0cfbd6001aaa5c109806ed8c0b91db27a5d253b9ae68cae6",
+      "metadata_path": "models/rd_dx_32_1_water.bin",
+      "metadata_sha256": "f69d7042f226cbc880092d4e1e0a2852309fe3dbd95cce314ffec73aa0ffa8f7",
+      "model_json_sha256": "3835b844b7347f1ade05a8b0fc2836e5ac016c10c708670dc6c22e6303eb48d0",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_33_0": {
+      "geometry_receipt_sha256": "4e59a99433e748d7bf397d0bc2850a7bf3292b4f8aeeaddc7aeefb521e09c8e6",
+      "kmp_sha256": "4818ec4fe7288f26547e3414470be91392463b84730793c6266d902256a0c245",
+      "metadata_path": "models/rd_dx_33_0_water.bin",
+      "metadata_sha256": "d66b484e955e620d5658d1d06dbb30a4f369baa621833057c1f48c9beadb4982",
+      "model_json_sha256": "3fdbdab46338397e34283127bc12dcae364479fdf062800d26bb70bea008353d",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_33_2": {
+      "geometry_receipt_sha256": "31eb9880bcc791753f3ec059996e9945c0a85f541cfdfe99d6ad13789c11b84c",
+      "kmp_sha256": "4818ec4fe7288f26547e3414470be91392463b84730793c6266d902256a0c245",
+      "metadata_path": "models/rd_dx_33_2_water.bin",
+      "metadata_sha256": "d66b484e955e620d5658d1d06dbb30a4f369baa621833057c1f48c9beadb4982",
+      "model_json_sha256": "3fdbdab46338397e34283127bc12dcae364479fdf062800d26bb70bea008353d",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_34_0": {
+      "geometry_receipt_sha256": "2b269fc4a6107bec2b905edb0dd237fd90997333b95c99f823c8f3fb2ac320d0",
+      "kmp_sha256": "9a8e96db1360cbcc633aa3adccf452a6aa35dc51d9396165565da06508c4166e",
+      "metadata_path": "models/rd_dx_34_0_water.bin",
+      "metadata_sha256": "535fc5288223534a97def9c3c1bcd59e79318c362b8af4c4965b83d5c70275e1",
+      "model_json_sha256": "f401813ca9ac8df213fb99bb8217e47c691ea2eaeed68c33e85b49f24a6d687f",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_34_1": {
+      "course_recipe_path": "tools/cook_missing_water_surfaces.py",
+      "course_recipe_sha256": "c44de27906adfd935f6d8fb8b19d791e0e0af07cac329356c83821fbb1706ec9",
+      "geometry_receipt_sha256": "9d2efcabe88c53a0b7bacd1d4bd9007d7b0099ee5e058f846f7c955a2f619c39",
+      "kcl_sha256": "c6a2b8c900f63e77f256a5b93e401e1805126374897a8d1c1e24b923960cf0d5",
+      "kmp_sha256": "cb608464b280136fa3dda9673bf61243d053ace801a77d0d68ac347710400987",
+      "metadata_path": "models/rd_dx_34_1_water.bin",
+      "metadata_sha256": "962fc29d8cd79eac2c1f159ff9cca913bc3710ea7a82ef6a3e9c1caf5cfd0310",
+      "model_json_sha256": "206f98aeb93eed3daf3eb65ab1b040aaf3ba9faba3e97e0e7d6012dc16b635f4",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d",
+      "sky_model_sha256": "9c83b7a516b582f0d7564fa72d022c98a22961a8d9ecda2c056ff2c3e7a9972e"
+    },
+    "rd_dx_34_2": {
+      "geometry_receipt_sha256": "bf147d6bad8a1764e2d304b747b212af6b1ddd83d9abb31576883fb91ab0f8e4",
+      "kmp_sha256": "4259349df848ac46f7c722fffd430409cb4013c62348052d6f3e87da20b1b213",
+      "metadata_path": "models/rd_dx_34_2_water.bin",
+      "metadata_sha256": "5c6b4a88e3fb33d0840fe7dd9e60066cba764bd47c3ba626c40a253448b00ac5",
+      "model_json_sha256": "ec9a01959748b3a782d9bb50c566a010aa872e5b699e1b3ecd9d145b726bd445",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_36_0": {
+      "geometry_receipt_sha256": "4a9654f23b4f68ec2c16317d69cba54a22c2b1c5742791064b0fa3aee200ea04",
+      "kmp_sha256": "53515af9ac4727fa97a11eb6b47d8e04cea7777243a85ea128ac4d416f167b7f",
+      "metadata_path": "models/rd_dx_36_0_water.bin",
+      "metadata_sha256": "d14d8abfbb992d2de79c0fdf73df61fdf49a3b92c332e9f5bd3cc680cfd8d616",
+      "model_json_sha256": "662873f8ab4fb6277dc903bb8722e8086716e74f142d842e87d4bfe7d9319d3b",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_36_2": {
+      "geometry_receipt_sha256": "25779dffc0441dd7848d10cf8c14b9fb580dc4e7570334442a880634866e3df3",
+      "kmp_sha256": "97e1fd2ea98d970956c2075dfbbe135d0aacc6d0ed5f1a41ec676d9ba3616c32",
+      "metadata_path": "models/rd_dx_36_2_water.bin",
+      "metadata_sha256": "17a93b468f8415c9fd7bf257805899acb11e1399a4b5ca97521e427c02ed4ba2",
+      "model_json_sha256": "b2f718b1bb9f0ae84fe33dbe1dc365a8e068925f58b2d2ffeb1dd4b3caac8862",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_37_1": {
+      "authored_gap_policy_sha256": "22aabc33f89ae50383db3f6c53c7e7ed40861060999fd7aaefcf364bd11a3a72",
+      "authored_gap_recipe_sha256": "8b4c9114a8679df60fee1ae1794e1396a7ac2f94dd7de9c770fde0ff736a4faa",
+      "geometry_receipt_sha256": "cbd2fbb89e0b187a33166ac6edd3b7309ff7e209e3668f79be0e71efe2090159",
+      "kcl_sha256": "3d0553bead3be29137f1f0c96d4f52c63f0580e2701d90d9404db61a3d5fb022",
+      "kmp_sha256": "5cc8271a4e6756a363a39fbaf3f97992cda90f60a71f67efa7ca503c3d19b466",
+      "metadata_path": "models/rd_dx_37_1_water.bin",
+      "metadata_sha256": "7d53b1b797a7ba30d31edfb6c7c3d53d3e43f08877553d58d17df6ee8cc27863",
+      "model_json_sha256": "aa650211650c63f23e8a35d5a77e9fddea3e95504b27d6d9c7c196f50394f815",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_38_3": {
+      "geometry_receipt_sha256": "6a37fa525020fa4a68bdf1d45e29196ab0902afde1f0a66ff85fdd133878b2ad",
+      "kmp_sha256": "c37cc7238b3a7a2a2e317cad13919244329a629bedd423c78190020860d8cd30",
+      "metadata_path": "models/rd_dx_38_3_water.bin",
+      "metadata_sha256": "bd267ac277867e9f6540168b7a33086d0058b94f14740488a3f65eccfbc46391",
+      "model_json_sha256": "699d45702aefbc2eaa3a76d2d57ae2a566ab273faf5ffe2157279f276b9108de",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_41_1": {
+      "course_recipe_path": "tools/cook_missing_water_surfaces.py",
+      "course_recipe_sha256": "c44de27906adfd935f6d8fb8b19d791e0e0af07cac329356c83821fbb1706ec9",
+      "geometry_receipt_sha256": "9076c18331cea7482a1441d146b99d32a6b8f9660de32e10b593631e68bbcabb",
+      "kcl_sha256": "eb052fff54d41b2b15253e184de71525ef1c09aa91bed8917f57f41076801996",
+      "kmp_sha256": "ce63f0dc44c287932c033051fa5b272384b836ed8baebe9b3c577efd5c4a2b0c",
+      "metadata_path": "models/rd_dx_41_1_water.bin",
+      "metadata_sha256": "b11d10fb256ceabe7aff0371a9bac01c64dc8f20128b6b35921aa02bef7b17f4",
+      "model_json_sha256": "bea076e379707b128ecaabca021e23d2474956a6eafeb82170b839a10706c554",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d",
+      "sky_model_sha256": "d7f82b118707d9bb5a56c167c70c5cfd8bb6826c6a53f4d974c32715efea1e0a"
+    },
+    "rd_dx_41_2": {
+      "geometry_receipt_sha256": "13d850f5215598dcb7b2e6cab0b05eb2894174a639b2ee1abaaadfe40fc76809",
+      "kmp_sha256": "fe42776e6e3e2662f06d2d2493917c80ff62a7e6b2380b146bc96453ac1f55f8",
+      "metadata_path": "models/rd_dx_41_2_water.bin",
+      "metadata_sha256": "0f04118bff615222b294bb98dd0121f9f692a8e62d980078f3051b8e3ce6cede",
+      "model_json_sha256": "381e497e8c30711c7775f222e08240a009268e3b1ff5f1b69812ef476c6acc88",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_46_2": {
+      "course_recipe_path": "tools/cook_missing_water_surfaces.py",
+      "course_recipe_sha256": "c44de27906adfd935f6d8fb8b19d791e0e0af07cac329356c83821fbb1706ec9",
+      "geometry_receipt_sha256": "90e6b49b07c819c05dcfe16654d27942de5040df9915463952dd9b98e9b8423e",
+      "kcl_sha256": "7d921f883e4b5768ec828b5ea35c774f48d7ec4773b1fe9e4022b39e420a6118",
+      "kmp_sha256": "16e7e6fafb42d387a6aecbb9a7ef053ce775a349df89f315b34fae3bbd47b0f5",
+      "metadata_path": "models/rd_dx_46_2_water.bin",
+      "metadata_sha256": "a93a030b158e59a538ecf8964e7d58fd7d53e7ddbfddfd6d1a6620829e9cbf76",
+      "model_json_sha256": "8f893392cdc55196064daadb8ee0811e43b6adc10761059a02d662777e8d4cac",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d",
+      "sky_model_sha256": "8d9576d396f829d2bf69f7d97751abc353db0cf7ce7a02ac82f13124f9834234"
+    },
+    "rd_dx_48_0": {
+      "geometry_receipt_sha256": "ed62297ebaeb1281297f535a849ebdb7955a25d51d7319fd14a0c2413242b15d",
+      "kmp_sha256": "3d1a01565b77290bea0cd9f489d1d1c27d1747189fbf15c90101f11ef50eb213",
+      "metadata_path": "models/rd_dx_48_0_water.bin",
+      "metadata_sha256": "16888531b5ceade6d9f8195e1dba0d8cd66dec610876140565b5ce13c9b4b009",
+      "model_json_sha256": "0e1e2b1fa0ed64537e6aebce2df9e3f747dc1b40244aacdc61805445f8b991ae",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_48_2": {
+      "geometry_receipt_sha256": "8913f9ddc9fa726fbfbe27bd9caa4e6f0ca02693f49ef71917ae84be4032a833",
+      "kmp_sha256": "7e3743836f8c830d952427680f4f2025878d5edf73a907bbb0af3f052f7c4676",
+      "metadata_path": "models/rd_dx_48_2_water.bin",
+      "metadata_sha256": "459a3452f6ed22d5396d283df83a05e6606bef1281ce6ff134414ea846dacaa3",
+      "model_json_sha256": "0e1e2b1fa0ed64537e6aebce2df9e3f747dc1b40244aacdc61805445f8b991ae",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_48_3": {
+      "geometry_receipt_sha256": "d34bc28da7d98e4636f8da3c14f116409eed76b657f6c23fae843f872d6a7f70",
+      "kmp_sha256": "ff70e0c6d3b66bad336d8362fa998856f30f0133c08e928b5ef55c6cf8193342",
+      "metadata_path": "models/rd_dx_48_3_water.bin",
+      "metadata_sha256": "ca74d97ea47717884ace1d0f44d631ee3416893467376c5e9da3e555e706a94a",
+      "model_json_sha256": "cd8f0a04576a9f2600df1df665b6082cbd16d3e8dc9ab395aff9b57eac645ae8",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_50_0": {
+      "geometry_receipt_sha256": "c24127ad9618667c7924767277d947d7d7eefd374e98b82ee9619167a9c63f86",
+      "kmp_sha256": "3916e7bf1f6f84fb78627bec480a1672204c89b79a170c0031c08f1eff06f9a1",
+      "metadata_path": "models/rd_dx_50_0_water.bin",
+      "metadata_sha256": "6631b089479304f983a76292603fbac492aacf13a5b131845291999324bb0cb4",
+      "model_json_sha256": "9e92a793d57174d4ab9f653f7de802bfabc67c2cff9d427ade652e94af67dd59",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_50_2": {
+      "geometry_receipt_sha256": "dbd3acd63e2d284bbb6f6e8b477a6ba87d2c61f63d19307cba75e1095fc0e181",
+      "kmp_sha256": "f98a005728283eeabeca146dd331005d6834cad28c9a4de9f2b0f3f464f1e04f",
+      "metadata_path": "models/rd_dx_50_2_water.bin",
+      "metadata_sha256": "b81d9c148afdbeca787f1848003d136c5ab562aa43d667348f18502d230e5518",
+      "model_json_sha256": "9e92a793d57174d4ab9f653f7de802bfabc67c2cff9d427ade652e94af67dd59",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_50_3": {
+      "geometry_receipt_sha256": "1fb969177ad05a615f837d240cbaaba36b01993e1ba7307342b87299b3ca6bfe",
+      "kmp_sha256": "53d3a9cb8e97cef8a3acce508fcdde9c5993e5bc24a28ee3c08fe87d92e31970",
+      "metadata_path": "models/rd_dx_50_3_water.bin",
+      "metadata_sha256": "4933f8fce1b5caecd1d96f0f2f476835f54f912116828a4acc0e70f8c0a51aff",
+      "model_json_sha256": "5eeb23a828e703f3a1f91be882b91bfacd759b4681f9025cda9ee1e724a27f56",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_52_2": {
+      "geometry_receipt_sha256": "449594b4f0336885ffc37534a68b0e8272b1b235483b92dbf65dc60120e257ee",
+      "kmp_sha256": "fcc59049498b19a06ee253900078df2d4a4b573b5549b60b57730611f382ec8e",
+      "metadata_path": "models/rd_dx_52_2_water.bin",
+      "metadata_sha256": "155604da56ff9d6f586d37eae89ec667cc4d145e84e38704236a241d81ac30a0",
+      "model_json_sha256": "8a8f27a70d6abad4b9ebd4d495bf141b93afc4afa76fdcb00708eec6a823a1f8",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_56_1": {
+      "course_recipe_path": "tools/cook_missing_water_surfaces.py",
+      "course_recipe_sha256": "c44de27906adfd935f6d8fb8b19d791e0e0af07cac329356c83821fbb1706ec9",
+      "geometry_receipt_sha256": "19b331ec7e379fd83a7fd06129ace7d13a958ebdd7c265e54046311912062c04",
+      "kcl_sha256": "ef1b2e9b454db2b0b1183749aac64279f247781622a6a40fa67b87e3ef58bc03",
+      "kmp_sha256": "18372a4afae49ecf089785d3d1e7fc9bce1aa35e6e7778b7e6940184c393cf0f",
+      "metadata_path": "models/rd_dx_56_1_water.bin",
+      "metadata_sha256": "411abecea685c29f991d1df66c6a4739f49b2ae3614153a46c9d8fc94b55d067",
+      "model_json_sha256": "91c4b6a9593cdb814deec35f175e457a85d67bbe69b9dab14fed000e086b55aa",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d",
+      "sky_model_sha256": "0b0f038f4e1fd076d5cf6b2a4ccd4eb9b26102b16b65bf894430669268e5a06a"
+    },
+    "rd_dx_59_0": {
+      "course_recipe_path": "tools/cook_desert_water.py",
+      "course_recipe_sha256": "b1e706bc4e9f78ca28d7e11ee6e367e7749974630823510fb006ca621b4c47cd",
+      "geometry_receipt_sha256": "b55c0c72ee0c356c9e5b195f4cd9d0b721028f7bbbe63f112486ba7bafda471c",
+      "kcl_sha256": "1f3a26c26f57ca41722f7fed56decd2dc91542c7d19267489dd4cc01c2232494",
+      "kmp_sha256": "5df93145e3438730959e9fd92030d24d8abe9b23ff5ea004ce99c98217b8427e",
+      "metadata_path": "models/rd_dx_59_0_water.bin",
+      "metadata_sha256": "80c701c1fffea5bac3fc16e0ffd6b69b23edde674625c1f06bf2223c65ce451a",
+      "model_json_sha256": "3fc6f4ef9cb496f8d1577c736bded5e4365e857f932306753aabebd8512a7ab5",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_61_1": {
+      "course_recipe_path": "tools/cook_missing_water_surfaces.py",
+      "course_recipe_sha256": "c44de27906adfd935f6d8fb8b19d791e0e0af07cac329356c83821fbb1706ec9",
+      "geometry_receipt_sha256": "588c832ac1dc3f441bf76b46da318a3c8ee0c01cb466089028cf8ec94a39bff3",
+      "kcl_sha256": "4b649bb738933060b13060dedf8b3f754a103f25d007f247b5d8b9d215bcf3ec",
+      "kmp_sha256": "d70936087c3ea0e0bef31bb1955cd5955bcd9198b91f87ede36007c07f653be0",
+      "metadata_path": "models/rd_dx_61_1_water.bin",
+      "metadata_sha256": "58bcfa2d75a08ae24e1e3704c316b02a6e3e9892296c7cdb170febbb87302b21",
+      "model_json_sha256": "dea0da41f1035636f7688473fbee9fb46b81d7ad7cbe26d5c8419f824be6b848",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d",
+      "sky_model_sha256": "ee309d805952b5275533aaffe2ca790505f21baf9f26eb9372e32855480a3501"
+    },
+    "rd_dx_62_1": {
+      "course_recipe_path": "tools/rd_daisy_water.py",
+      "course_recipe_sha256": "6da26973e32df8cc933b77d0319889dd9afa57c69664fc7afc9f39bc1cfad46a",
+      "geometry_receipt_sha256": "59305567cea89c7e7897bfddd49ee51f155b222fb075605935a86b1161b659da",
+      "kcl_sha256": "02e0d73e302859c7beda47b4697528b13358c97d3e2d70fded44f7a7467df3cd",
+      "kmp_sha256": "40e880a6a1328b293be2d01f481dabcf39286683d9f9a5399810c9be07c7dde7",
+      "metadata_path": "models/rd_dx_62_1_water.bin",
+      "metadata_sha256": "ac683b245d9ce3a7250a957ce039a71b9ac235971c3094eeabffd4cc3d140cbd",
+      "model_json_sha256": "2c5752152bf6a3507be5aa67aaa6eec9be0b3793bd240b71bd55777c84e5a203",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_62_2": {
+      "course_recipe_path": "tools/rd_daisy_water.py",
+      "course_recipe_sha256": "6da26973e32df8cc933b77d0319889dd9afa57c69664fc7afc9f39bc1cfad46a",
+      "geometry_receipt_sha256": "c73f5d98ecaddcb2f7fe1dd0b162aade235e9c519c0f4be17b0c2a8be8b76846",
+      "kcl_sha256": "db22aeca136c106980a5a58f1d8001ed4bbc51ac6626ad62ee6df290b1436d26",
+      "kmp_sha256": "2727abe2ae3a1f7d3d6e1424c02cf95c3fffd76b8141a3dc8b5005512b56a328",
+      "metadata_path": "models/rd_dx_62_2_water.bin",
+      "metadata_sha256": "83c0c47a2d1c157165cbed0bcf91ed48bd60715c94fec513f4816ed745c92bb7",
+      "model_json_sha256": "46e7d4fb7fc70ae457c63694c802b5280153aa2e04996b4d9234491a5ff00731",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_64_0": {
+      "geometry_receipt_sha256": "9dfa45d544dc35018b7c9b6bbf8502ac0cdbb91106bd4f8914865df966ef137a",
+      "kmp_sha256": "6bb501159c58bbc217287489fd93b5fc7524c980f35fe736f38843bfc39e6cff",
+      "metadata_path": "models/rd_dx_64_0_water.bin",
+      "metadata_sha256": "69eb17533fa3475bd577b63ecff00d4a40801bb76ce790613c4c25f98097dd47",
+      "model_json_sha256": "ed1d96d56b7898578884eade424ff19551ec05d84227fb3968399713fffdb4b7",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_64_1": {
+      "course_recipe_path": "tools/cook_missing_water_surfaces.py",
+      "course_recipe_sha256": "c44de27906adfd935f6d8fb8b19d791e0e0af07cac329356c83821fbb1706ec9",
+      "geometry_receipt_sha256": "e7d1a49430b17ab6af8686efbbd2ad4c8e428fce52fb01db61b2cd907e8e7577",
+      "kcl_sha256": "3338ed2d69c3d2fd462d2ef4310492ca991c40a36bb4577390db94c312bb71cc",
+      "kmp_sha256": "e8009e94b94599b7fe9460e81897df7977929bacf0a3dc20a2f6a8ec0c97e9e5",
+      "metadata_path": "models/rd_dx_64_1_water.bin",
+      "metadata_sha256": "869db9d50665c04a0703bdd188e22283fd723fe0fd3e8deb72df9fcf1df37888",
+      "model_json_sha256": "483cecb6be53581b27313b6a6d03d196a528d6b6020dd677b6079f7646c0974b",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d",
+      "sky_model_sha256": "77e31fc7be01c3024d770eeb76ad97173a79597b864ff9d5eec6b048d2d8b09a"
+    },
+    "rd_dx_64_2": {
+      "geometry_receipt_sha256": "133b4574315c2c90ab6bb9ec59d7995f5800e8e0fdc2ec27ff8131eaece29bd5",
+      "kmp_sha256": "cc0b57f6f3821dade7f247a113c818030af8fee45aea9ae77e663d94ad05b761",
+      "metadata_path": "models/rd_dx_64_2_water.bin",
+      "metadata_sha256": "69eb17533fa3475bd577b63ecff00d4a40801bb76ce790613c4c25f98097dd47",
+      "model_json_sha256": "ed1d96d56b7898578884eade424ff19551ec05d84227fb3968399713fffdb4b7",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_66_2": {
+      "course_recipe_path": "tools/cook_missing_water_surfaces.py",
+      "course_recipe_sha256": "c44de27906adfd935f6d8fb8b19d791e0e0af07cac329356c83821fbb1706ec9",
+      "geometry_receipt_sha256": "5b86f44a34e18038280ab676d37a1f76551f2eb01e8f10421f7004c9e1d19ad5",
+      "kcl_sha256": "749604e8b5bd8b6b8912459ddf24cec4643c3da65819e74ad397e930a00bdfc6",
+      "kmp_sha256": "c6b051478b4d8acfe40ef60c2de3d5d93c5e75fc6b97b4dd532dc46649239b5d",
+      "metadata_path": "models/rd_dx_66_2_water.bin",
+      "metadata_sha256": "0e536c58a54939554e61b53018a98cf2697ec63e5e1dea589fea15a5593fce26",
+      "model_json_sha256": "5248d010ca0a5d0da9aae8dbff449b30e15387682654815bfb8f210d3554de70",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d",
+      "sky_model_sha256": "f9cfd500afc1eb6e707cea5119047ba22fbb34d3dff599f84805275177b6d884"
+    },
+    "rd_dx_74_0": {
+      "geometry_receipt_sha256": "b2a4874e8ea91ec1da6b75431381981cd1eb2f68762c74636a8bca2eff5fddc0",
+      "kmp_sha256": "a6757ce2807937d5b2864c470d8a7a800ec1b1fc8016ead2c4cf50840f6dbff8",
+      "metadata_path": "models/rd_dx_74_0_water.bin",
+      "metadata_sha256": "f2c7eb47ed2ec21c113a49b10317ebbba83532b000b1bfc30c1d35087c362d0b",
+      "model_json_sha256": "714ff9cbd832e0453c0e286d770c1857fdf2d273f92d1f9b6f771b3437adcdbf",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_74_3": {
+      "course_recipe_path": "tools/cook_missing_water_surfaces.py",
+      "course_recipe_sha256": "c44de27906adfd935f6d8fb8b19d791e0e0af07cac329356c83821fbb1706ec9",
+      "geometry_receipt_sha256": "a0e6e7caebecfd8d8555478437b17efc0806d52a9eb176942b11bb136df42316",
+      "kcl_sha256": "b2cafb71cd0744db32cae4dd29b5f7318d028ad5379cf3ceacddedcc1fe78895",
+      "kmp_sha256": "0e7b94704ed2c0b228b9789ffb1dbc40eac3e6e4c47f1cd99cf090cf40c7467b",
+      "metadata_path": "models/rd_dx_74_3_water.bin",
+      "metadata_sha256": "f9d5cd4514a6f010cc2d8f848ea707abe20618548b855831ad6a8af5ea3727d3",
+      "model_json_sha256": "94145d93c75b0fae375023e6c1570df39e4f6db2200f98e151a2c1eca6af7da5",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d",
+      "sky_model_sha256": "acacebbf1e087083e8acb4472d9195af56cfc064e05bc1d23686625bb0452118"
+    },
+    "rd_dx_76_1": {
+      "geometry_receipt_sha256": "c76c249d8a84979933b21e64c471c72a4d5d1389dd2b0f4aac7976feeb644a74",
+      "kmp_sha256": "ff0b9c02df0a8385d892808b39f3a447fc7971d166c9e0caf2dc3a1d94b26e32",
+      "metadata_path": "models/rd_dx_76_1_water.bin",
+      "metadata_sha256": "8d9ebec8a5836a5ce5953d8a31601245e38b02456933979a5d41952a24fea78a",
+      "model_json_sha256": "67077278986629a465ff3fe7fd5972909f0db6d352103808c789d9441a0a8aba",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_77_1": {
+      "geometry_receipt_sha256": "d6f36b481d542e2b41a6c00adceb01be3b4fd2215b16e01e8c9bcb8bcea99135",
+      "kmp_sha256": "eea40542fe7ec8256c4417159ef4805dfe1dc20a892908e8a5595fbb28a46d5d",
+      "metadata_path": "models/rd_dx_77_1_water.bin",
+      "metadata_sha256": "c666caece8e748f2f44447e8a99a2682a643289e9751f8784d2ed7deba009aef",
+      "model_json_sha256": "c9363eed9f452820c3d1319a7499914b0e8a119590dcf20729238a479523578f",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_7_0": {
+      "geometry_receipt_sha256": "f87cb7b9b9ce7a4d5a93441cb790795ff3529b2a6d26d2f45c5f81fb41158fb7",
+      "kmp_sha256": "c80aedda49e7dc5dae9748de375a18e3e8bd8282fb286e0c679991e97a65b865",
+      "metadata_path": "models/rd_dx_7_0_water.bin",
+      "metadata_sha256": "cedcb3f2d7e4ac5fee97eafa4da18ead40717f61a034d8527b75f0f8ab6da109",
+      "model_json_sha256": "542fc6f4e1f7f954f472ffc8290105c5743036a1e25dcc349b1d71583661d2a2",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_7_1": {
+      "geometry_receipt_sha256": "1f63658c76be98668518688cad3875e63a29b50eef239f9a01b7130d011c23ab",
+      "kmp_sha256": "b3cf468a8bc48c537ce0d6fbdc2cfb7a4d53da55c1c8559f784f6e456757981b",
+      "metadata_path": "models/rd_dx_7_1_water.bin",
+      "metadata_sha256": "586f911358c35115e0675895548ad7a972bd1d333c56d15d563c197aedd7c02c",
+      "model_json_sha256": "9d321fe54241295576d6759d665f1815c9362ce85cd2edc6aafa13207044179b",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_7_2": {
+      "geometry_receipt_sha256": "01290cf43591a56efcb0d3535d5d402b71534ece463b28111645d7656fabf1a4",
+      "kmp_sha256": "420be959ceffbc7783afd081b656b6e6517a2ce0b5daa82bd6434e49404471bd",
+      "metadata_path": "models/rd_dx_7_2_water.bin",
+      "metadata_sha256": "25006dd069ad0936f4b36bd74b590f789605535f5a0d412b1afc814f5668eba2",
+      "model_json_sha256": "f3c12928f73f13bd875fcf8200e81206dd9f698b0ab53f0ad12b9f7ef09678f2",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_82_0": {
+      "geometry_receipt_sha256": "ab3e5331b165e3e134d372ac81ed46a780bba574476cc333a91913016f7119d6",
+      "kmp_sha256": "bf39af8006fcc29ea25565534f6836c3dc263846cabcfb37c591722962042149",
+      "metadata_path": "models/rd_dx_82_0_water.bin",
+      "metadata_sha256": "bb49c1376d8b5d5df151859a2b0294d413f635a45e5e8d3c396e7114428b5659",
+      "model_json_sha256": "c4ba8084efa37a844efdbd39bf2a324c37a03ca4b4f227c8221d05395b7541ba",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_82_2": {
+      "geometry_receipt_sha256": "363a3c0f6c798e7acef065655625d21e7b8c69f3b2b2fd9f2322f03ea79c94bb",
+      "kmp_sha256": "d8969d0c2b4395bf6434a18c7302ba45d4419d96d75ee70b7e0f19663f6db2f6",
+      "metadata_path": "models/rd_dx_82_2_water.bin",
+      "metadata_sha256": "12e0d1f2d22064a5fb011aadcb56519310c77dbf76d9ad2e5decacd3d344f9a9",
+      "model_json_sha256": "52c52cff47e438274bc97f592366d5efb8904fc17a493315014a1e70091b492f",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_84_0": {
+      "geometry_receipt_sha256": "4aa18d605c2ad499fc51551eceda818d523efb980bc20f5dbf009828ed5d13f1",
+      "kmp_sha256": "355825c881d919263d67d8e4004ed14dc52826f7d573a4cf5cb385241113add9",
+      "metadata_path": "models/rd_dx_84_0_water.bin",
+      "metadata_sha256": "8eef9cdcc1a0ae0b25a42b215d3d3f4b8e644636ba8a7f3fb2ab862185c7cd04",
+      "model_json_sha256": "303d8fedeab15da5b01aceb2ae5dca4da274c67c3ac3b47109fc894aea0804d0",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_84_2": {
+      "geometry_receipt_sha256": "f01022fe8f9b943ed5372219f131a787ad2bfdcdb55955092ed43124ec89a243",
+      "kmp_sha256": "355825c881d919263d67d8e4004ed14dc52826f7d573a4cf5cb385241113add9",
+      "metadata_path": "models/rd_dx_84_2_water.bin",
+      "metadata_sha256": "8eef9cdcc1a0ae0b25a42b215d3d3f4b8e644636ba8a7f3fb2ab862185c7cd04",
+      "model_json_sha256": "11408e39ffd3a6f0ccac4153112a907b5c25c72b45959b7146da112e7879c5e3",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_85_1": {
+      "geometry_receipt_sha256": "879256c99f528cf3f421683eaff14b3eb424edb34c08b07572b38ff5be820f5c",
+      "kmp_sha256": "29fdede325a2982ac2cd8188a86822e4677339f35b2d65a17a593c24aedca43c",
+      "metadata_path": "models/rd_dx_85_1_water.bin",
+      "metadata_sha256": "a6f572118d1f5da042251939e25258f9efc3cb0479b924a75814765a3653997b",
+      "model_json_sha256": "f2d51da6bb2ff34b0d5ee08727a8c696e08d3781ddb64a42d50aa475c3f97dcc",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_88_2": {
+      "geometry_receipt_sha256": "c7edc815f49a95fd038ed4dd422634b7886b4170dad678f844da9a47edfb98ce",
+      "kmp_sha256": "6fad7bd15c7525676c4203c092dc3fa444149344e11bc0c8dda3c75074d2b98c",
+      "metadata_path": "models/rd_dx_88_2_water.bin",
+      "metadata_sha256": "c4998dd0d97d84f267aebe651785f05c60a03894cd9739b612727cccbc15a928",
+      "model_json_sha256": "554db85d54610f5a03c37b6602aa3b26f7945d3899d2051647f49f2f11b77f30",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_91_1": {
+      "geometry_receipt_sha256": "1653cd3bb8467aad8ee59337313b2103dcfa44fd29df94e4d199468aaa45dfb8",
+      "kmp_sha256": "ec260683d1bdab04ed5b7ee26a7458d151c1b3501c57532b12d37f576b63f653",
+      "metadata_path": "models/rd_dx_91_1_water.bin",
+      "metadata_sha256": "96d6cd3c0e6889be11a384203c2fa22997ad816f8067165d2842fd7599448742",
+      "model_json_sha256": "b0632839a01038226c9faaf91ce510012b2fe2b5e6c8ca1d4b8e4b04d2bf5f62",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_92_1": {
+      "geometry_receipt_sha256": "1c993ac10287851c1a99dd959952806ee677d7b7de104180f62950dbb53fba06",
+      "kmp_sha256": "e735281e2cc342853048fcfa0699954f42299c7fd2c753f9942387dd52e6d513",
+      "metadata_path": "models/rd_dx_92_1_water.bin",
+      "metadata_sha256": "9e4fcd9e949cebd9295c24b60e04e48948cb5660d8c1c32d77e7035436a9ca4a",
+      "model_json_sha256": "92381256a4bb5f6760116b38877753fd0a9c41b95b66c36600dfc8a62d7ff6b2",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_93_1": {
+      "geometry_receipt_sha256": "90134e09c50bbbd23be962b1406cbdf0c6fb6ef3f708c436d3a8e47ff61a0c32",
+      "kmp_sha256": "2099a02cc50d4ca142162a2a9aa8aa10de45a59343764e0576253ad05ae62b8b",
+      "metadata_path": "models/rd_dx_93_1_water.bin",
+      "metadata_sha256": "161f7e0472156b6a387da438e487032aafc740258462253a600914f177cd18d0",
+      "model_json_sha256": "b9ff91c412871635ac9431efe4b1efa91bb3c5cd83a3f1da150c1b7171481430",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_96_1": {
+      "geometry_receipt_sha256": "43a0a78f04229424934b9e9f2012160491585748f416bb5ed2b19786f3f1cccd",
+      "kmp_sha256": "f721f40bf50ad153b216fa9868624a3ae55868f33c6c962ff7723907900a1918",
+      "metadata_path": "models/rd_dx_96_1_water.bin",
+      "metadata_sha256": "81efe18833b84c6f7cb2908871871c78055e22d5622c25597ddda0184a3b8e8d",
+      "model_json_sha256": "1c27efc8e11036d052d7e678e16183c895d3723e50b52b9ad1f6c909c6778d81",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_97_1": {
+      "geometry_receipt_sha256": "6917db2dca0769dc929849fa9bc2adbdd3e8ab25585b985ba9d2e1311720a20c",
+      "kmp_sha256": "0a1f7dd2982db90d9a0e33c670f9ff15e34233393a20f09a33164704c111a183",
+      "metadata_path": "models/rd_dx_97_1_water.bin",
+      "metadata_sha256": "6acfe9acd0a5676a1d0fbd1bdff55785d53fdc959b06c5a8e9280aeaee4357ef",
+      "model_json_sha256": "a9c7a79cd796254490105cfb6382c1a47d0b1106dc4feb68a5b76424ddd1ed66",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    },
+    "rd_dx_98_1": {
+      "geometry_receipt_sha256": "ea9c4ecabd6f631dc5b731731f67d14b6db5f2deebf36825ca4734dc98e3aab3",
+      "kmp_sha256": "86cfb64bae77faf9b7090c4c1e588d47cb1cd5ffddd9e0b531fa683cb7eac445",
+      "metadata_path": "models/rd_dx_98_1_water.bin",
+      "metadata_sha256": "4c4934996a978107e71862d7c4a077450959e93cd0338ddf9a68a1aabfb945b6",
+      "model_json_sha256": "8d0ef90197a734afc0edbb836b2a9fb0f8697ea26505dbfc00d7d4f12ee5b925",
+      "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d"
+    }
+  },
+  "recipe_path": "tools/cook_water_surfaces.py",
+  "recipe_sha256": "7e04fec2612474401f80aeb434431ed098f11ba93b7fb46a140a610f4fb5e71d",
+  "version": 1
+}

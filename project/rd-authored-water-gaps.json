@@ -1,0 +1,239 @@
+{
+  "rd_dx_117_1": {
+    "additionalTriangles": 1,
+    "baselineSHA256": "76c1098efc6f83dcc63a83c76e9d81367285bffab5e6851cf03a0209f1a3398f",
+    "newSHA256": "85a5249a68ef300141402403dcadc27726a7c1c012cfc7e39ec0ef1303df8b28",
+    "shapes": [
+      {
+        "centerMiss": 41,
+        "material": "is_water",
+        "oldUncoveredSamples": 331,
+        "samplers": [
+          "ef_wave1P_Mip",
+          "ef_wave_indMip",
+          "ef_prj_glow"
+        ],
+        "shape": "ID128",
+        "sourceTriangles": [
+          9
+        ]
+      }
+    ],
+    "sourcePins": {
+      "course.kcl": "a0bfaa10072d75e539d2fac5e259cd14466198d7a0e00577fdf41be87806eb7b",
+      "course.kmp": "ec3763e0df281b0ffef87a35dab002b6353ff6d9ae611a55e42a6819633d15ac",
+      "model.json": "e79af7329ebff292ae70b3f1e3209c73e768c023d35e85219647420e428a244e"
+    }
+  },
+  "rd_dx_117_2": {
+    "additionalTriangles": 2,
+    "baselineSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "newSHA256": "21f01cc18459456ba4ded0645b549c307bb2498b47e7edccea1e4eabbddf5f31",
+    "shapes": [
+      {
+        "centerMiss": 180,
+        "material": "water",
+        "oldUncoveredSamples": 1482,
+        "samplers": [
+          "water",
+          "water2"
+        ],
+        "shape": "water",
+        "sourceTriangles": [
+          0,
+          1
+        ]
+      }
+    ],
+    "sourcePins": {
+      "course.kcl": "0aa82199bc42330b3586eec7c162feec945dc3c80a7a6e0ccaca5d2983992e27",
+      "course.kmp": "94fe4d13c9d3a1de410327acc0cd611e10f61ff75e15b4d7e5af8cec40533cf5",
+      "model.json": "d70a907a220d564368e3a1f22540c520d855c61b4c3174666068359ad19b2c93"
+    }
+  },
+  "rd_dx_121_0": {
+    "additionalTriangles": 19,
+    "baselineSHA256": "10168c38555741b52cb12b5571793c7d5ded1c4ed4420bf15f9caa17c1dd4edc",
+    "newSHA256": "5901db3e48e22e8463ac620ca637ddf40d6820b60a62fad2804d4d4bbda3126e",
+    "shapes": [
+      {
+        "centerMiss": 142,
+        "material": "ef_sea",
+        "oldUncoveredSamples": 1065,
+        "samplers": [
+          "yo_wave_tex",
+          "yo_wave_warp",
+          "causticspattern"
+        ],
+        "shape": "ef_sea___yo_wave_tex.png",
+        "sourceTriangles": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ]
+      }
+    ],
+    "sourcePins": {
+      "course.kcl": "41125ecc12112e994fa8c3cacfc43fabc8c52725d9b69d6c27575c1155d34125",
+      "course.kmp": "046e5b4556f6b3937c3faacb299b3fcd10ad1bf317386008ecd8c471f0ed5077",
+      "model.json": "b351817aab6211a006d714d242f72ad9593441e6e93d3eabb690d5945a21f9c7"
+    }
+  },
+  "rd_dx_13_3": {
+    "additionalTriangles": 39,
+    "baselineSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "newSHA256": "aae2fecd4cf19a411740a3fbb5df22493ebc0f21b92e6aa4d6cc994d4ab7feb0",
+    "shapes": [
+      {
+        "centerMiss": 82,
+        "material": "waterbuthowtho",
+        "oldUncoveredSamples": 416,
+        "samplers": [
+          "Fall",
+          "water"
+        ],
+        "shape": "offroad_03_F0083.031",
+        "sourceTriangles": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          20,
+          21,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          80,
+          81
+        ]
+      }
+    ],
+    "sourcePins": {
+      "course.kcl": "ae14fc4efa5226b1075e6796abdfdf90df4c7d6a0843401c338c4e0b9c1bc836",
+      "course.kmp": "06d6c706582d76d87a9696c14dd1b7bbd9921bdb3d53776ca52485d44376e2aa",
+      "model.json": "39ba91f5a1529d41e25da1f58d265853129e7187d1c91bcc5b1a0c1f483859a6"
+    }
+  },
+  "rd_dx_146_0": {
+    "additionalTriangles": 1,
+    "baselineSHA256": "fd2a1d24089e4503158ec8c4c161d2d81f0cb0e60ec6d33f92114603f5677f56",
+    "newSHA256": "603049623c2a79b2d30696a2f76f26694f6d85a48848060fe1f8cce112fd0d06",
+    "shapes": [
+      {
+        "centerMiss": 20,
+        "material": "shallow_water",
+        "oldUncoveredSamples": 135,
+        "samplers": [
+          "ef_wave1P_Mip",
+          "ef_wave_indMip",
+          "ef_prj_glow"
+        ],
+        "shape": "shallow_water",
+        "sourceTriangles": [
+          0
+        ]
+      }
+    ],
+    "sourcePins": {
+      "course.kcl": "fa5e0e4fa6648f30b9251c265f3201ea3acb33ed9ec5e299baac2c34cfe1627f",
+      "course.kmp": "4c86dcc8fe82cf8f03ae10c0df2b428d26bc87ebbccd369429eb8285f1bd85d4",
+      "model.json": "f4bb3382acda0144844e16326c3fa7a5164fe72221355723e22ae846e9f87f97"
+    }
+  },
+  "rd_dx_177_0": {
+    "additionalTriangles": 2,
+    "baselineSHA256": "cc189c4561143468705bd22833d407009d280fad22db0ec5290bd4622da42097",
+    "newSHA256": "0d5a34104b1c1d3c68a7839201b3087e51942e745fa5372b358f964a6c380f2e",
+    "shapes": [
+      {
+        "centerMiss": 30,
+        "material": "transparent_water",
+        "oldUncoveredSamples": 141,
+        "samplers": [
+          "yo_wave_tex",
+          "yo_wave_warp"
+        ],
+        "shape": "Tour_Piranha_Plant_Pipeline_SKP__transparent_waterMesh",
+        "sourceTriangles": [
+          0,
+          1
+        ]
+      }
+    ],
+    "sourcePins": {
+      "course.kcl": "c128f5f8b90128a6f9b0e574b1d92ce44e3e5767fddb0e8304e9ae4b4643bac0",
+      "course.kmp": "6001121da10275996afaf2281161ad6857d4d8c12bfb5f708902313f8d5d26f1",
+      "model.json": "cd9dc3cefc3cb6bc41619bec02ef125aa6120c65d958fe5fa3fbdf355ee92479"
+    }
+  },
+  "rd_dx_37_1": {
+    "additionalTriangles": 2,
+    "baselineSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "newSHA256": "7d53b1b797a7ba30d31edfb6c7c3d53d3e43f08877553d58d17df6ee8cc27863",
+    "shapes": [
+      {
+        "centerMiss": 29,
+        "material": "mat_pocha",
+        "oldUncoveredSamples": 1103,
+        "samplers": [
+          "ef_surface",
+          "ef_surface"
+        ],
+        "shape": "obj_pochaMesh",
+        "sourceTriangles": [
+          0,
+          1
+        ]
+      }
+    ],
+    "sourcePins": {
+      "course.kcl": "3d0553bead3be29137f1f0c96d4f52c63f0580e2701d90d9404db61a3d5fb022",
+      "course.kmp": "5cc8271a4e6756a363a39fbaf3f97992cda90f60a71f67efa7ca503c3d19b466",
+      "model.json": "aa650211650c63f23e8a35d5a77e9fddea3e95504b27d6d9c7c196f50394f815"
+    }
+  }
+}

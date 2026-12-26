@@ -1,0 +1,6023 @@
+{
+  "version": 1,
+  "models": {
+    "rd_dx_1_1_000": {
+      "sha256": "4f023b9d745c74a5f86558b01503b7b1b5e783722ba3c5a2d902aa6c60f11a28",
+      "exclude": [],
+      "surface": [
+        7
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_1_1/course/materials.json",
+      "sourceMaterialsSha256": "6ce8425491f5b79dbe753fb1828ffb65bde355b87f9506d41174eb7ece8a2790",
+      "evidence": [
+        {
+          "submesh": 7,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "sea1",
+              "sampler": "ons_sea.2",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_3_1_sky_000": {
+      "sha256": "971de76d272b5bc1f79acf2bdbe303ffb07e0d60c06ee0d2434c5fcd585d38b0",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_3_1/sky/materials.json",
+      "sourceMaterialsSha256": "1caba4faf572c1fa18c7d214f07f083e6a75a48c1c538300e9d58c61b12c3fe6",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx",
+              "sampler": "real_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_5_0_000": {
+      "sha256": "e2aabeffd553d7a2843f9074372537b0c36e05a900d1e9861823661529827168",
+      "exclude": [
+        2
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_5_0/course/materials.json",
+      "sourceMaterialsSha256": "2e6ee11dbb0394a2ef651612b7b5d1d302dd3eed36574ef1ce86a002bc2edc66",
+      "evidence": [
+        {
+          "submesh": 2,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "Sky",
+              "sampler": "sfc_choco_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_5_0_sky_000": {
+      "sha256": "1a37f5b7cdd75a87ad19d8e63777d0e30f232cfc5b6c5b9401ae44b8e2dab12d",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_5_0/sky/materials.json",
+      "sourceMaterialsSha256": "0d507caa64083cb0e5bf2697c102f14ea9dfa4447295e1017158c77de16750d0",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "Sky",
+              "sampler": "sfc_choco_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_7_1_000": {
+      "sha256": "d9e3213d1000ccabce0ed5bd4bf1ecd59458282eb5952c242eb0a8454ba32622",
+      "exclude": [],
+      "surface": [
+        12
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_7_1/course/materials.json",
+      "sourceMaterialsSha256": "af4658b854329e1b0989e094578e563cebbec60bd6800b1d6d056035b69a50d8",
+      "evidence": [
+        {
+          "submesh": 12,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "m_g_52917Layer0_001-water1_m",
+              "sampler": "water.1",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_7_1_sky_000": {
+      "sha256": "db29541e6c2e90002826c59dd73b0fbce23dd9bfa287eaa61939e4ba7d5f11cc",
+      "exclude": [
+        1
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_7_1/sky/materials.json",
+      "sourceMaterialsSha256": "c668d28c00b97031a7ac394e692e90a88318dd0f991585bfde4aa0384b0d8d15",
+      "evidence": [
+        {
+          "submesh": 1,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "s_Main-sky1_m",
+              "sampler": "s_Main-sky1",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_8_1_sky_000": {
+      "sha256": "cc925503493421f2202053240adcd2dd0a52233d867ee0eecb223043f53238a1",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_8_1/sky/materials.json",
+      "sourceMaterialsSha256": "1caba4faf572c1fa18c7d214f07f083e6a75a48c1c538300e9d58c61b12c3fe6",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx",
+              "sampler": "real_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_10_1_000": {
+      "sha256": "724aa190fc233fd1dc470dd5cb5c60a4a24304138cdbbdff348c4e290a314c69",
+      "exclude": [],
+      "surface": [
+        12,
+        13
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_10_1/course/materials.json",
+      "sourceMaterialsSha256": "e70a017cea84571c32bcecb635a015fc43ff502d44f196cbe0bbf5b6531cc80e",
+      "evidence": [
+        {
+          "submesh": 12,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "Remake_Main-Water2_m",
+              "sampler": "Remake_Main-Water2",
+              "cullMode": 2
+            }
+          ]
+        },
+        {
+          "submesh": 13,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "Remake_Main-Water1_m",
+              "sampler": "Remake_Main-Water1",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_10_1_sky_000": {
+      "sha256": "c0233f455698529d4a02b9c64cc0a5017f23df5b6a270c6c369e044541077600",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_10_1/sky/materials.json",
+      "sourceMaterialsSha256": "12072b40b3a5fbd5d8db88fb3b3741aecf6f38203f0c58fe67e7705e69ffb7a4",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx",
+              "sampler": "hey_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_12_1_sky_000": {
+      "sha256": "62b879091d8f6736b70a252974f0dc44c1d433ad03cb1fcde3e928feb1be5823",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_12_1/sky/materials.json",
+      "sourceMaterialsSha256": "dfd010d142b2afb16a46ddf540c230b225e4d1b7d095a813d9cd8e27c9f56767",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx",
+              "sampler": "s64_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_13_1_sky_000": {
+      "sha256": "d077bc82670bba264c92474327039ef89cc4d38ed277c74b5721f6f8a0062422",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_13_1/sky/materials.json",
+      "sourceMaterialsSha256": "1caba4faf572c1fa18c7d214f07f083e6a75a48c1c538300e9d58c61b12c3fe6",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx",
+              "sampler": "real_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_15_1_000": {
+      "sha256": "0c2f0bae54005af0ee4e111e05d60c6a80e00f2900fe920e36ddfc32b5b9fe09",
+      "exclude": [],
+      "surface": [
+        4
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_15_1/course/materials.json",
+      "sourceMaterialsSha256": "50e4eb0c45a4dd01dc47af8b9653d12d1bce2d7224e84d87b46c721cdcef82a8",
+      "evidence": [
+        {
+          "submesh": 4,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "ods_sea",
+              "sampler": "ods_sea.1",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_16_1_000": {
+      "sha256": "900fbff351738fcda59387e0b6192864fafb9874e64333384f33c73ceb2a26fa",
+      "exclude": [],
+      "surface": [
+        6,
+        7
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_16_1/course/materials.json",
+      "sourceMaterialsSha256": "ebc3cbf1ec99d9d098d01d450cb9b86217c4e11b8ff9f305c316260491487f27",
+      "evidence": [
+        {
+          "submesh": 6,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "sea1",
+              "sampler": "ons_sea1.1",
+              "cullMode": 2
+            }
+          ]
+        },
+        {
+          "submesh": 7,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "sea2",
+              "sampler": "ons_sea2.3",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_16_1_sky_000": {
+      "sha256": "56d58596f7d8fdb41ab56093fb0a3fc2fd9089dd52757950aa27b4a1c9ef3671",
+      "exclude": [
+        1
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_16_1/sky/materials.json",
+      "sourceMaterialsSha256": "0a0d4c41629ab46fbbc7f32a8a8f72f1f05380fbead84f70c5702755857a53fe",
+      "evidence": [
+        {
+          "submesh": 1,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky",
+              "sampler": "ons_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_20_1_sky_000": {
+      "sha256": "c4a21e44f3e03539a5ac5783f8d8b14387a480bde89fd05253a228f3f82e818b",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_20_1/sky/materials.json",
+      "sourceMaterialsSha256": "b114eb8980ce5179b48bdc7fd6258c8f0ca67528e9090377ee60ebdf578f354b",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx_v",
+              "sampler": "real_sky3_2",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "obj1275_rm_ring1__rm_ring1_000": {
+      "sha256": "a32e8b2cb3409fe34ecee87b78f0f6d64978eb576920c4240f0740d346a97262",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/object-exports/rd_dx_22_1/rm_ring1/rm_ring1/materials.json",
+      "sourceMaterialsSha256": "88a2f4f5a0dee60faa6989d91640728171acce892d3c7276a453eae9a7f59cce",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx_v",
+              "sampler": "real_sky3_2",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_23_1_sky_000": {
+      "sha256": "ce91757fe4d426c14c974c2586ffb27cf9555f6c1e2010e562b9116c82a71dff",
+      "exclude": [
+        3
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_23_1/sky/materials.json",
+      "sourceMaterialsSha256": "c5cb1a2e0f2534c2f2fff039ecf46dd3556e31e62a83a7fc7095aee531bec44a",
+      "evidence": [
+        {
+          "submesh": 3,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "skybox_SKP__sky_m",
+              "sampler": "skybox_SKP__sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_26_1_sky_000": {
+      "sha256": "24792d086e1a1c019aee50bd0cd5082d73d486ace3a47289baec2e85249ef2a9",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_26_1/sky/materials.json",
+      "sourceMaterialsSha256": "5105b91d6574c065ba01678855fd26e0705e883206c2f56880ff480591d6decd",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky",
+              "sampler": "sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_28_1_sky_000": {
+      "sha256": "1efe10f0ddb583c0e9a0dbfb3b044586e0d6fa262aa51b540d09a90cdef53571",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_28_1/sky/materials.json",
+      "sourceMaterialsSha256": "60917838d882548985095d67a4f4e29ca20fbd6744307014f7693cda601ea56a",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky",
+              "sampler": "sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "course_27_000": {
+      "sha256": "13ef33ec6dad42a2dfe1dc48093e02d3b599bb962202f223d484204c40090f4e",
+      "exclude": [],
+      "surface": [
+        13
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_29_0/course/materials.json",
+      "sourceMaterialsSha256": "502ed5a3de838fe515b65545a16ff213fb6c2d7804b20f2ef6e3c75616bfdf15",
+      "evidence": [
+        {
+          "submesh": 13,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "a0_water",
+              "sampler": "ef_water05_alb",
+              "cullMode": 2
+            },
+            {
+              "kind": "surface",
+              "material": "a0_water",
+              "sampler": "ef_water05_alb",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_30_1_sky_000": {
+      "sha256": "2142765cf937320e97579ec9dce69a2dcb2558e52a43cf5af387b1b6b2b0b35b",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_30_1/sky/materials.json",
+      "sourceMaterialsSha256": "a4fb6a104cfafde82fdee24f3f678f946c15b0e5c02cfbc9ca840825665940e4",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx2_m",
+              "sampler": "p64_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_34_1_sky_000": {
+      "sha256": "e689a73589327dfe6d1dcb770c0d706d199185c65d4d13f6291bc6fee964c908",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_34_1/sky/materials.json",
+      "sourceMaterialsSha256": "8f6b77a9d817d4ecd7ceea724ea4b10eec72db9b2d091cdf4ac276630c46a0a0",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_35_1_sky_000": {
+      "sha256": "144ed3ff0f7b4411f6c8b8aeb58f08552fd0814946ff13641f3f4a34ceb4c9e0",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_35_1/sky/materials.json",
+      "sourceMaterialsSha256": "f1f67adfa99e49b6a40ff7d9f70ad12c4404fb756f4267d92b4b4bb39c001ca9",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky",
+              "sampler": "r64_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_36_1_sky_000": {
+      "sha256": "502a989afcc85ae0f3f363c5f8ac6496b42c0fff7770da036a80bb02220053d4",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_36_1/sky/materials.json",
+      "sourceMaterialsSha256": "7acd31b973b6b1ad1bc38e17caea9ce33b2a1a36ccc31e65c04d467829ab9eb2",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "aa_sky",
+              "sampler": "M_ridge_Sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_38_1_sky_000": {
+      "sha256": "5f879c8db99cdbc512c2ef39694f790bae8edc3e0148958b7dafff5173e3b317",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_38_1/sky/materials.json",
+      "sourceMaterialsSha256": "7acd31b973b6b1ad1bc38e17caea9ce33b2a1a36ccc31e65c04d467829ab9eb2",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "aa_sky",
+              "sampler": "M_ridge_Sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_39_0_sky_000": {
+      "sha256": "f0c3794a774d8e583283accec517c2131f58b461df9ec6fa822d6ffee13bc642",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_39_0/sky/materials.json",
+      "sourceMaterialsSha256": "1caba4faf572c1fa18c7d214f07f083e6a75a48c1c538300e9d58c61b12c3fe6",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx",
+              "sampler": "real_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_41_1_sky_000": {
+      "sha256": "e9e436b1c3a9a8e2735883d299cd56d2d22c86317f36880c571e47392b31634f",
+      "exclude": [
+        2,
+        3
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_41_1/sky/materials.json",
+      "sourceMaterialsSha256": "56621a394a6d9ca0d6095fae591463889e3efa96f56234a5d46cd057e7f1a676",
+      "evidence": [
+        {
+          "submesh": 2,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "a_sky",
+              "sampler": "kpa_sky.1",
+              "cullMode": 2
+            }
+          ]
+        },
+        {
+          "submesh": 3,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "a_sky2",
+              "sampler": "kpa_sky2",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_44_1_sky_000": {
+      "sha256": "0a97710c9f97c7c56570163f5cf9957d45f3086704422b13f74a3159e7dfdbde",
+      "exclude": [
+        0,
+        1
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_44_1/sky/materials.json",
+      "sourceMaterialsSha256": "4299699b0cd9e62441df39766e5aa29a39ec6d3a9f956518ef54b4d0db11dc9d",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "a_sky",
+              "sampler": "kpa_sky.1",
+              "cullMode": 2
+            }
+          ]
+        },
+        {
+          "submesh": 1,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "a_sky2",
+              "sampler": "kpa_sky2",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_45_1_sky_000": {
+      "sha256": "82d273a1e61197b4fb164e92f0041aee67b047806d7bc81bf2e6f6c615bf282a",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_45_1/sky/materials.json",
+      "sourceMaterialsSha256": "ed165eee3bc0364050931e24895bd8e300145485c716e62221e83233d9e26a23",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx2_m",
+              "sampler": "sky_070806f",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_46_1_sky_000": {
+      "sha256": "a6ca7b009ba7f2e65eb4d72a689f89ae39e7a83be7fc819e36dafeecc60882ac",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_46_1/sky/materials.json",
+      "sourceMaterialsSha256": "7acd31b973b6b1ad1bc38e17caea9ce33b2a1a36ccc31e65c04d467829ab9eb2",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "aa_sky",
+              "sampler": "M_ridge_Sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_47_1_sky_000": {
+      "sha256": "b1ba95b0dc4853e06d00ba91279959295b6ebef49018e43078b27fedf41029c6",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_47_1/sky/materials.json",
+      "sourceMaterialsSha256": "7acd31b973b6b1ad1bc38e17caea9ce33b2a1a36ccc31e65c04d467829ab9eb2",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "aa_sky",
+              "sampler": "M_ridge_Sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_48_1_sky_000": {
+      "sha256": "ebe4e0151b54aba27fa0d7179e280801a948c818a13b49a40b236189374cbc34",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_48_1/sky/materials.json",
+      "sourceMaterialsSha256": "1caba4faf572c1fa18c7d214f07f083e6a75a48c1c538300e9d58c61b12c3fe6",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx",
+              "sampler": "real_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_49_1_sky_000": {
+      "sha256": "0097e2532c71b3c5545a4200b20d02537bd9a2f2e73fa2b4849cf91e477cdc9b",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_49_1/sky/materials.json",
+      "sourceMaterialsSha256": "1caba4faf572c1fa18c7d214f07f083e6a75a48c1c538300e9d58c61b12c3fe6",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx",
+              "sampler": "real_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_50_1_sky_000": {
+      "sha256": "557c6053dc121ce489981d827e702a6b4d0b139c7409380f8f2e79170e03f0f7",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_50_1/sky/materials.json",
+      "sourceMaterialsSha256": "2c6b1a1f33a56be4bc71fdd0e518b7101d9901bdc133062a35489571dae82da6",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx",
+              "sampler": "m64_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "course_30_sky_000": {
+      "sha256": "f6292c5ab1fd2860f640b99c8fef473a0ebc24c41b81eeef1e20df1b745fbc54",
+      "exclude": [
+        2,
+        3
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_51_0/sky/materials.json",
+      "sourceMaterialsSha256": "56621a394a6d9ca0d6095fae591463889e3efa96f56234a5d46cd057e7f1a676",
+      "evidence": [
+        {
+          "submesh": 2,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "a_sky",
+              "sampler": "kpa_sky.1",
+              "cullMode": 2
+            }
+          ]
+        },
+        {
+          "submesh": 3,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "a_sky2",
+              "sampler": "kpa_sky2",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_52_1_000": {
+      "sha256": "d2f73050ab2750913c6c9ab7f1c32942a108d12b32107bd5ad669c9cb5f8eca3",
+      "exclude": [],
+      "surface": [
+        8
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_52_1/course/materials.json",
+      "sourceMaterialsSha256": "9f3a8032ff851988709b9f7403a1508cfd780d72dbeccdb7eef212a8046d5ff6",
+      "evidence": [
+        {
+          "submesh": 8,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "lava",
+              "sampler": "lava",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_52_1_sky_000": {
+      "sha256": "ad4d73d08b5119b0bdef8259bed55b3a954ce4e16de9525da80e13609242982b",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_52_1/sky/materials.json",
+      "sourceMaterialsSha256": "7acd31b973b6b1ad1bc38e17caea9ce33b2a1a36ccc31e65c04d467829ab9eb2",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "aa_sky",
+              "sampler": "M_ridge_Sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_53_1_sky_000": {
+      "sha256": "1ea47fa254158355ace0ea7f120a2a3209f97ec656a4565339f06bb5e9b06001",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_53_1/sky/materials.json",
+      "sourceMaterialsSha256": "ce3b7f53e7e0322234bfe63f7573658c60fb0e90dc9e56466329f4b66203de28",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "test_sky_tx2",
+              "sampler": "vo_sky_17",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "obj1415_sun__sun_000": {
+      "sha256": "c75052d1d19437bdb930e1db7f25b3732706124c0a4393b2e2822533f40ab92a",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/object-exports/rd_dx_56_1/sun/sun/materials.json",
+      "sourceMaterialsSha256": "abb632a7bb8edb44199a5d16d65869ebd27c23f9ad4438c9fbcfe2473c49eeb6",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx_v",
+              "sampler": "real_sky",
+              "cullMode": 1
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_58_1_sky_000": {
+      "sha256": "d7e255e9b4891a69555262fb6a40a71a2c5361d1b6999ac532c92326ebbe7181",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_58_1/sky/materials.json",
+      "sourceMaterialsSha256": "472b1cd32ca18cedad975119ca089c8538a4e0fc4f6b3b1171a2d8e8dd2f3609",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx_v",
+              "sampler": "bb_sky",
+              "cullMode": 1
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_59_1_sky_000": {
+      "sha256": "75c1be7e67512b0f1a1d6ab1a5d5d9f5b9a15ce60f269adc59cb77b7e80bb73b",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_59_1/sky/materials.json",
+      "sourceMaterialsSha256": "1caba4faf572c1fa18c7d214f07f083e6a75a48c1c538300e9d58c61b12c3fe6",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx",
+              "sampler": "real_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_60_1_sky_000": {
+      "sha256": "d5d0a2ffb8189ce1cdf480f4a6a10a0d45e99391f4d70351554f0bac9125b27f",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_60_1/sky/materials.json",
+      "sourceMaterialsSha256": "92cbe28e4fcab7c30910e4a8df6dfaed5b2e7ea435d461fb2a534928088d0f60",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx_v",
+              "sampler": "real_sky_asa7",
+              "cullMode": 1
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_62_1_000": {
+      "sha256": "ef2ccb230d992ca371f456f69d979dbc3ffccf1d3fe1f90600c5ece6110f560d",
+      "exclude": [],
+      "surface": [
+        0
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_62_1/course/materials.json",
+      "sourceMaterialsSha256": "d51751b7ff1fbdfd950f5a82159779a9535600519252a53efc416bb196d0551c",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "Edited_Version_Main-water_m",
+              "sampler": "Edited_Version_Main-water",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_62_1_sky_000": {
+      "sha256": "8e2cfe4d5975524a2d596acfc6a9bf3db099177e63b12a7e7422575bba24df49",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_62_1/sky/materials.json",
+      "sourceMaterialsSha256": "faada85c0b323dd8914de7040d20ce4b625483cc7ad650a59debd31c0fa68f43",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "test_sky_tx2",
+              "sampler": "t_sky_E_60_054",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "course_19_000": {
+      "sha256": "66d59b5e103984ea4c46ab242e932f9ebf5520920bfd72abdefe028d6a6e2888",
+      "exclude": [],
+      "surface": [
+        11
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_67_0/course/materials.json",
+      "sourceMaterialsSha256": "a8f46f1be8baabbcfcb188550432117fe86b078a4290e84067818ed6ce94ce71",
+      "evidence": [
+        {
+          "submesh": 11,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "river",
+              "sampler": "Dk_river",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_70_0_sky_000": {
+      "sha256": "f3b4e052dc0db1b7a247b5a66764f85b4f22e1536fbadac8a5747f9b12000c9d",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_70_0/sky/materials.json",
+      "sourceMaterialsSha256": "ed2a91adb94036f9bc0e0fc826b4f53b400ba5a0040e20e4ef5444e62e4cf8d9",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "kp_sky_v",
+              "sampler": "kp_sky2",
+              "cullMode": 2
+            },
+            {
+              "kind": "sky",
+              "material": "kp_sky_v",
+              "sampler": "kp_sky2",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_72_1_sky_000": {
+      "sha256": "bf43a23af07fe0a5e4892a51a405a032e25df672f9adf17b4477ba6b98049377",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_72_1/sky/materials.json",
+      "sourceMaterialsSha256": "05a97a6303f040fa2afe7d755e31732c1aa60999866e6c96f8d25968ec9d59b0",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx",
+              "sampler": "nc_sky02",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_75_0_sky_000": {
+      "sha256": "2f651becd81f4e419e3fa7a174ca01aa22c17ebd9ecce959cc59757b31399b66",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_75_0/sky/materials.json",
+      "sourceMaterialsSha256": "bd15b38ccd83cdce431b8220547ea56e142033f687fa85b94aa722241126a157",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "kp_sky_v",
+              "sampler": "kp_sky2",
+              "cullMode": 2
+            },
+            {
+              "kind": "sky",
+              "material": "kp_sky_v",
+              "sampler": "kp_sky2",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_79_1_sky_000": {
+      "sha256": "85cf6659ff14381bf8b6ca193aca886baac79cf0481820389cd16d806aa22298",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_79_1/sky/materials.json",
+      "sourceMaterialsSha256": "32abb7ae4653e7e087e39a84c1a82f0de2a553e21eb588caedcca518e13fbcee",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx1",
+              "sampler": "nr_real_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_82_1_sky_000": {
+      "sha256": "13d7d8a1c9c51e15644d9e12c2ab51236d460873f4288cb8ce9b0c738d47ba5a",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_82_1/sky/materials.json",
+      "sourceMaterialsSha256": "2792aef1c05243c5821e37ab3ec4860fad6490f6f30e52d653d13eda82a3f82c",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "a_tw_sky1",
+              "sampler": "Mtw_sky1",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_83_1_sky_000": {
+      "sha256": "f27d09a2cd2f6fe9504e1458f74d23c5fcc5f218df43b0c2281cd85377527bd5",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_83_1/sky/materials.json",
+      "sourceMaterialsSha256": "d774bb8d190c815090e190b1f4bd400af7fe2aaf0137793482693209f97fd254",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx_m",
+              "sampler": "sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "course_22_sky_000": {
+      "sha256": "b8b0813dc6482a109840b90a067eb4212cb28a38c1dbb860c30eedb17a2e0c82",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_85_0/sky/materials.json",
+      "sourceMaterialsSha256": "2cc564010c95aab1f40bf5bfbbf75169e4ed532cafca9e05855ec81cbd94b6fe",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "th_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_86_0_sky_000": {
+      "sha256": "02919264e8859fbc74e5cdfdff8c3fdd17590dc3aa81df8f1ff2a17cf698bbc0",
+      "exclude": [
+        1
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_86_0/sky/materials.json",
+      "sourceMaterialsSha256": "097367123aca00a82be2ad6325d4aa0da8015da6413f6e718dd727e7bf423302",
+      "evidence": [
+        {
+          "submesh": 1,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky",
+              "sampler": "sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "course_01_000": {
+      "sha256": "7f57f84bec37883cb80a46b90751c1077220133fe94f50055f39a45c7aa50dc4",
+      "exclude": [],
+      "surface": [
+        26
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_89_0/course/materials.json",
+      "sourceMaterialsSha256": "9b390bc4884cb5a97c8e4a9d7f03d84c4345c43a64ec93ddb73d4b8c9c8f390e",
+      "evidence": [
+        {
+          "submesh": 26,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "river",
+              "sampler": "river",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "course_05_000": {
+      "sha256": "ad8b5d4bccf083174fe721bb6cffdfaf97db28e46c877d4776b55bc24ba0bed0",
+      "exclude": [],
+      "surface": [
+        5
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_93_0/course/materials.json",
+      "sourceMaterialsSha256": "fb2607fbcc1975bafbfc237724b22742972a00be43d7244b64bb5a3ac900b787",
+      "evidence": [
+        {
+          "submesh": 5,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "water_m",
+              "sampler": "sh_water",
+              "cullMode": 0
+            }
+          ]
+        }
+      ]
+    },
+    "course_10_sky_000": {
+      "sha256": "a110267598f99b199de471c3bd248afffec92add85f5e3e7eeb0c4f94ad5797e",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_101_0/sky/materials.json",
+      "sourceMaterialsSha256": "7acd31b973b6b1ad1bc38e17caea9ce33b2a1a36ccc31e65c04d467829ab9eb2",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "aa_sky",
+              "sampler": "M_ridge_Sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "course_12_sky_000": {
+      "sha256": "dca9389be6cbddaeb83c0ed5dd43b8b1a09ed271e09552a436de445f1f567309",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_102_0/sky/materials.json",
+      "sourceMaterialsSha256": "ed2a91adb94036f9bc0e0fc826b4f53b400ba5a0040e20e4ef5444e62e4cf8d9",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "kp_sky_v",
+              "sampler": "kp_sky2",
+              "cullMode": 2
+            },
+            {
+              "kind": "sky",
+              "material": "kp_sky_v",
+              "sampler": "kp_sky2",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_108_1_000": {
+      "sha256": "aa158c71270239224d02d2347202dc44150ea80f617b7d11987c6061110241ba",
+      "exclude": [],
+      "surface": [
+        15
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_108_1/course/materials.json",
+      "sourceMaterialsSha256": "381b3eb6193aefb73eae50c1111819bc46ab002089924206143aab2239cc959a",
+      "evidence": [
+        {
+          "submesh": 15,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "mt_water.001",
+              "sampler": "mt_water",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_112_0_000": {
+      "sha256": "5146b5fd4ccdba5e418c1004bee7baa710ce5125e8c5a52b139fc34bc8af093f",
+      "exclude": [],
+      "surface": [
+        17,
+        19,
+        21
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_112_0/course/materials.json",
+      "sourceMaterialsSha256": "a533962dec0236fbc3e2431531aa194d2da5432661b8751003c695cfee8c5a6e",
+      "evidence": [
+        {
+          "submesh": 17,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "mt_water_mat",
+              "sampler": "mt_water",
+              "cullMode": 2
+            }
+          ]
+        },
+        {
+          "submesh": 19,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "mt_water_mat",
+              "sampler": "mt_water",
+              "cullMode": 2
+            }
+          ]
+        },
+        {
+          "submesh": 21,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "mt_River_mat",
+              "sampler": "dkj_river01",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_113_1_000": {
+      "sha256": "54ffd56e59e990b91fa436ab6e08ca7321a2336b1d2568ec6abbedacad583494",
+      "exclude": [],
+      "surface": [
+        12,
+        14
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_113_1/course/materials.json",
+      "sourceMaterialsSha256": "2e9758a35985b2b378f1ab177ef216e9df9dce705d6f6379e61aeecfbc361359",
+      "evidence": [
+        {
+          "submesh": 12,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "mr_water",
+              "sampler": "mt_water",
+              "cullMode": 2
+            },
+            {
+              "kind": "surface",
+              "material": "mr_water_alpha",
+              "sampler": "mt_water",
+              "cullMode": 2
+            }
+          ]
+        },
+        {
+          "submesh": 14,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "mr_water",
+              "sampler": "mt_water",
+              "cullMode": 2
+            },
+            {
+              "kind": "surface",
+              "material": "mr_water_alpha",
+              "sampler": "mt_water",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_113_1_sky_000": {
+      "sha256": "72469ee180c0094a436b4ec734f372523faf45b0de1d126559268311012bc28e",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_113_1/sky/materials.json",
+      "sourceMaterialsSha256": "920da28695b38b83622e616be886257f24366ba5dcdf04f0ecadcadeb9cad138",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "kp_sky_v",
+              "sampler": "kp_sky2",
+              "cullMode": 2
+            },
+            {
+              "kind": "sky",
+              "material": "kp_sky_v",
+              "sampler": "kp_sky2",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_115_1_000": {
+      "sha256": "a740fe3c9390b139e9d98e4d2731abb90b5f640e797e1b05d7b313e234c982f6",
+      "exclude": [],
+      "surface": [
+        10,
+        13,
+        14
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_115_1/course/materials.json",
+      "sourceMaterialsSha256": "82e3f39245e3f9ed8a4ea9c3dd3398ca238f64438247950f5b3bf48951bd9e6c",
+      "evidence": [
+        {
+          "submesh": 10,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "mt_water",
+              "sampler": "mt_water",
+              "cullMode": 2
+            },
+            {
+              "kind": "surface",
+              "material": "mt_water_no_alpha_ncl1_1",
+              "sampler": "mt_water",
+              "cullMode": 2
+            }
+          ]
+        },
+        {
+          "submesh": 13,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "mt_water",
+              "sampler": "mt_water",
+              "cullMode": 2
+            },
+            {
+              "kind": "surface",
+              "material": "mt_water_no_alpha_ncl1_1",
+              "sampler": "mt_water",
+              "cullMode": 2
+            }
+          ]
+        },
+        {
+          "submesh": 14,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "mt_River",
+              "sampler": "mt_river",
+              "cullMode": 0
+            },
+            {
+              "kind": "surface",
+              "material": "mt_River",
+              "sampler": "mt_river",
+              "cullMode": 0
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_117_1_sky_000": {
+      "sha256": "188ecfee2d2839df232b24e862f234cc2cea6f5ca5ee276ddc29cb9151ddd77f",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_117_1/sky/materials.json",
+      "sourceMaterialsSha256": "85ea200c4e2b9642aec7c1be66adf5e24141020a50721770e6536c4b99ad54b3",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky",
+              "sampler": "sky01",
+              "cullMode": 0
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_121_0_000": {
+      "sha256": "e6889edb45d2562cf4b3ec229b6fd72f3d5903ebe36013bc1e7cfd8d41c4b217",
+      "exclude": [],
+      "surface": [
+        8,
+        9,
+        45,
+        46,
+        47,
+        57,
+        58,
+        59,
+        60,
+        61
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_121_0/course/materials.json",
+      "sourceMaterialsSha256": "1b691dec5374122f08ccf3eb8149a03ed805a1ab61049e961d80dc8308c63b7a",
+      "evidence": [
+        {
+          "submesh": 8,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "park_CompD_Water",
+              "sampler": "gwp_compd_water_alb",
+              "cullMode": 0
+            }
+          ]
+        },
+        {
+          "submesh": 9,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "park_CompE_Water",
+              "sampler": "gwp_compe_water_alb",
+              "cullMode": 0
+            }
+          ]
+        },
+        {
+          "submesh": 45,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "park_Water_InKomono",
+              "sampler": "gwp_water_inkomono_alb",
+              "cullMode": 0
+            }
+          ]
+        },
+        {
+          "submesh": 46,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "park_Water_InKomonoB",
+              "sampler": "gwp_water_inkomono_b_alb",
+              "cullMode": 0
+            }
+          ]
+        },
+        {
+          "submesh": 47,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "park_Water_InKomonoC",
+              "sampler": "gwp_water_inkomono_c_alb",
+              "cullMode": 0
+            }
+          ]
+        },
+        {
+          "submesh": 57,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "park_Water_Road",
+              "sampler": "gwp_water_road_alb",
+              "cullMode": 0
+            }
+          ]
+        },
+        {
+          "submesh": 58,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "park_Water_Sand",
+              "sampler": "gwp_water_sand01_alb",
+              "cullMode": 0
+            }
+          ]
+        },
+        {
+          "submesh": 59,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "park_Water_WallB",
+              "sampler": "gwp_water_wall_iwab_alb",
+              "cullMode": 0
+            }
+          ]
+        },
+        {
+          "submesh": 60,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "park_Water_Hei02_naka",
+              "sampler": "gwp_water_hei_alb",
+              "cullMode": 0
+            }
+          ]
+        },
+        {
+          "submesh": 61,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "park_Water_Hei02",
+              "sampler": "gwp_water_hei03_alb",
+              "cullMode": 0
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_126_1_sky_000": {
+      "sha256": "8747b3b6debeb6f90e6739ce3939a0f3f0aab6689f23e07759a1fc89df5d5133",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_126_1/sky/materials.json",
+      "sourceMaterialsSha256": "4695d34ef7ef2153b2ff6a7655e215e3b4858a354979a220a07ea2076b64a328",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "kp_sky_v",
+              "sampler": "kp_sky2",
+              "cullMode": 2
+            },
+            {
+              "kind": "sky",
+              "material": "kp_sky_v",
+              "sampler": "kp_sky2",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_129_1_sky_000": {
+      "sha256": "fdc27f908058bdb4d1448c650a27b066bbacfe835b32d9eed58d88c06b7d3ef9",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_129_1/sky/materials.json",
+      "sourceMaterialsSha256": "02d22531031636e41ba9d4f10b1a7520bb6fe8e3c98e2034c8aa1c18271c2a77",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx2_m",
+              "sampler": "WT_sky01",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_130_1_000": {
+      "sha256": "f117d1523c7de41e216e2982423ae1c24baf4814c5c5dbfa492a48b3d0c89e9c",
+      "exclude": [],
+      "surface": [
+        40
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_130_1/course/materials.json",
+      "sourceMaterialsSha256": "63a879a6d54c1c080b70b46d74f3627a8e91e2f08aa9ac0bacf7aa4bffeffdb0",
+      "evidence": [
+        {
+          "submesh": 40,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "water",
+              "sampler": "water",
+              "cullMode": 0
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_134_1_sky_000": {
+      "sha256": "0d6304b6c0139a076b68f6ac84ab823e00471c1fbd5ee98bd877e7faa53b0768",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_134_1/sky/materials.json",
+      "sourceMaterialsSha256": "21ec018aa7a034302edc897a7e73b69b4afe33048c08a131f94d48c960fc1ea6",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "kp_sky_v",
+              "sampler": "kp_sky2",
+              "cullMode": 2
+            },
+            {
+              "kind": "sky",
+              "material": "kp_sky_v",
+              "sampler": "kp_sky2",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_136_1_sky_000": {
+      "sha256": "aabbb60e1ad18abea9d72aa0809cdcc811ae2e024fd64788cc05d64abbad3230",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_136_1/sky/materials.json",
+      "sourceMaterialsSha256": "cb6d6ebd37a5a1bf2d312add34cfae88d33b2d00bebcc5e1fc33a01e09dcbe78",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky",
+              "sampler": "sky01",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_137_1_000": {
+      "sha256": "b6b4859de57e76870b96c7c473357a918dbe55019f102c939a922f13e051b93b",
+      "exclude": [],
+      "surface": [
+        6
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_137_1/course/materials.json",
+      "sourceMaterialsSha256": "145bd49a9fddb635ab270fb5924ac6927e1e7428e3d3f2ad5e161a479d248ad4",
+      "evidence": [
+        {
+          "submesh": 6,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "ef_river02_Dragon",
+              "sampler": "ef_river02_Alb",
+              "cullMode": 0
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_138_1_000": {
+      "sha256": "3b4151ea1f867639ecff44a7ed5a60dd772c7db2503313b1ff1bf6c3e5256901",
+      "exclude": [],
+      "surface": [
+        15
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_138_1/course/materials.json",
+      "sourceMaterialsSha256": "29ff77022ecee888f151df22476a5eb1b1661cada5d223f9d84644302bf803cd",
+      "evidence": [
+        {
+          "submesh": 15,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "ef_sea04",
+              "sampler": "ef_sea04_Alb",
+              "cullMode": 0
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_141_1_sky_000": {
+      "sha256": "a76f27cefc211b3685339605ac07495d6674de474dcca04a562ddeae1b8c59ef",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_141_1/sky/materials.json",
+      "sourceMaterialsSha256": "485ea47d39f234aeb06eaa7d891ce23e2a01463ce49117f4972d9e1432287d34",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "th_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_143_0_000": {
+      "sha256": "4b7df65f1be0d7469ae3e788a0f526501ff4d20e627edf5368d6c5cb2a41c3d8",
+      "exclude": [],
+      "surface": [
+        40
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_143_0/course/materials.json",
+      "sourceMaterialsSha256": "ce1b4bf4f9a3e6f0c8ba8c563431d04f5cb7cfc3f7eaafd91d65db8f5e4f45aa",
+      "evidence": [
+        {
+          "submesh": 40,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "water_m",
+              "sampler": "sh_water",
+              "cullMode": 0
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_143_0_sky_000": {
+      "sha256": "060cd715e2aab154e9fb142924ba1b6c6fd663e541f176f5aded20dfefc35538",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_143_0/sky/materials.json",
+      "sourceMaterialsSha256": "68db2d0c7677f2aea097f89fa9acc53c8dd428ec463e9264b06f84558cf589b1",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "sh_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_144_1_000": {
+      "sha256": "c28d21d59d9b2cd33204e3379e582c2bf9b253b998cae8750c7743649eb1fbd5",
+      "exclude": [],
+      "surface": [
+        44
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_144_1/course/materials.json",
+      "sourceMaterialsSha256": "498f958222bdf48891f2e0c2d3c7f6509514bc4b1965ac8a30ce37745aeefd94",
+      "evidence": [
+        {
+          "submesh": 44,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "WT_river03",
+              "sampler": "WT_river02",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_146_0_000": {
+      "sha256": "808613a7508eebb412e96df15176db24dc37c71734cc51ae77268b31a9278eac",
+      "exclude": [],
+      "surface": [
+        31,
+        32
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_146_0/course/materials.json",
+      "sourceMaterialsSha256": "8aef82b234c225e0072f1f8983b80c4fcf2a4a8d14f7537d1ec6b387ebe161d9",
+      "evidence": [
+        {
+          "submesh": 31,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "lava",
+              "sampler": "lava",
+              "cullMode": 2
+            }
+          ]
+        },
+        {
+          "submesh": 32,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "deep_water",
+              "sampler": "water",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_146_0_sky_000": {
+      "sha256": "d3702adbac43e7c75768783d904ce93c386207df8a9443893e249044d49ca787",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_146_0/sky/materials.json",
+      "sourceMaterialsSha256": "72d5f8a0e9ff774105c376a07191afe5b200acd470a7241972f20f09cff15cb4",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_all",
+              "sampler": "sky_povray",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_148_0_000": {
+      "sha256": "7d31f0ffec17018d5767a5faa9d6bc072fd165941af652c8d755601f9ad83667",
+      "exclude": [
+        15
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_148_0/course/materials.json",
+      "sourceMaterialsSha256": "4d6578f6aec1475e7358407aec3a7ca837074f4094870051a0484350d8acfa3d",
+      "evidence": [
+        {
+          "submesh": 15,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "test_sky_tx2",
+              "sampler": "t_sky_E_60_054.png",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_148_0_sky_000": {
+      "sha256": "16bb7f7e7ba34bf143731935ba1f4ca6bd27ea4f2781ebb68a435e970544b014",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_148_0/sky/materials.json",
+      "sourceMaterialsSha256": "456d2165540af51931b7389d76fb3c37eab30a35e9e980528d83b711a8d8b95f",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx2_m",
+              "sampler": "sky_070806f",
+              "cullMode": 3
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_150_0_000": {
+      "sha256": "13d43bb88a0cb082d077ea01144b4f2f91a7a15f82a04ede52375be53abcbbef",
+      "exclude": [],
+      "surface": [
+        37
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_150_0/course/materials.json",
+      "sourceMaterialsSha256": "93b876229ace5551595d4606548c990cba9e54c2b09a165b021a6612ad0339be",
+      "evidence": [
+        {
+          "submesh": 37,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "River",
+              "sampler": "WT_river02",
+              "cullMode": 0
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_157_0_000": {
+      "sha256": "3cfdd1701480cb8cef6414637ad4ea96b13042e35b5f13fcec7277e0c12591fd",
+      "exclude": [],
+      "surface": [
+        23,
+        24,
+        37
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_157_0/course/materials.json",
+      "sourceMaterialsSha256": "282391e6461262db8b55a6b4b65a7c6e70bc9dbeef5892673ef16cd02b5f0eb0",
+      "evidence": [
+        {
+          "submesh": 23,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "lava2",
+              "sampler": "ef_lava_Alb",
+              "cullMode": 0
+            },
+            {
+              "kind": "surface",
+              "material": "lava3",
+              "sampler": "ef_lava_Alb",
+              "cullMode": 0
+            },
+            {
+              "kind": "surface",
+              "material": "lava",
+              "sampler": "ef_lava_Alb",
+              "cullMode": 2
+            }
+          ]
+        },
+        {
+          "submesh": 24,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "lava2",
+              "sampler": "ef_lava_Alb",
+              "cullMode": 0
+            },
+            {
+              "kind": "surface",
+              "material": "lava3",
+              "sampler": "ef_lava_Alb",
+              "cullMode": 0
+            },
+            {
+              "kind": "surface",
+              "material": "lava",
+              "sampler": "ef_lava_Alb",
+              "cullMode": 2
+            }
+          ]
+        },
+        {
+          "submesh": 37,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "lava2",
+              "sampler": "ef_lava_Alb",
+              "cullMode": 0
+            },
+            {
+              "kind": "surface",
+              "material": "lava3",
+              "sampler": "ef_lava_Alb",
+              "cullMode": 0
+            },
+            {
+              "kind": "surface",
+              "material": "lava",
+              "sampler": "ef_lava_Alb",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_161_0_sky_000": {
+      "sha256": "a5b69b09d710be58825a02c31be0693bb1fdc872197a090c7827b3ec591a7a59",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_161_0/sky/materials.json",
+      "sourceMaterialsSha256": "2cc564010c95aab1f40bf5bfbbf75169e4ed532cafca9e05855ec81cbd94b6fe",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "th_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_162_1_sky_000": {
+      "sha256": "29cce214e0de762103e2fbcc3e21f863271d49e7b6fe5aada8db4ab6e8158b98",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_162_1/sky/materials.json",
+      "sourceMaterialsSha256": "a860b6ed753ba20acec7677b137a1f300de087422ee6dc2e2652e7c431d971f6",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "th_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_163_1_sky_000": {
+      "sha256": "c85eb3bb701b97d415ce76eb11dffd805d8b88c11a42e6b50680af2337ade235",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_163_1/sky/materials.json",
+      "sourceMaterialsSha256": "2792aef1c05243c5821e37ab3ec4860fad6490f6f30e52d653d13eda82a3f82c",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "a_tw_sky1",
+              "sampler": "Mtw_sky1",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_166_1_000": {
+      "sha256": "922506eea17f06f0037270ec5b5903478b24fb192bbaa7442c46216d7c9386aa",
+      "exclude": [],
+      "surface": [
+        6
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_166_1/course/materials.json",
+      "sourceMaterialsSha256": "cd5a3007ad64d3079abaf4f20f0f7997a49e267b257ba843fae02238776cabad",
+      "evidence": [
+        {
+          "submesh": 6,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "water",
+              "sampler": "ef_sea",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_166_1_sky_000": {
+      "sha256": "94763cde8b581e3b3b147d7cc365b28b6700f58fab4974036d02c0a31e41d0b2",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_166_1/sky/materials.json",
+      "sourceMaterialsSha256": "2cc564010c95aab1f40bf5bfbbf75169e4ed532cafca9e05855ec81cbd94b6fe",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "th_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_167_1_sky_000": {
+      "sha256": "8b2205934b8fc5db1faceb12dcb2d1d3c99c152b648d5c3875431e6513874d04",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_167_1/sky/materials.json",
+      "sourceMaterialsSha256": "f29aae95ac9692913618458afc193145a6037f19705f36e03981fef88e3baa90",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "th_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_169_1_sky_000": {
+      "sha256": "9e2a5c9c94bd3687aa956006fcb1d63e49619487411ef5108bdfb9b115f65070",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_169_1/sky/materials.json",
+      "sourceMaterialsSha256": "f29aae95ac9692913618458afc193145a6037f19705f36e03981fef88e3baa90",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "th_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_171_0_sky_000": {
+      "sha256": "459671b060b91cd4193050d2ad6efb546e3aa860bf4554cd310597b2947dc5bf",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_171_0/sky/materials.json",
+      "sourceMaterialsSha256": "2cc564010c95aab1f40bf5bfbbf75169e4ed532cafca9e05855ec81cbd94b6fe",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "th_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_172_0_sky_000": {
+      "sha256": "0d7c270c99dffb6ac3819126b4b179df56b3ebea674a93e8a6350babeca85f41",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_172_0/sky/materials.json",
+      "sourceMaterialsSha256": "7acd31b973b6b1ad1bc38e17caea9ce33b2a1a36ccc31e65c04d467829ab9eb2",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "aa_sky",
+              "sampler": "M_ridge_Sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_175_1_sky_000": {
+      "sha256": "24385161815c32a8afa56083468017d76a0b3c1624c541d9e39105ef509ccd66",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_175_1/sky/materials.json",
+      "sourceMaterialsSha256": "7acd31b973b6b1ad1bc38e17caea9ce33b2a1a36ccc31e65c04d467829ab9eb2",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "aa_sky",
+              "sampler": "M_ridge_Sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_180_0_000": {
+      "sha256": "dd41c1aacc1a50c635a0c3f2a30c3fb3ffe451d246397cb263db948c7104791a",
+      "exclude": [
+        7
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_180_0/course/materials.json",
+      "sourceMaterialsSha256": "2408130226a7f1e2849e9bc2ee9b0f3aeb976672844e4ee4f37ce90e40b9388b",
+      "evidence": [
+        {
+          "submesh": 7,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "Sky",
+              "sampler": "sfc_choco_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_180_0_sky_000": {
+      "sha256": "337fd832357d7ced1bcc261f7cff0c3f2345def4e26f51bbc13b5a701a50d228",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_180_0/sky/materials.json",
+      "sourceMaterialsSha256": "0d507caa64083cb0e5bf2697c102f14ea9dfa4447295e1017158c77de16750d0",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "Sky",
+              "sampler": "sfc_choco_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_181_0_sky_000": {
+      "sha256": "3b74939b8cf0a0a7eff2d8ac1fbbb178367d0184d966660d0cc51c6e885bce0c",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_181_0/sky/materials.json",
+      "sourceMaterialsSha256": "1981de3ab943abbf194e7189fd0cb16150222f463caea9d6a76527030be52a59",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_all",
+              "sampler": "sky",
+              "cullMode": 0
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_189_0_000": {
+      "sha256": "f5b25e699c9fb277c13a961955f607b3864dc86f02374212ca902bb012c8b421",
+      "exclude": [],
+      "surface": [
+        174
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_189_0/course/materials.json",
+      "sourceMaterialsSha256": "c743caeff162206e25e3a9b493b2caf8880619f70b0d7d56181d7b3e23346a2e",
+      "evidence": [
+        {
+          "submesh": 174,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "water",
+              "sampler": "sea_main00",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_189_0_sky_000": {
+      "sha256": "777ce914200828616bcaa99ec329adfa602e5a75afcfd5a1a4cfe5075da141f8",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_189_0/sky/materials.json",
+      "sourceMaterialsSha256": "42b70283d1b9316c21b5f212e72193d8ec219c5b1a6a86ac076d086af36812b7",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "test_sky_tx2",
+              "sampler": "t_sky_E_60_054",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_190_0_000": {
+      "sha256": "f7b72d997a0096e2f75f8c2fd4645df4de20e869a7f3507eda46a0ad54c804b4",
+      "exclude": [],
+      "surface": [
+        23
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_190_0/course/materials.json",
+      "sourceMaterialsSha256": "6c26af8726be81e462c7a40e827dabe6390a3545dbfd11414dbbe7b149f01af0",
+      "evidence": [
+        {
+          "submesh": 23,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "sea_floor",
+              "sampler": "sea_floor",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_191_0_sky_000": {
+      "sha256": "f5896df50b65d7a1ecf2214e38c211531f347f058257100e83331b95e3d3b433",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_191_0/sky/materials.json",
+      "sourceMaterialsSha256": "68db2d0c7677f2aea097f89fa9acc53c8dd428ec463e9264b06f84558cf589b1",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "sh_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_192_0_sky_000": {
+      "sha256": "7af6d9c5d73bd5d911f5f05776a9489b3d23e1a89786e3c3b4c7cbd8707b691a",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_192_0/sky/materials.json",
+      "sourceMaterialsSha256": "1fb84af79c5a264939f70cd07a973023f7d6c7fc95df265c6503521cd3a478f3",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx",
+              "sampler": "dgp_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_195_0_sky_000": {
+      "sha256": "6405eb5bad587b8ba2cda1acc1681fad9cea123b98aa878974240be3e0ef3e66",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_195_0/sky/materials.json",
+      "sourceMaterialsSha256": "21ec018aa7a034302edc897a7e73b69b4afe33048c08a131f94d48c960fc1ea6",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "kp_sky_v",
+              "sampler": "kp_sky2",
+              "cullMode": 2
+            },
+            {
+              "kind": "sky",
+              "material": "kp_sky_v",
+              "sampler": "kp_sky2",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_196_0_sky_000": {
+      "sha256": "43525045dbff5bceb362b8f0837525388ab54004605dddc63e7bd02fb4c04e78",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_196_0/sky/materials.json",
+      "sourceMaterialsSha256": "21ec018aa7a034302edc897a7e73b69b4afe33048c08a131f94d48c960fc1ea6",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "kp_sky_v",
+              "sampler": "kp_sky2",
+              "cullMode": 2
+            },
+            {
+              "kind": "sky",
+              "material": "kp_sky_v",
+              "sampler": "kp_sky2",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_199_1_sky_000": {
+      "sha256": "07fa472da1f362554a927302e6fda472a02fff581cf0e0b430c2ef8e30896e10",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_199_1/sky/materials.json",
+      "sourceMaterialsSha256": "7acd31b973b6b1ad1bc38e17caea9ce33b2a1a36ccc31e65c04d467829ab9eb2",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "aa_sky",
+              "sampler": "M_ridge_Sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_200_1_sky_000": {
+      "sha256": "e30b710249c1ce8b5dcd9e9e29a74a391bea028211b9fcb8adbac90f159fb325",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_200_1/sky/materials.json",
+      "sourceMaterialsSha256": "7acd31b973b6b1ad1bc38e17caea9ce33b2a1a36ccc31e65c04d467829ab9eb2",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "aa_sky",
+              "sampler": "M_ridge_Sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_201_0_sky_000": {
+      "sha256": "9244f4a8972027e7fbedaaf33c04aa00fedf80f731bb06de845a13ade8d0d1c0",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_201_0/sky/materials.json",
+      "sourceMaterialsSha256": "fdfa165a3d9b6c7a2b5fc5b1a29bd462e730b90d222308bf694beea20965f5a3",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "test_sky_tx2",
+              "sampler": "t_sky_E_60_054",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_202_1_000": {
+      "sha256": "09024687b1121be8a17289b2a8fdaeb599b59189d7c2af1ab8810de80a715459",
+      "exclude": [
+        6
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_202_1/course/materials.json",
+      "sourceMaterialsSha256": "d9fa1639cbecd90d22b50c363ab62b0be9eb1f998de6e537ae4903fefa4c8cf9",
+      "evidence": [
+        {
+          "submesh": 6,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "KO_Sky.002",
+              "sampler": "KO_sky_col",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_202_1_sky_000": {
+      "sha256": "3737495eee21412176b0043c57a688bc55bf95ba9fc87347a9157973b72919d0",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_202_1/sky/materials.json",
+      "sourceMaterialsSha256": "0ac37c4b9f856e7f608912425605195e6002d7c811b2a786a2b290a9a03b2595",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "KO_Sky.001",
+              "sampler": "KO_sky_col",
+              "cullMode": 0
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_203_1_000": {
+      "sha256": "4901ff373f9edceea5ae15180f3add96ac79544aa02f66d7c867cdcbe95c3d83",
+      "exclude": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "surface": [
+        37
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_203_1/course/materials.json",
+      "sourceMaterialsSha256": "ac3c53fece872ae2a156710a29684ed2155fcb8b037ea6dc54205343ff985801",
+      "evidence": [
+        {
+          "submesh": 12,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "Sky1",
+              "sampler": "Sky1",
+              "cullMode": 3
+            }
+          ]
+        },
+        {
+          "submesh": 13,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "Sky2",
+              "sampler": "Sky2",
+              "cullMode": 3
+            }
+          ]
+        },
+        {
+          "submesh": 14,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "Sky3",
+              "sampler": "Sky3",
+              "cullMode": 3
+            }
+          ]
+        },
+        {
+          "submesh": 15,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "Sky4",
+              "sampler": "Sky4",
+              "cullMode": 3
+            }
+          ]
+        },
+        {
+          "submesh": 16,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "Sky5",
+              "sampler": "Sky5",
+              "cullMode": 3
+            }
+          ]
+        },
+        {
+          "submesh": 17,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "Sky6",
+              "sampler": "Sky6",
+              "cullMode": 3
+            }
+          ]
+        },
+        {
+          "submesh": 18,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "Sky7",
+              "sampler": "Sky7",
+              "cullMode": 3
+            }
+          ]
+        },
+        {
+          "submesh": 19,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "Sky8",
+              "sampler": "Sky8",
+              "cullMode": 3
+            }
+          ]
+        },
+        {
+          "submesh": 37,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "Water",
+              "sampler": "Water1",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_203_1_sky_000": {
+      "sha256": "2036ec96c83f9249771ff84e50cffdc4aac1ba3c4e6b228f5a35412b0311313f",
+      "exclude": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_203_1/sky/materials.json",
+      "sourceMaterialsSha256": "38652d01371a56235edcd61755129db4719b2913f036a0a015a7560316f9c9c5",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "Sky1",
+              "sampler": "Sky1",
+              "cullMode": 2
+            }
+          ]
+        },
+        {
+          "submesh": 1,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "Sky2",
+              "sampler": "Sky2",
+              "cullMode": 2
+            }
+          ]
+        },
+        {
+          "submesh": 2,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "Sky3",
+              "sampler": "Sky3",
+              "cullMode": 2
+            }
+          ]
+        },
+        {
+          "submesh": 3,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "Sky4",
+              "sampler": "Sky4",
+              "cullMode": 2
+            }
+          ]
+        },
+        {
+          "submesh": 4,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "Sky5",
+              "sampler": "Sky5",
+              "cullMode": 2
+            }
+          ]
+        },
+        {
+          "submesh": 5,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "Sky6",
+              "sampler": "Sky6",
+              "cullMode": 2
+            }
+          ]
+        },
+        {
+          "submesh": 6,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "Sky7",
+              "sampler": "Sky7",
+              "cullMode": 2
+            }
+          ]
+        },
+        {
+          "submesh": 7,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "Sky8",
+              "sampler": "Sky8",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_bt_1_0_000": {
+      "sha256": "2bfe726539db8daea36fa4af1c571d71657c7a3e4b912f81fbe9688bde2f677e",
+      "exclude": [],
+      "surface": [
+        13
+      ],
+      "sourceMaterials": "build/rd-courses/rd_bt_1_0/course/materials.json",
+      "sourceMaterialsSha256": "715bddb9f93f8137139b36f0891ae125ed8f4e79887fdb138a3a2d961b8b5aab",
+      "evidence": [
+        {
+          "submesh": 13,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "ef_sea",
+              "sampler": "ef_water01_alb",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_bt_3_0_000": {
+      "sha256": "8e17f22ce7d7c09825985d8e503da05ea428a21a669ca7b328e6e029353b9b25",
+      "exclude": [],
+      "surface": [
+        7
+      ],
+      "sourceMaterials": "build/rd-courses/rd_bt_3_0/course/materials.json",
+      "sourceMaterialsSha256": "f4590b6461cb368a1a2efaf1bfce459f0bb7682281d896ebd1e37ebc1052a4e4",
+      "evidence": [
+        {
+          "submesh": 7,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "mt_lava",
+              "sampler": "mt_lava03",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_bt_4_0_sky_000": {
+      "sha256": "05c54fffc0579b3aa780a31ee8e825f67a52bd76e4ef40f0a85b21d40fed471d",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_bt_4_0/sky/materials.json",
+      "sourceMaterialsSha256": "28a25e09fcf0dfa0c782f9c1cbe76b903bdec1e05e697a931cd9fbb84e83a664",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky",
+              "sampler": "sky01",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_bt_5_0_sky_000": {
+      "sha256": "19eafafe00dc3c6814959d8b23c17b6a1e83f2dabb26d333278ca899fa393442",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_bt_5_0/sky/materials.json",
+      "sourceMaterialsSha256": "7e9d6e1a3d7675006a77d6d4af554fc30c546ab6e8598d32b1bf7fc57a9d97b1",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx2_m",
+              "sampler": "sky_070806f",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_bt_6_0_sky_000": {
+      "sha256": "86c11e90e485cd29aea00f66306ec5abd860e4f5585785a78ff6ca311749ea71",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_bt_6_0/sky/materials.json",
+      "sourceMaterialsSha256": "8c96d53aa033b8054a3f5df74e6feea580226efe1b7ffb05a5aa9057e1a27da6",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "a_sky",
+              "sampler": "mc_real_sky2",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_bt_10_0_sky_000": {
+      "sha256": "449c9936d5abbfba73dbfea4eeb255c47ffc570f02821e629a9cba0a57d4d5aa",
+      "exclude": [
+        1
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_bt_10_0/sky/materials.json",
+      "sourceMaterialsSha256": "3fc3544271a0e03fe576b7448f6efb93516f712eb25e8a024621f0d7a7a16308",
+      "evidence": [
+        {
+          "submesh": 1,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky",
+              "sampler": "op_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_bt_16_0_000": {
+      "sha256": "0905f8d7aa40fdee52e00b311fb2954ea54eccf27ad261b9a84539eb535c3b6a",
+      "exclude": [],
+      "surface": [
+        17
+      ],
+      "sourceMaterials": "build/rd-courses/rd_bt_16_0/course/materials.json",
+      "sourceMaterialsSha256": "d54ac90fa3231ea85fb1bc1839b57bbceb8b5b72ba55eddc0e8b281729ab6635",
+      "evidence": [
+        {
+          "submesh": 17,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "ef_sea",
+              "sampler": "ef_sea",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_bt_19_0_sky_000": {
+      "sha256": "fdd5ef9106ce1ee04e05bc15ac404bacf5e4d203eab06ab78268bf68bda1fb00",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_bt_19_0/sky/materials.json",
+      "sourceMaterialsSha256": "32981a48d180f20ea08278922781169485eba2e936b101b40e968416c22d02c8",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "VR_sky",
+              "sampler": "mini2_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_bt_20_0_sky_000": {
+      "sha256": "cbeec8bf44372d24a66b6bd77a7ad938665d5a142d820ebf8984b9fb0b4db541",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_bt_20_0/sky/materials.json",
+      "sourceMaterialsSha256": "1caba4faf572c1fa18c7d214f07f083e6a75a48c1c538300e9d58c61b12c3fe6",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx",
+              "sampler": "real_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_bt_22_0_000": {
+      "sha256": "29e594daa533ce7d80ed54447c6af5257d82dbe600baf52a9f617e581b97e09f",
+      "exclude": [],
+      "surface": [
+        4
+      ],
+      "sourceMaterials": "build/rd-courses/rd_bt_22_0/course/materials.json",
+      "sourceMaterialsSha256": "9298f61485d0585d786d0033574d42dff83653f36a4fe1dc07012ea5cf758bf8",
+      "evidence": [
+        {
+          "submesh": 4,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "water",
+              "sampler": "water_m2",
+              "cullMode": 0
+            },
+            {
+              "kind": "surface",
+              "material": "water2",
+              "sampler": "water_m2",
+              "cullMode": 0
+            }
+          ]
+        }
+      ]
+    },
+    "rd_bt_22_0_sky_000": {
+      "sha256": "d0ff248f87313af5ecdd4cba0ab09e186317c6268d66717f27fddc033317b7fa",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_bt_22_0/sky/materials.json",
+      "sourceMaterialsSha256": "d685261889a89b33466e92daea6b07ccc81449de5286934b8ebc4189d7f39254",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "VR_sky",
+              "sampler": "mini2_sky",
+              "cullMode": 3
+            }
+          ]
+        }
+      ]
+    },
+    "rd_bt_23_0_sky_000": {
+      "sha256": "c8e9eb7824b901e8298149ab08f7d1cf8a9ff0442df1a2653e6f4ab00344ddf8",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_bt_23_0/sky/materials.json",
+      "sourceMaterialsSha256": "d685261889a89b33466e92daea6b07ccc81449de5286934b8ebc4189d7f39254",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "VR_sky",
+              "sampler": "mini2_sky",
+              "cullMode": 3
+            }
+          ]
+        }
+      ]
+    },
+    "rd_bt_26_0_sky_000": {
+      "sha256": "1f11ed2d384622098d4ab6d037a9f3b16fe4af1671ecd76a5d06bb498135e618",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_bt_26_0/sky/materials.json",
+      "sourceMaterialsSha256": "45570360e2196e516d9c332e63f55830f5fd1c40285c04e48dc09f7ffc8920ca",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky1",
+              "sampler": "sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_bt_31_0_000": {
+      "sha256": "e573d9ab8a7113cc1087d11cbc1a1a2e11bcf4dd73987b3ed0918e94c614b1f3",
+      "exclude": [],
+      "surface": [
+        24
+      ],
+      "sourceMaterials": "build/rd-courses/rd_bt_31_0/course/materials.json",
+      "sourceMaterialsSha256": "8bef80b25d663ba92e9e799f19f3c666e78b383775f88eb6507b206ab27a2778",
+      "evidence": [
+        {
+          "submesh": 24,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "river",
+              "sampler": "river",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_bt_31_0_sky_000": {
+      "sha256": "21021f85e773ca574e4b3b0a4741b76adf88d586d9e99120ae55add50f936886",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_bt_31_0/sky/materials.json",
+      "sourceMaterialsSha256": "4d57ff764ca0f6de531ac21ba674c4565f1a2be223e1ff351b4c1fd9ed7415b9",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx",
+              "sampler": "sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_bt_32_0_000": {
+      "sha256": "7f8a3c2db288e618e70e158e39014c37b8edec4bdc11a423ff7945846869a53d",
+      "exclude": [],
+      "surface": [
+        23
+      ],
+      "sourceMaterials": "build/rd-courses/rd_bt_32_0/course/materials.json",
+      "sourceMaterialsSha256": "b8fe29a8dd4aaa0b79b35af75c320c31f1b69d3280e994aabfa5bcf3727ee468",
+      "evidence": [
+        {
+          "submesh": 23,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "water_m",
+              "sampler": "sh_water",
+              "cullMode": 0
+            }
+          ]
+        }
+      ]
+    },
+    "rd_bt_32_0_sky_000": {
+      "sha256": "23be8ecee3ffc1e5aaa5988ffa77f71c1579a982bea3d810bbe260583cded803",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_bt_32_0/sky/materials.json",
+      "sourceMaterialsSha256": "68db2d0c7677f2aea097f89fa9acc53c8dd428ec463e9264b06f84558cf589b1",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "sh_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_bt_37_0_sky_000": {
+      "sha256": "8fb3bba41cbaef2f8fcf499f2c19aa90f6663eb2f86debc00c8232ac6aaa49ec",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_bt_37_0/sky/materials.json",
+      "sourceMaterialsSha256": "a860b6ed753ba20acec7677b137a1f300de087422ee6dc2e2652e7c431d971f6",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "th_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_bt_38_0_sky_000": {
+      "sha256": "317e22cea88b9b4c4f878fe8acf042dfea723dd4980330ee2f6d743d7d9f11a0",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_bt_38_0/sky/materials.json",
+      "sourceMaterialsSha256": "a860b6ed753ba20acec7677b137a1f300de087422ee6dc2e2652e7c431d971f6",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "th_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_0_2_000": {
+      "sha256": "b1ae321239d2a85baefb6e0a139aca1f82d70020e1ac130218b086cc5116cc39",
+      "exclude": [],
+      "surface": [
+        13
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_0_2/course/materials.json",
+      "sourceMaterialsSha256": "f2842a7bb16957eb09d66efe1c95a659068f3e9f37d4a544ea1d89a95039f5e8",
+      "evidence": [
+        {
+          "submesh": 13,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "ef_sea",
+              "sampler": "ef_water01_alb",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_7_2_sky_000": {
+      "sha256": "0b51c21dce838b9054ef42b895ca4a08cfc4926f3544b26f85fdcb89efa4d5d1",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_7_2/sky/materials.json",
+      "sourceMaterialsSha256": "302ea11a4ce8cb1fa7537c9f435867a37efc2dee4bd22144a3cceb16fd520a34",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "Sky",
+              "sampler": "sfc_donut_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_13_3_sky_000": {
+      "sha256": "3a8064fa6955aefae79537897326625554ed2fb6c1276e3589d9c32a3f3ba2e1",
+      "exclude": [
+        1,
+        2
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_13_3/sky/materials.json",
+      "sourceMaterialsSha256": "232a4b8f4260c1128503bb18c9298c37bc8ed67a0ab000d49d188fa77d859b0a",
+      "evidence": [
+        {
+          "submesh": 1,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "a_sky",
+              "sampler": "kpa_sky.1",
+              "cullMode": 2
+            }
+          ]
+        },
+        {
+          "submesh": 2,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "a_sky2",
+              "sampler": "kpa_sky2",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_16_2_sky_000": {
+      "sha256": "07ec59ce8d2608f31b85f7b2c32d66987c8c4fd7ddfe9242fa2505a30c0c384e",
+      "exclude": [
+        2
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_16_2/sky/materials.json",
+      "sourceMaterialsSha256": "ab222c4cbe4fe9b0d2ed0470f4e2e3470843c637dc64b70d281768872b7c9731",
+      "evidence": [
+        {
+          "submesh": 2,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky",
+              "sampler": "sfckb_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_17_0_sky_000": {
+      "sha256": "80f133e97becdd58140376832f2c1ca66af50c983e91dedd61492dd5efc0ad94",
+      "exclude": [
+        3
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_17_0/sky/materials.json",
+      "sourceMaterialsSha256": "bc78c34dae72f61115e6692e4409172339064a5dd409b8c88b4d4f6594508961",
+      "evidence": [
+        {
+          "submesh": 3,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "o_sky",
+              "sampler": "o_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_24_0_sky_000": {
+      "sha256": "152470990f46175a35bd3bcda364d751329ee7ceb7e2676cfc76421c5cf6b34b",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_24_0/sky/materials.json",
+      "sourceMaterialsSha256": "7acd31b973b6b1ad1bc38e17caea9ce33b2a1a36ccc31e65c04d467829ab9eb2",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "aa_sky",
+              "sampler": "M_ridge_Sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_28_2_000": {
+      "sha256": "dd119c730b7ad2a20285f6274fd4c00fa3fe804c7a23b038fe42a5bbed9026ee",
+      "exclude": [],
+      "surface": [
+        21
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_28_2/course/materials.json",
+      "sourceMaterialsSha256": "e04a9b0ca0cad47ae1f3df00767eadd67b7065115cb57a373f684c35898e150f",
+      "evidence": [
+        {
+          "submesh": 21,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "water.001",
+              "sampler": "water",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_29_1_000": {
+      "sha256": "6876f6b6c0c7ca04007b5f2570e0378e0786a53b6b4e4ee5aaeb83b25591955a",
+      "exclude": [],
+      "surface": [
+        18
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_29_1/course/materials.json",
+      "sourceMaterialsSha256": "57b230dc4c368b4929d30f6ca72f83d8eb2d8567c8208dedfded8976ca6cc583",
+      "evidence": [
+        {
+          "submesh": 18,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "a0_water",
+              "sampler": "is_water",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_29_1_sky_000": {
+      "sha256": "31297344584be540e72be37792919ad3ba8c59fe5d34034f11daa494b693c5a8",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_29_1/sky/materials.json",
+      "sourceMaterialsSha256": "a52091b08728f5c0c76989bfbe281723b555e3fa2f23d35fc200b6afcb8d79fe",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx",
+              "sampler": "s64_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_31_1_sky_000": {
+      "sha256": "c3f65ea2905e2fc7f55f5fb7a0ad3b53802d427ac1d5383aaf0390a4891aa958",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_31_1/sky/materials.json",
+      "sourceMaterialsSha256": "21ec018aa7a034302edc897a7e73b69b4afe33048c08a131f94d48c960fc1ea6",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "kp_sky_v",
+              "sampler": "kp_sky2",
+              "cullMode": 2
+            },
+            {
+              "kind": "sky",
+              "material": "kp_sky_v",
+              "sampler": "kp_sky2",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_32_1_sky_000": {
+      "sha256": "9ea5519f9282f840744c97f98614644ddd99dba8fab69b7dd8ef74fb23379e03",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_32_1/sky/materials.json",
+      "sourceMaterialsSha256": "e57754397082a9eda171eedc74ceb946fa3c8878dafe0c84b4d08d690d7ff333",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx",
+              "sampler": "d64_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_38_2_sky_000": {
+      "sha256": "7a6e287a2870e28dc9aecba52ece7c349d943fc3859bfddd5a29a49e260f06c7",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_38_2/sky/materials.json",
+      "sourceMaterialsSha256": "e57754397082a9eda171eedc74ceb946fa3c8878dafe0c84b4d08d690d7ff333",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx",
+              "sampler": "d64_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_39_1_sky_000": {
+      "sha256": "017bf8f8249a2c2959e0006a10e246c46c61b834c09b377e9e4b137f4e1c72da",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_39_1/sky/materials.json",
+      "sourceMaterialsSha256": "1caba4faf572c1fa18c7d214f07f083e6a75a48c1c538300e9d58c61b12c3fe6",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx",
+              "sampler": "real_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_39_2_sky_000": {
+      "sha256": "639390809f810a1d9d672ad1c543183c831c9d5bdf66d3364e4cd57141173a60",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_39_2/sky/materials.json",
+      "sourceMaterialsSha256": "5e2c878f82c47b97ccc093c84c6e9ffb13b83142f7787cf1845269054362572e",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "kp_sky_v",
+              "sampler": "kp_sky2",
+              "cullMode": 2
+            },
+            {
+              "kind": "sky",
+              "material": "kp_sky_v",
+              "sampler": "kp_sky2",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_45_2_sky_000": {
+      "sha256": "d496ee5a1f808e8adecb3cef33f8f92eebb892c8f88e6d811f432382f2951d93",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_45_2/sky/materials.json",
+      "sourceMaterialsSha256": "7e9d6e1a3d7675006a77d6d4af554fc30c546ab6e8598d32b1bf7fc57a9d97b1",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx2_m",
+              "sampler": "sky_070806f",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_47_0_sky_000": {
+      "sha256": "8a6bdf72bf5da3a8d20801f197d1160c3a4ff8e8fd7ee106e03b0962d76b31b5",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_47_0/sky/materials.json",
+      "sourceMaterialsSha256": "d73223ae94bce7918e71d3714652d837c504dfb79c4e1dca7701838faae2f14c",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky1",
+              "sampler": "agbsw_sky1",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_48_3_sky_000": {
+      "sha256": "167b695e0415d1a543beaa0e0253c0dd29d0ae2903b42b471ef1b96296c63dc6",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_48_3/sky/materials.json",
+      "sourceMaterialsSha256": "383d23c723e2631b03168c7178fc043e272301003fa8b8f9e0f98f8e5bedbce8",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_texture-diffuse-Material",
+              "sampler": "sky_texture",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_51_2_sky_000": {
+      "sha256": "105234005eab6e5fbe20ed62fd1c8c1bf3eb51896765627b28e0e7d740d9293b",
+      "exclude": [
+        2,
+        3
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_51_2/sky/materials.json",
+      "sourceMaterialsSha256": "56621a394a6d9ca0d6095fae591463889e3efa96f56234a5d46cd057e7f1a676",
+      "evidence": [
+        {
+          "submesh": 2,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "a_sky",
+              "sampler": "kpa_sky.1",
+              "cullMode": 2
+            }
+          ]
+        },
+        {
+          "submesh": 3,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "a_sky2",
+              "sampler": "kpa_sky2",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_54_0_sky_000": {
+      "sha256": "4bcb48b512fd536fdc3dfbe5ef75931c810153a3966c81f6c899a9a01ed8bf2c",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_54_0/sky/materials.json",
+      "sourceMaterialsSha256": "21ec018aa7a034302edc897a7e73b69b4afe33048c08a131f94d48c960fc1ea6",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "kp_sky_v",
+              "sampler": "kp_sky2",
+              "cullMode": 2
+            },
+            {
+              "kind": "sky",
+              "material": "kp_sky_v",
+              "sampler": "kp_sky2",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_57_1_sky_000": {
+      "sha256": "ff7aa953b2574a17a460548b33b2d0fe10ea097c09b880d52288acf043e9b101",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_57_1/sky/materials.json",
+      "sourceMaterialsSha256": "782e7633ec5970909dc0a75d14ab7db639b82e6852262d6b01fc32091255f265",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx_v",
+              "sampler": "real_sky3_2",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_57_2_sky_000": {
+      "sha256": "c4b8df69c7f1d1ec755d102f79812d2efb4cffdfbdd83c278212dfd79953775f",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_57_2/sky/materials.json",
+      "sourceMaterialsSha256": "782e7633ec5970909dc0a75d14ab7db639b82e6852262d6b01fc32091255f265",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx_v",
+              "sampler": "real_sky3_2",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_58_2_000": {
+      "sha256": "1a71cd9d6470ba494453d42e9e7d315ac1ff32f10a2bb05d1732e422f241e484",
+      "exclude": [],
+      "surface": [
+        17
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_58_2/course/materials.json",
+      "sourceMaterialsSha256": "d54ac90fa3231ea85fb1bc1839b57bbceb8b5b72ba55eddc0e8b281729ab6635",
+      "evidence": [
+        {
+          "submesh": 17,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "ef_sea",
+              "sampler": "ef_sea",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_61_1_sky_000": {
+      "sha256": "130d1016032086bcb6114a639fee11ba3f1ea8da8a07b76361f23d40de5dbfa2",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_61_1/sky/materials.json",
+      "sourceMaterialsSha256": "1caba4faf572c1fa18c7d214f07f083e6a75a48c1c538300e9d58c61b12c3fe6",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx",
+              "sampler": "real_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_62_2_sky_000": {
+      "sha256": "e950ccac0f324c4c3af16ad6f8ea9f760c097a3452c32afe7e0c5689295466c8",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_62_2/sky/materials.json",
+      "sourceMaterialsSha256": "0354112c05227ea9ca4f708dcd2d3032b3e57143158db5f6c4a968373e9c9845",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx_v",
+              "sampler": "real_sky3_2",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "obj1350_kmoonz__kmoonz_000": {
+      "sha256": "454cacbe49948f52c3c255ca243fc369c8fa6d255f6beb5a8d57be26b0a5cb71",
+      "exclude": [],
+      "surface": [
+        0
+      ],
+      "sourceMaterials": "build/object-exports/rd_dx_62_2/kmoonz/kmoonz/materials.json",
+      "sourceMaterialsSha256": "bc3bfb60663fc34bcbdfbb7f7a03ca60a2c19ee8c593514863c800d07b0db50a",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "mt_water",
+              "sampler": "water_wave1mm",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_63_1_sky_000": {
+      "sha256": "015edccf061766ffdc43dbbc3dae9c75cbb157d763f9f7505d1eeea65d5d5f44",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_63_1/sky/materials.json",
+      "sourceMaterialsSha256": "1caba4faf572c1fa18c7d214f07f083e6a75a48c1c538300e9d58c61b12c3fe6",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx",
+              "sampler": "real_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_66_1_000": {
+      "sha256": "f33251eee245f2e583cdfc3d2b7db9866346678c99687cdfebb3c8e0e5f034d5",
+      "exclude": [],
+      "surface": [
+        2
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_66_1/course/materials.json",
+      "sourceMaterialsSha256": "98cd7ef60b89d6429be03c92e00a09aa58f838c8fd9e0e08a8dcbdcd461d45b0",
+      "evidence": [
+        {
+          "submesh": 2,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "ys_SEA_v",
+              "sampler": "ys_sea5",
+              "cullMode": 3
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_66_1_sky_000": {
+      "sha256": "25b0b2feee96efd341b2d54f7014a192d62358af0fedb8116ba0900ccec54cc5",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_66_1/sky/materials.json",
+      "sourceMaterialsSha256": "1caba4faf572c1fa18c7d214f07f083e6a75a48c1c538300e9d58c61b12c3fe6",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx",
+              "sampler": "real_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_66_2_sky_000": {
+      "sha256": "3b5c93bdaac6baec2391c5b2ccb6cb24696a7e447007a7040c4e1b12a701e7f8",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_66_2/sky/materials.json",
+      "sourceMaterialsSha256": "8e3d3c125d24b32343c2c4040bf6e1b03232e7465bbef7850c08ded09a0263fc",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "ys_sky_v",
+              "sampler": "real_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_67_1_000": {
+      "sha256": "1df154c152517774cc61713f5c51c4eba993dcbde333c3faaeea5275a29b8258",
+      "exclude": [],
+      "surface": [
+        11
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_67_1/course/materials.json",
+      "sourceMaterialsSha256": "dc0881ae277d008296db4df53bae1df081ddd6776092afbc65ae6ea67d485ffc",
+      "evidence": [
+        {
+          "submesh": 11,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "river",
+              "sampler": "Dk_river",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_67_1_sky_000": {
+      "sha256": "063f34bc9a83a5cc93aeea952a69dcbdff54df4221e3a13c70d720d131d17f3f",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_67_1/sky/materials.json",
+      "sourceMaterialsSha256": "a730debc055c8952fa91cced02cdfae8a730548af58ef738418be993af4693c8",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx",
+              "sampler": "real_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_72_2_sky_000": {
+      "sha256": "224de751eb71e50068f053faffe6483e802013196b0e96c43562222ec80c20ea",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_72_2/sky/materials.json",
+      "sourceMaterialsSha256": "7e9d6e1a3d7675006a77d6d4af554fc30c546ab6e8598d32b1bf7fc57a9d97b1",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx2_m",
+              "sampler": "sky_070806f",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_73_1_sky_000": {
+      "sha256": "57481d6029efdbbc3b8e4d8de5975a443fd05bf863e5fabefe1af8751e75f976",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_73_1/sky/materials.json",
+      "sourceMaterialsSha256": "f23c313f1ea1a7df530312c1cfdc05ed94cdfe16c553ef82b59ecdea9cb51f29",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx",
+              "sampler": "sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_73_2_sky_000": {
+      "sha256": "eecb3ba7ef5b45ec748e9b45e91515607e52a06ce86372c03a72829a6bef8bee",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_73_2/sky/materials.json",
+      "sourceMaterialsSha256": "f23c313f1ea1a7df530312c1cfdc05ed94cdfe16c553ef82b59ecdea9cb51f29",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx",
+              "sampler": "sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_74_2_sky_000": {
+      "sha256": "8faadc0640a5bdbf3598afa835a4ea5c1fe6fa7859eb042bef591ddd7ae7c06b",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_74_2/sky/materials.json",
+      "sourceMaterialsSha256": "862c00a7a550420b4b6a1af5cc7396a1837627bd03b1df24a79e4c8ac5800a7b",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_all",
+              "sampler": "sky_povray",
+              "cullMode": 0
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_77_1_sky_000": {
+      "sha256": "b5b91a04022f7e45d2e9a07b11abe46df29eb1aea756b657d07a915cb8691a4f",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_77_1/sky/materials.json",
+      "sourceMaterialsSha256": "2792aef1c05243c5821e37ab3ec4860fad6490f6f30e52d653d13eda82a3f82c",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "a_tw_sky1",
+              "sampler": "Mtw_sky1",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_79_2_sky_000": {
+      "sha256": "65d05e2dd631f7b1aa517f106e85d92334e4e933248145f6a65d29fe3f86ca3d",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_79_2/sky/materials.json",
+      "sourceMaterialsSha256": "faada85c0b323dd8914de7040d20ce4b625483cc7ad650a59debd31c0fa68f43",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "test_sky_tx2",
+              "sampler": "t_sky_E_60_054",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_84_2_001": {
+      "sha256": "cac3972c260750fcaf69c0dcce2aefcacd062785682c1891c208a2dc3cd679d4",
+      "exclude": [],
+      "surface": [
+        13
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_84_2/course/materials.json",
+      "sourceMaterialsSha256": "73d3b40d5cc72061c85b277434d229d9f7e3cb22b8eab51a8bf830127a1edcfc",
+      "evidence": [
+        {
+          "submesh": 13,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "ef_water",
+              "sampler": "ef_water_alb",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_85_1_sky_000": {
+      "sha256": "e4d319c9acca8620e264cc16b6a9a0a1b5f7267ce7e5edb5adedda5ea81b0ba5",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_85_1/sky/materials.json",
+      "sourceMaterialsSha256": "2cc564010c95aab1f40bf5bfbbf75169e4ed532cafca9e05855ec81cbd94b6fe",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "th_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_88_2_000": {
+      "sha256": "32399180a450a01a3804537d462eabf83bd342e3e5cd48bdc8f51ce70a4b97e3",
+      "alternateSha256": [
+        "443f43e2e420848778620f2f1b06ca994dd5d1a4d8ccb575050522483bfa431a"
+      ],
+      "exclude": [],
+      "surface": [
+        16
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_88_2/course/materials.json",
+      "sourceMaterialsSha256": "481f40a481c8870f92bd29e48b60b7021f76bb7b1dabe660e31b5b121edc89b5",
+      "evidence": [
+        {
+          "submesh": 16,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "lake_m",
+              "sampler": "lc_lake",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_88_2_sky_000": {
+      "sha256": "7f470d828ad4b08ce061bebf9815f6c348cc8b70002d51827de07ecbdfb34155",
+      "alternateSha256": [
+        "6cfc4cc099a550ecd0aacf38bfd1ac95deb161589a950a398b33f846d1341300"
+      ],
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_88_2/sky/materials.json",
+      "sourceMaterialsSha256": "7e9d6e1a3d7675006a77d6d4af554fc30c546ab6e8598d32b1bf7fc57a9d97b1",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx2_m",
+              "sampler": "sky_070806f",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_89_1_000": {
+      "sha256": "a7c75a6b068f194555d63bb57ad72d4c043c7ea3cf4940b545900ddf0d46f252",
+      "exclude": [],
+      "surface": [
+        27
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_89_1/course/materials.json",
+      "sourceMaterialsSha256": "9b390bc4884cb5a97c8e4a9d7f03d84c4345c43a64ec93ddb73d4b8c9c8f390e",
+      "evidence": [
+        {
+          "submesh": 27,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "river",
+              "sampler": "river",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_91_1_sky_000": {
+      "sha256": "90e11c5359f7a0533b43bdcd4afee40411fcc084c8264c94adab5724b3b3c39b",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_91_1/sky/materials.json",
+      "sourceMaterialsSha256": "28a25e09fcf0dfa0c782f9c1cbe76b903bdec1e05e697a931cd9fbb84e83a664",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky",
+              "sampler": "sky01",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_93_1_000": {
+      "sha256": "0ca8342d1f73f52b3e4c5b44d44e55380011bba851f998085279df28979f3d11",
+      "exclude": [],
+      "surface": [
+        23
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_93_1/course/materials.json",
+      "sourceMaterialsSha256": "bfc0c1868ef3c5d899609d5d8b8d42a951422f3b3e3ac50a5c3804d6dfd38cb9",
+      "evidence": [
+        {
+          "submesh": 23,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "water_m",
+              "sampler": "sh_water",
+              "cullMode": 0
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_95_1_sky_000": {
+      "sha256": "a3d27471ef73d9ebae151bec1f683f202cddd0c87c5708ae30f7a594d759a8d2",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_95_1/sky/materials.json",
+      "sourceMaterialsSha256": "faada85c0b323dd8914de7040d20ce4b625483cc7ad650a59debd31c0fa68f43",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "test_sky_tx2",
+              "sampler": "t_sky_E_60_054",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_97_1_sky_000": {
+      "sha256": "f574593b4002298ed5316c91bf1498a4a8903cef05a13f8dd1ab4d91ffd7e547",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_97_1/sky/materials.json",
+      "sourceMaterialsSha256": "7acd31b973b6b1ad1bc38e17caea9ce33b2a1a36ccc31e65c04d467829ab9eb2",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "aa_sky",
+              "sampler": "M_ridge_Sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_98_1_sky_000": {
+      "sha256": "9516a30b9becb6c7b21b97be8f10260e28693f71a1f4c76086b5ffa2d145e023",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_98_1/sky/materials.json",
+      "sourceMaterialsSha256": "485ea47d39f234aeb06eaa7d891ce23e2a01463ce49117f4972d9e1432287d34",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "th_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_99_1_sky_000": {
+      "sha256": "713d308f6d6bbef5e3218719c956c95ded68a67aff75322c266a54fd3ab14d44",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_99_1/sky/materials.json",
+      "sourceMaterialsSha256": "7acd31b973b6b1ad1bc38e17caea9ce33b2a1a36ccc31e65c04d467829ab9eb2",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "aa_sky",
+              "sampler": "M_ridge_Sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "obj1396_sun__sun_000": {
+      "sha256": "a9a340082114e19257467ad61129105a85ed0846c251065677b971c5ce54acc1",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/object-exports/rd_dx_101_1/sun/sun/materials.json",
+      "sourceMaterialsSha256": "4f327f2ede7b40f67f88682e3e199232a9514a0474de5adf16a36d3fb85ae210",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "a_sky",
+              "sampler": "mc_real_sky2",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_102_1_sky_000": {
+      "sha256": "01d7d7faf5745293aeaf12d0bb277ede00ad42d4e3d5c262d5cc7288e1fdd815",
+      "exclude": [
+        2,
+        3
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_102_1/sky/materials.json",
+      "sourceMaterialsSha256": "9ce90bb8f8336b229c209e57028aa6dcfd553b3d7711e7634cdbcb9d400119aa",
+      "evidence": [
+        {
+          "submesh": 2,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "a_sky",
+              "sampler": "kpa_sky.1",
+              "cullMode": 2
+            }
+          ]
+        },
+        {
+          "submesh": 3,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "a_sky2",
+              "sampler": "kpa_sky2",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_112_1_000": {
+      "sha256": "cd22327d2329145da6ac8fd0d3080cf62f4a33076c2c8bcba6356200035331e3",
+      "exclude": [],
+      "surface": [
+        13,
+        14
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_112_1/course/materials.json",
+      "sourceMaterialsSha256": "08fd0079cbd35edf8291a09a1345ff4a9d478d6e925d3fe1fcaa922eb93dfa38",
+      "evidence": [
+        {
+          "submesh": 13,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "mt_River_mat",
+              "sampler": "dkj_river01",
+              "cullMode": 2
+            }
+          ]
+        },
+        {
+          "submesh": 14,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "mt_water_mat",
+              "sampler": "mt_water",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_117_2_000": {
+      "sha256": "2a8779b21d3103a15c07ce85d2cea16c586e7a819ff775dbac0be4d539ba7995",
+      "alternateSha256": [
+        "c6afe5274f2f4ba2300833ae3bc93867dcd489a87ecc3e17d878cd5274a33e16"
+      ],
+      "exclude": [],
+      "surface": [
+        23
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_117_2/course/materials.json",
+      "sourceMaterialsSha256": "d25a33c78dbe8468cb30ea5d3675f4c03b0b4e25f40fe045b105401c439ab219",
+      "evidence": [
+        {
+          "submesh": 23,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "water",
+              "sampler": "water",
+              "cullMode": 0
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_161_1_sky_000": {
+      "sha256": "e07393ba4d96529744cab5b61f4a26d34f747185f88bff8e84a4dc7ca14c7522",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_161_1/sky/materials.json",
+      "sourceMaterialsSha256": "2cc564010c95aab1f40bf5bfbbf75169e4ed532cafca9e05855ec81cbd94b6fe",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "th_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_161_2_sky_000": {
+      "sha256": "03fd7f02504f74018857fb1a6e140bc8e21a9e75b67e460dce07de112f5261f4",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_161_2/sky/materials.json",
+      "sourceMaterialsSha256": "2cc564010c95aab1f40bf5bfbbf75169e4ed532cafca9e05855ec81cbd94b6fe",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "th_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_161_3_sky_000": {
+      "sha256": "9d7780c594887575a2c118f54378f3f38bafd7b14bd7cceb297031a2b0937cbc",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_161_3/sky/materials.json",
+      "sourceMaterialsSha256": "2cc564010c95aab1f40bf5bfbbf75169e4ed532cafca9e05855ec81cbd94b6fe",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "th_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_161_4_sky_000": {
+      "sha256": "04bfd61e6354adbcff5f374c7bd5042940c4d9fef286f778a81c43ae5f4864de",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_161_4/sky/materials.json",
+      "sourceMaterialsSha256": "2cc564010c95aab1f40bf5bfbbf75169e4ed532cafca9e05855ec81cbd94b6fe",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "th_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_161_5_sky_000": {
+      "sha256": "06de82cb82d2c7e8de277e2f6ff1b104aa359e279846cb648c4d09c68366ecf8",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_161_5/sky/materials.json",
+      "sourceMaterialsSha256": "2cc564010c95aab1f40bf5bfbbf75169e4ed532cafca9e05855ec81cbd94b6fe",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "th_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_162_0_sky_000": {
+      "sha256": "121a22948eb2092d775108112882471bf982b44380c8b6f66dbc956522795f6b",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_162_0/sky/materials.json",
+      "sourceMaterialsSha256": "a860b6ed753ba20acec7677b137a1f300de087422ee6dc2e2652e7c431d971f6",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "th_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_162_2_sky_000": {
+      "sha256": "0a5a16a1fdf66f968b2d161f05ea99844cfc790f493daaabde858c9aa8605f70",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_162_2/sky/materials.json",
+      "sourceMaterialsSha256": "a860b6ed753ba20acec7677b137a1f300de087422ee6dc2e2652e7c431d971f6",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "th_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_162_3_sky_000": {
+      "sha256": "50e9fa4b5dc4f4e089f8192b05ba16a04dc775234edfecfcefcef979f61ba6c5",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_162_3/sky/materials.json",
+      "sourceMaterialsSha256": "a860b6ed753ba20acec7677b137a1f300de087422ee6dc2e2652e7c431d971f6",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "th_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_163_2_sky_000": {
+      "sha256": "00e20b3fea9eed1e59559e554687e61c6dba2ebedb20a03166d475a2649c93f6",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_163_2/sky/materials.json",
+      "sourceMaterialsSha256": "2792aef1c05243c5821e37ab3ec4860fad6490f6f30e52d653d13eda82a3f82c",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "a_tw_sky1",
+              "sampler": "Mtw_sky1",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_163_3_sky_000": {
+      "sha256": "3a7d0a9adfc15c92fadcec8071aa97f39865eb220088145a443bd473cdb57fe2",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_163_3/sky/materials.json",
+      "sourceMaterialsSha256": "2792aef1c05243c5821e37ab3ec4860fad6490f6f30e52d653d13eda82a3f82c",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "a_tw_sky1",
+              "sampler": "Mtw_sky1",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_163_4_sky_000": {
+      "sha256": "d524818963bb4e7bdbbe287b51d8ea2bd99d3bb2588cf33bcf8f582f97c77086",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_163_4/sky/materials.json",
+      "sourceMaterialsSha256": "2792aef1c05243c5821e37ab3ec4860fad6490f6f30e52d653d13eda82a3f82c",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "a_tw_sky1",
+              "sampler": "Mtw_sky1",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_166_0_sky_000": {
+      "sha256": "a1db7a305ddb7fb5339e6ce7dfa71968170b8edd6362cbb5e56fcf9a672f43d1",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_166_0/sky/materials.json",
+      "sourceMaterialsSha256": "2cc564010c95aab1f40bf5bfbbf75169e4ed532cafca9e05855ec81cbd94b6fe",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "th_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_166_2_000": {
+      "sha256": "d1aa11208e2e862d803ac4264be6350152acb1c48666a07b9b7b2f7d366343b9",
+      "exclude": [],
+      "surface": [
+        6
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_166_2/course/materials.json",
+      "sourceMaterialsSha256": "284a7f65ad070a9c91cb7836664cb9a6e5330226c192be632d62a6db67b212a5",
+      "evidence": [
+        {
+          "submesh": 6,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "water",
+              "sampler": "ef_sea",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_166_2_sky_000": {
+      "sha256": "6b6faa1d041fe7df4d471c719a359c011f2eaf838c8eac9d04519c41729401af",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_166_2/sky/materials.json",
+      "sourceMaterialsSha256": "2cc564010c95aab1f40bf5bfbbf75169e4ed532cafca9e05855ec81cbd94b6fe",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "th_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_167_2_sky_000": {
+      "sha256": "d67173fb4aaa6d672e9be2956ed6e2ce9e854c9df02a75042e81b2fd0d0f64f0",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_167_2/sky/materials.json",
+      "sourceMaterialsSha256": "f29aae95ac9692913618458afc193145a6037f19705f36e03981fef88e3baa90",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "th_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_167_3_sky_000": {
+      "sha256": "e290aa8a00cb192225b28dee521842d9ad5039d9ccb7625561bbd99bc33ed9fc",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_167_3/sky/materials.json",
+      "sourceMaterialsSha256": "f29aae95ac9692913618458afc193145a6037f19705f36e03981fef88e3baa90",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "th_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_169_3_sky_000": {
+      "sha256": "e5773c9b6707eceb16f295f4dfd3a9b3f6080e4575fc05b8a376971c5a6834a9",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_169_3/sky/materials.json",
+      "sourceMaterialsSha256": "f29aae95ac9692913618458afc193145a6037f19705f36e03981fef88e3baa90",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "th_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_169_2_sky_000": {
+      "sha256": "479b98671884c073f7a3ff3dd10db2421447cc27258bc685fc16f3fd981ce720",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_169_2/sky/materials.json",
+      "sourceMaterialsSha256": "f29aae95ac9692913618458afc193145a6037f19705f36e03981fef88e3baa90",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "th_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_171_1_sky_000": {
+      "sha256": "1d2c72df57a0fd7b89250ceb7c385d89faa93a094101c06ca3f04b0c25d3c767",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_171_1/sky/materials.json",
+      "sourceMaterialsSha256": "2cc564010c95aab1f40bf5bfbbf75169e4ed532cafca9e05855ec81cbd94b6fe",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "th_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_171_2_sky_000": {
+      "sha256": "3d63a1a218a642db9c61244e48c0961696d0b1cebedc661e28abf169d986e0b7",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_171_2/sky/materials.json",
+      "sourceMaterialsSha256": "2cc564010c95aab1f40bf5bfbbf75169e4ed532cafca9e05855ec81cbd94b6fe",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "th_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_171_3_sky_000": {
+      "sha256": "8d1d6a0d3108cf097e155bf225ef475b9a07413ac5393300f581648289219545",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_171_3/sky/materials.json",
+      "sourceMaterialsSha256": "2cc564010c95aab1f40bf5bfbbf75169e4ed532cafca9e05855ec81cbd94b6fe",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "th_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_171_4_sky_000": {
+      "sha256": "4350618f8710205e09520ddbd325d42d174224c6090c86baa3112f086a25fd7d",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_171_4/sky/materials.json",
+      "sourceMaterialsSha256": "2cc564010c95aab1f40bf5bfbbf75169e4ed532cafca9e05855ec81cbd94b6fe",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_m",
+              "sampler": "th_sky",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_190_1_000": {
+      "sha256": "02c735a0b1aca3c92215238e814d18b39840e5f95a6480ae0ab1fedcfc77f7cb",
+      "exclude": [],
+      "surface": [
+        23
+      ],
+      "sourceMaterials": "build/rd-courses/rd_dx_190_1/course/materials.json",
+      "sourceMaterialsSha256": "6c26af8726be81e462c7a40e827dabe6390a3545dbfd11414dbbe7b149f01af0",
+      "evidence": [
+        {
+          "submesh": 23,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "sea_floor",
+              "sampler": "sea_floor",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_203_0_sky_000": {
+      "sha256": "ecc814834730ea237e93c9c6c885c56fb3ae598fba9aebf75f756dd1c8413675",
+      "exclude": [
+        0
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_203_0/sky/materials.json",
+      "sourceMaterialsSha256": "7e9d6e1a3d7675006a77d6d4af554fc30c546ab6e8598d32b1bf7fc57a9d97b1",
+      "evidence": [
+        {
+          "submesh": 0,
+          "kind": "sky",
+          "sources": [
+            {
+              "kind": "sky",
+              "material": "sky_tx2_m",
+              "sampler": "sky_070806f",
+              "cullMode": 2
+            }
+          ]
+        }
+      ]
+    },
+    "rd_dx_26_1_000": {
+      "sha256": "1767db0dacf03b5aedb081b4f545ffcab5084ef490d81ebc810b672296ef381c",
+      "exclude": [
+        2
+      ],
+      "surface": [],
+      "sourceMaterials": "build/rd-courses/rd_dx_26_1/course/materials.json",
+      "sourceMaterialsSha256": "5e2576e04db21ef549da998b7bdf4c0fb7dfa3ae60491db6fe292afcd76f3c9c",
+      "evidence": [
+        {
+          "submesh": 2,
+          "kind": "underlay",
+          "sources": [
+            {
+              "material": "Material1-diffuse-Material",
+              "sampler": "Material1",
+              "cullMode": 2
+            }
+          ],
+          "triangles": 2,
+          "worldY": -4098.13330078125,
+          "reason": "Source white underlay extends beyond the authored terrain in the overhead photo"
+        }
+      ]
+    },
+    "rd_dx_30_2_000": {
+      "sha256": "273f7c3c2082694d29d8ea8b61c4cabedc61907fac98f0bc532237b6a8fa037a",
+      "exclude": [],
+      "surface": [
+        58
+      ],
+      "sourceMaterials": "build/rd-royal-boo-feedback-20261117/royal-source/materials.json",
+      "sourceMaterialsSha256": "4b7bc630af9241b45be3ef16af7f2b77a81e49d4395a8cd5a6c4d26e9f5c0fa6",
+      "evidence": [
+        {
+          "submesh": 58,
+          "kind": "surface",
+          "sources": [
+            {
+              "kind": "surface",
+              "material": "_29_m-diffuse-Material",
+              "sampler": "izumi_r00_wt_02_42900",
+              "cullMode": 0
+            }
+          ],
+          "reason": "Authored lake plane Y14109.5 lies above basin floor; preserve water over deep collision basin in orthographic photo"
+        }
+      ]
+    }
+  },
+  "extraModels": {
+    "rd_dx_22_1": {
+      "models": [
+        "rd_dx_22_1_sky_000"
+      ],
+      "source": "KCL-matched authored terrain in vrcorn"
+    },
+    "rd_dx_26_1": {
+      "models": [
+        "rd_dx_26_1_sky_000"
+      ],
+      "source": "KCL-matched authored terrain in vrcorn"
+    },
+    "rd_dx_56_1": {
+      "models": [
+        "rd_dx_56_1_sky_000"
+      ],
+      "source": "KCL-matched authored terrain in vrcorn"
+    },
+    "rd_bt_28_0": {
+      "models": [
+        "rd_bt_28_0_sky_000"
+      ],
+      "source": "KCL-matched authored terrain in vrcorn"
+    },
+    "rd_dx_7_2": {
+      "models": [
+        "rd_dx_7_2_sky_000"
+      ],
+      "source": "KCL-matched authored terrain in vrcorn"
+    },
+    "rd_dx_16_2": {
+      "models": [
+        "rd_dx_16_2_sky_000"
+      ],
+      "source": "KCL-matched authored terrain in vrcorn"
+    },
+    "rd_dx_49_2": {
+      "models": [
+        "rd_dx_49_2_sky_000"
+      ],
+      "source": "KCL-matched authored terrain in vrcorn"
+    }
+  },
+  "courses": {
+    "rd_dx_1_1": [
+      "rd_dx_1_1_000"
+    ],
+    "rd_dx_3_1": [
+      "rd_dx_3_1_sky_000"
+    ],
+    "rd_dx_5_0": [
+      "rd_dx_5_0_000",
+      "rd_dx_5_0_sky_000"
+    ],
+    "rd_dx_7_1": [
+      "rd_dx_7_1_000",
+      "rd_dx_7_1_sky_000"
+    ],
+    "rd_dx_8_1": [
+      "rd_dx_8_1_sky_000"
+    ],
+    "rd_dx_10_1": [
+      "rd_dx_10_1_000",
+      "rd_dx_10_1_sky_000"
+    ],
+    "rd_dx_12_1": [
+      "rd_dx_12_1_sky_000"
+    ],
+    "rd_dx_13_1": [
+      "rd_dx_13_1_sky_000"
+    ],
+    "rd_dx_15_1": [
+      "rd_dx_15_1_000"
+    ],
+    "rd_dx_16_1": [
+      "rd_dx_16_1_000",
+      "rd_dx_16_1_sky_000"
+    ],
+    "rd_dx_20_1": [
+      "rd_dx_20_1_sky_000"
+    ],
+    "rd_dx_22_1": [
+      "obj1275_rm_ring1__rm_ring1_000"
+    ],
+    "rd_dx_23_1": [
+      "rd_dx_23_1_sky_000"
+    ],
+    "rd_dx_26_1": [
+      "rd_dx_26_1_000",
+      "rd_dx_26_1_sky_000"
+    ],
+    "rd_dx_28_1": [
+      "rd_dx_28_1_sky_000"
+    ],
+    "rd_dx_29_0": [
+      "course_27_000"
+    ],
+    "rd_dx_30_1": [
+      "rd_dx_30_1_sky_000"
+    ],
+    "rd_dx_34_1": [
+      "rd_dx_34_1_sky_000"
+    ],
+    "rd_dx_35_1": [
+      "rd_dx_35_1_sky_000"
+    ],
+    "rd_dx_36_1": [
+      "rd_dx_36_1_sky_000"
+    ],
+    "rd_dx_38_1": [
+      "rd_dx_38_1_sky_000"
+    ],
+    "rd_dx_39_0": [
+      "rd_dx_39_0_sky_000"
+    ],
+    "rd_dx_41_1": [
+      "rd_dx_41_1_sky_000"
+    ],
+    "rd_dx_44_1": [
+      "rd_dx_44_1_sky_000"
+    ],
+    "rd_dx_45_1": [
+      "rd_dx_45_1_sky_000"
+    ],
+    "rd_dx_46_1": [
+      "rd_dx_46_1_sky_000"
+    ],
+    "rd_dx_47_1": [
+      "rd_dx_47_1_sky_000"
+    ],
+    "rd_dx_48_1": [
+      "rd_dx_48_1_sky_000"
+    ],
+    "rd_dx_49_1": [
+      "rd_dx_49_1_sky_000"
+    ],
+    "rd_dx_50_1": [
+      "rd_dx_50_1_sky_000"
+    ],
+    "rd_dx_51_0": [
+      "course_30_sky_000"
+    ],
+    "rd_dx_52_1": [
+      "rd_dx_52_1_000",
+      "rd_dx_52_1_sky_000"
+    ],
+    "rd_dx_53_1": [
+      "rd_dx_53_1_sky_000"
+    ],
+    "rd_dx_56_1": [
+      "obj1415_sun__sun_000"
+    ],
+    "rd_dx_58_1": [
+      "rd_dx_58_1_sky_000"
+    ],
+    "rd_dx_59_1": [
+      "rd_dx_59_1_sky_000"
+    ],
+    "rd_dx_60_1": [
+      "rd_dx_60_1_sky_000"
+    ],
+    "rd_dx_62_1": [
+      "rd_dx_62_1_000",
+      "rd_dx_62_1_sky_000"
+    ],
+    "rd_dx_67_0": [
+      "course_19_000"
+    ],
+    "rd_dx_70_0": [
+      "rd_dx_70_0_sky_000"
+    ],
+    "rd_dx_72_1": [
+      "rd_dx_72_1_sky_000"
+    ],
+    "rd_dx_75_0": [
+      "rd_dx_75_0_sky_000"
+    ],
+    "rd_dx_79_1": [
+      "rd_dx_79_1_sky_000"
+    ],
+    "rd_dx_82_1": [
+      "rd_dx_82_1_sky_000"
+    ],
+    "rd_dx_83_1": [
+      "rd_dx_83_1_sky_000"
+    ],
+    "rd_dx_85_0": [
+      "course_22_sky_000"
+    ],
+    "rd_dx_86_0": [
+      "rd_dx_86_0_sky_000"
+    ],
+    "rd_dx_89_0": [
+      "course_01_000"
+    ],
+    "rd_dx_93_0": [
+      "course_05_000"
+    ],
+    "rd_dx_101_0": [
+      "course_10_sky_000"
+    ],
+    "rd_dx_102_0": [
+      "course_12_sky_000"
+    ],
+    "rd_dx_108_1": [
+      "rd_dx_108_1_000"
+    ],
+    "rd_dx_112_0": [
+      "rd_dx_112_0_000"
+    ],
+    "rd_dx_113_1": [
+      "rd_dx_113_1_000",
+      "rd_dx_113_1_sky_000"
+    ],
+    "rd_dx_115_1": [
+      "rd_dx_115_1_000"
+    ],
+    "rd_dx_117_1": [
+      "rd_dx_117_1_sky_000"
+    ],
+    "rd_dx_121_0": [
+      "rd_dx_121_0_000"
+    ],
+    "rd_dx_126_1": [
+      "rd_dx_126_1_sky_000"
+    ],
+    "rd_dx_129_1": [
+      "rd_dx_129_1_sky_000"
+    ],
+    "rd_dx_130_1": [
+      "rd_dx_130_1_000"
+    ],
+    "rd_dx_134_1": [
+      "rd_dx_134_1_sky_000"
+    ],
+    "rd_dx_136_1": [
+      "rd_dx_136_1_sky_000"
+    ],
+    "rd_dx_137_1": [
+      "rd_dx_137_1_000"
+    ],
+    "rd_dx_138_1": [
+      "rd_dx_138_1_000"
+    ],
+    "rd_dx_141_1": [
+      "rd_dx_141_1_sky_000"
+    ],
+    "rd_dx_143_0": [
+      "rd_dx_143_0_000",
+      "rd_dx_143_0_sky_000"
+    ],
+    "rd_dx_144_1": [
+      "rd_dx_144_1_000"
+    ],
+    "rd_dx_146_0": [
+      "rd_dx_146_0_000",
+      "rd_dx_146_0_sky_000"
+    ],
+    "rd_dx_148_0": [
+      "rd_dx_148_0_000",
+      "rd_dx_148_0_sky_000"
+    ],
+    "rd_dx_150_0": [
+      "rd_dx_150_0_000"
+    ],
+    "rd_dx_157_0": [
+      "rd_dx_157_0_000"
+    ],
+    "rd_dx_161_0": [
+      "rd_dx_161_0_sky_000"
+    ],
+    "rd_dx_162_1": [
+      "rd_dx_162_1_sky_000"
+    ],
+    "rd_dx_163_1": [
+      "rd_dx_163_1_sky_000"
+    ],
+    "rd_dx_166_1": [
+      "rd_dx_166_1_000",
+      "rd_dx_166_1_sky_000"
+    ],
+    "rd_dx_167_1": [
+      "rd_dx_167_1_sky_000"
+    ],
+    "rd_dx_169_1": [
+      "rd_dx_169_1_sky_000"
+    ],
+    "rd_dx_171_0": [
+      "rd_dx_171_0_sky_000"
+    ],
+    "rd_dx_172_0": [
+      "rd_dx_172_0_sky_000"
+    ],
+    "rd_dx_175_1": [
+      "rd_dx_175_1_sky_000"
+    ],
+    "rd_dx_180_0": [
+      "rd_dx_180_0_000",
+      "rd_dx_180_0_sky_000"
+    ],
+    "rd_dx_181_0": [
+      "rd_dx_181_0_sky_000"
+    ],
+    "rd_dx_189_0": [
+      "rd_dx_189_0_000",
+      "rd_dx_189_0_sky_000"
+    ],
+    "rd_dx_190_0": [
+      "rd_dx_190_0_000"
+    ],
+    "rd_dx_191_0": [
+      "rd_dx_191_0_sky_000"
+    ],
+    "rd_dx_192_0": [
+      "rd_dx_192_0_sky_000"
+    ],
+    "rd_dx_195_0": [
+      "rd_dx_195_0_sky_000"
+    ],
+    "rd_dx_196_0": [
+      "rd_dx_196_0_sky_000"
+    ],
+    "rd_dx_199_1": [
+      "rd_dx_199_1_sky_000"
+    ],
+    "rd_dx_200_1": [
+      "rd_dx_200_1_sky_000"
+    ],
+    "rd_dx_201_0": [
+      "rd_dx_201_0_sky_000"
+    ],
+    "rd_dx_202_1": [
+      "rd_dx_202_1_000",
+      "rd_dx_202_1_sky_000"
+    ],
+    "rd_dx_203_1": [
+      "rd_dx_203_1_000",
+      "rd_dx_203_1_sky_000"
+    ],
+    "rd_bt_1_0": [
+      "rd_bt_1_0_000"
+    ],
+    "rd_bt_3_0": [
+      "rd_bt_3_0_000"
+    ],
+    "rd_bt_4_0": [
+      "rd_bt_4_0_sky_000"
+    ],
+    "rd_bt_5_0": [
+      "rd_bt_5_0_sky_000"
+    ],
+    "rd_bt_6_0": [
+      "rd_bt_6_0_sky_000"
+    ],
+    "rd_bt_10_0": [
+      "rd_bt_10_0_sky_000"
+    ],
+    "rd_bt_16_0": [
+      "rd_bt_16_0_000"
+    ],
+    "rd_bt_19_0": [
+      "rd_bt_19_0_sky_000"
+    ],
+    "rd_bt_20_0": [
+      "rd_bt_20_0_sky_000"
+    ],
+    "rd_bt_22_0": [
+      "rd_bt_22_0_000",
+      "rd_bt_22_0_sky_000"
+    ],
+    "rd_bt_23_0": [
+      "rd_bt_23_0_sky_000"
+    ],
+    "rd_bt_26_0": [
+      "rd_bt_26_0_sky_000"
+    ],
+    "rd_bt_31_0": [
+      "rd_bt_31_0_000",
+      "rd_bt_31_0_sky_000"
+    ],
+    "rd_bt_32_0": [
+      "rd_bt_32_0_000",
+      "rd_bt_32_0_sky_000"
+    ],
+    "rd_bt_37_0": [
+      "rd_bt_37_0_sky_000"
+    ],
+    "rd_bt_38_0": [
+      "rd_bt_38_0_sky_000"
+    ],
+    "rd_dx_0_2": [
+      "rd_dx_0_2_000"
+    ],
+    "rd_dx_7_2": [
+      "rd_dx_7_2_sky_000"
+    ],
+    "rd_dx_13_3": [
+      "rd_dx_13_3_sky_000"
+    ],
+    "rd_dx_16_2": [
+      "rd_dx_16_2_sky_000"
+    ],
+    "rd_dx_17_0": [
+      "rd_dx_17_0_sky_000"
+    ],
+    "rd_dx_24_0": [
+      "rd_dx_24_0_sky_000"
+    ],
+    "rd_dx_28_2": [
+      "rd_dx_28_2_000"
+    ],
+    "rd_dx_29_1": [
+      "rd_dx_29_1_000",
+      "rd_dx_29_1_sky_000"
+    ],
+    "rd_dx_31_1": [
+      "rd_dx_31_1_sky_000"
+    ],
+    "rd_dx_32_1": [
+      "rd_dx_32_1_sky_000"
+    ],
+    "rd_dx_38_2": [
+      "rd_dx_38_2_sky_000"
+    ],
+    "rd_dx_39_1": [
+      "rd_dx_39_1_sky_000"
+    ],
+    "rd_dx_39_2": [
+      "rd_dx_39_2_sky_000"
+    ],
+    "rd_dx_45_2": [
+      "rd_dx_45_2_sky_000"
+    ],
+    "rd_dx_47_0": [
+      "rd_dx_47_0_sky_000"
+    ],
+    "rd_dx_48_3": [
+      "rd_dx_48_3_sky_000"
+    ],
+    "rd_dx_51_2": [
+      "rd_dx_51_2_sky_000"
+    ],
+    "rd_dx_54_0": [
+      "rd_dx_54_0_sky_000"
+    ],
+    "rd_dx_57_1": [
+      "rd_dx_57_1_sky_000"
+    ],
+    "rd_dx_57_2": [
+      "rd_dx_57_2_sky_000"
+    ],
+    "rd_dx_58_2": [
+      "rd_dx_58_2_000"
+    ],
+    "rd_dx_61_1": [
+      "rd_dx_61_1_sky_000"
+    ],
+    "rd_dx_62_2": [
+      "obj1350_kmoonz__kmoonz_000",
+      "rd_dx_62_2_sky_000"
+    ],
+    "rd_dx_63_1": [
+      "rd_dx_63_1_sky_000"
+    ],
+    "rd_dx_66_1": [
+      "rd_dx_66_1_000",
+      "rd_dx_66_1_sky_000"
+    ],
+    "rd_dx_66_2": [
+      "rd_dx_66_2_sky_000"
+    ],
+    "rd_dx_67_1": [
+      "rd_dx_67_1_000",
+      "rd_dx_67_1_sky_000"
+    ],
+    "rd_dx_72_2": [
+      "rd_dx_72_2_sky_000"
+    ],
+    "rd_dx_73_1": [
+      "rd_dx_73_1_sky_000"
+    ],
+    "rd_dx_73_2": [
+      "rd_dx_73_2_sky_000"
+    ],
+    "rd_dx_74_2": [
+      "rd_dx_74_2_sky_000"
+    ],
+    "rd_dx_77_1": [
+      "rd_dx_77_1_sky_000"
+    ],
+    "rd_dx_79_2": [
+      "rd_dx_79_2_sky_000"
+    ],
+    "rd_dx_84_2": [
+      "rd_dx_84_2_001"
+    ],
+    "rd_dx_85_1": [
+      "rd_dx_85_1_sky_000"
+    ],
+    "rd_dx_88_2": [
+      "rd_dx_88_2_000",
+      "rd_dx_88_2_sky_000"
+    ],
+    "rd_dx_89_1": [
+      "rd_dx_89_1_000"
+    ],
+    "rd_dx_91_1": [
+      "rd_dx_91_1_sky_000"
+    ],
+    "rd_dx_93_1": [
+      "rd_dx_93_1_000"
+    ],
+    "rd_dx_95_1": [
+      "rd_dx_95_1_sky_000"
+    ],
+    "rd_dx_97_1": [
+      "rd_dx_97_1_sky_000"
+    ],
+    "rd_dx_98_1": [
+      "rd_dx_98_1_sky_000"
+    ],
+    "rd_dx_99_1": [
+      "rd_dx_99_1_sky_000"
+    ],
+    "rd_dx_101_1": [
+      "obj1396_sun__sun_000"
+    ],
+    "rd_dx_102_1": [
+      "rd_dx_102_1_sky_000"
+    ],
+    "rd_dx_112_1": [
+      "rd_dx_112_1_000"
+    ],
+    "rd_dx_117_2": [
+      "rd_dx_117_2_000"
+    ],
+    "rd_dx_161_1": [
+      "rd_dx_161_1_sky_000"
+    ],
+    "rd_dx_161_2": [
+      "rd_dx_161_2_sky_000"
+    ],
+    "rd_dx_161_3": [
+      "rd_dx_161_3_sky_000"
+    ],
+    "rd_dx_161_4": [
+      "rd_dx_161_4_sky_000"
+    ],
+    "rd_dx_161_5": [
+      "rd_dx_161_5_sky_000"
+    ],
+    "rd_dx_162_0": [
+      "rd_dx_162_0_sky_000"
+    ],
+    "rd_dx_162_2": [
+      "rd_dx_162_2_sky_000"
+    ],
+    "rd_dx_162_3": [
+      "rd_dx_162_3_sky_000"
+    ],
+    "rd_dx_163_2": [
+      "rd_dx_163_2_sky_000"
+    ],
+    "rd_dx_163_3": [
+      "rd_dx_163_3_sky_000"
+    ],
+    "rd_dx_163_4": [
+      "rd_dx_163_4_sky_000"
+    ],
+    "rd_dx_166_0": [
+      "rd_dx_166_0_sky_000"
+    ],
+    "rd_dx_166_2": [
+      "rd_dx_166_2_000",
+      "rd_dx_166_2_sky_000"
+    ],
+    "rd_dx_167_2": [
+      "rd_dx_167_2_sky_000"
+    ],
+    "rd_dx_167_3": [
+      "rd_dx_167_3_sky_000"
+    ],
+    "rd_dx_169_3": [
+      "rd_dx_169_3_sky_000"
+    ],
+    "rd_dx_169_2": [
+      "rd_dx_169_2_sky_000"
+    ],
+    "rd_dx_171_1": [
+      "rd_dx_171_1_sky_000"
+    ],
+    "rd_dx_171_2": [
+      "rd_dx_171_2_sky_000"
+    ],
+    "rd_dx_171_3": [
+      "rd_dx_171_3_sky_000"
+    ],
+    "rd_dx_171_4": [
+      "rd_dx_171_4_sky_000"
+    ],
+    "rd_dx_190_1": [
+      "rd_dx_190_1_000"
+    ],
+    "rd_dx_203_0": [
+      "rd_dx_203_0_sky_000"
+    ],
+    "rd_dx_30_2": [
+      "rd_dx_30_2_000"
+    ]
+  },
+  "checkedCourses": 410,
+  "policy": "Source-pinned named sky/skydome/skybox plus bound sky colour only. Cloud terrain and actors are retained. Liquid surfaces retain real basin coverage."
+}

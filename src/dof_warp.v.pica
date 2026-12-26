@@ -1,0 +1,13 @@
+; One point carries the landscape pixel corner (short2) and sampled UV (float2).
+.constf values(0.0, 1.0, 0.0, 0.0)
+.out point position
+.out uv color
+.entry warp_vmain
+.proc warp_vmain
+    mov point.xy, v0
+    mov point.z, values.x
+    mov point.w, values.y
+    mov uv.xy, v1
+    mov uv.zw, values.xxxx
+    end
+.end

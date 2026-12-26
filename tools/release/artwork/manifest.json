@@ -1,0 +1,22 @@
+{
+  "Retro_Deluxe_Banner.mp3": {
+    "bytes": 121207,
+    "sha256": "2ba8725d94a80e0755242afcce83302c8bcd1d8d2bfaed29b8a61ef30a6a580e"
+  },
+  "icon.png": {
+    "bytes": 1242343,
+    "sha256": "f079d392195b9964889b5c60a62e48d5439eb0184bf4648ec6b1034ca5fe0f5a"
+  },
+  "logo.png": {
+    "bytes": 355472,
+    "sha256": "7ae68f899be81513ec74cca4d884fb354b55ce6e88bf97ea9cbf883347167e70"
+  },
+  "rd_banneraudio.cwav": {
+    "bytes": 380336,
+    "sha256": "3ed152871a80fcac8b2169c58c504d75e5b8e01d6078d8a89ad0b33fde1df5e3"
+  },
+  "rd_banneraudio.wav": {
+    "bytes": 380222,
+    "sha256": "1ee6b98da330f30b5011da805f6ea593b01bcd9ee36811b2bc277e27bd6445ac"
+  }
+}

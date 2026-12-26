@@ -1,0 +1,6 @@
+{
+  "dx:64:2": {
+    "cameraKmp": "assets/courses/rd_dx_64_0/course.kmp",
+    "reason": "Selected GCN Sherbet Land version has only its type0 camera and no valid opening. Reuse the same course's original authored opening for this offline film, while sampling current geometry/collision and object simulation. Gameplay KMP/camera is unchanged."
+  }
+}

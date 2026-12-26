@@ -1,0 +1,302 @@
+{
+  "schema": 1,
+  "description": "Game-derived/generated compile inputs; contents deliberately kept outside this source tree.",
+  "files": {
+    "mkw/award_camera_data.hpp": {
+      "bytes": 12541,
+      "sha256": "72a7162560e3d33e8889d7b093eb116e04ba871f1cd2669a0d35d510a39e351c"
+    },
+    "mkw/award_drive_data.hpp": {
+      "bytes": 9598,
+      "sha256": "c2f96598b17a8cd6adcdd41a83be5739f7771c1c6fe73384e3f745c6b42a6a82"
+    },
+    "mkw/award_effect_anchors.hpp": {
+      "bytes": 15935,
+      "sha256": "18d1595bcdb4cb7255b0b939a53fcd919992c4753a94aa97027c2025a691c172"
+    },
+    "mkw/award_environment_data.hpp": {
+      "bytes": 38227,
+      "sha256": "a42e6dc773a5a7fed3625b8a9fa1275fc139ec9336e8875f88a9cda841c37c5c"
+    },
+    "mkw/award_lighting.hpp": {
+      "bytes": 6539,
+      "sha256": "d5e2e986b7222d4664532e1be34a4eda9c4c2f82f03690e7c022ffe023001393"
+    },
+    "mkw/award_model_assets.hpp": {
+      "bytes": 14860,
+      "sha256": "973f877c6439df4ded87561fd2dcd43dc505b1e4638f20a4da724f89d194f9a4"
+    },
+    "mkw/battle_bottom_scores.hpp": {
+      "bytes": 428,
+      "sha256": "0f6f33612d0e873db91b3818de91c13a4e1cb79a3842da0f67a47631b51db492"
+    },
+    "mkw/battle_hud_assets.hpp": {
+      "bytes": 5163,
+      "sha256": "4edba6aa2e57777b491ce52f5e5ea10d10fe4efe0af9ef9cbe7c593eb941d244"
+    },
+    "mkw/battle_hud_motion_assets.hpp": {
+      "bytes": 80429,
+      "sha256": "62ac4238827942740d88445da2ac19b32ab20bdfcb2b8ca041cae238aa5734de"
+    },
+    "mkw/battle_map_assets.hpp": {
+      "bytes": 2309,
+      "sha256": "a518e8a2be3efe673076bc414fbc0cced27739913efe11d8aff3543a0c4c48c5"
+    },
+    "mkw/battle_menu_text.inc": {
+      "bytes": 974,
+      "sha256": "4a204bc82fef532b9a331409fa227b5bea002cdd39b238bf313871e58cdb45c1"
+    },
+    "mkw/battle_result_assets.hpp": {
+      "bytes": 14055,
+      "sha256": "e9a28bf89d6d850fbaa21cc51c67e9560da3434748d0e0ab7f2a44a3a38a87b0"
+    },
+    "mkw/bomb_blast.hpp": {
+      "bytes": 27026,
+      "sha256": "c41d97a88412cb1e0b0340c5481f98b34450a0328ce3bd37bc3f050c623f6067"
+    },
+    "mkw/cannon_effect_assets.hpp": {
+      "bytes": 237,
+      "sha256": "a72d327b642ada33856ef7813fee4fd8419f901c8cc595062ae6388169517bb6"
+    },
+    "mkw/course_bloom.hpp": {
+      "bytes": 46637,
+      "sha256": "c48ea3e862a3fa50ebd3d68df5611191f47535d8866ba3dd2ef11cf7575bc070"
+    },
+    "mkw/course_catalog.hpp": {
+      "bytes": 117821,
+      "sha256": "0b7aa0dc8346faf8b2f038733b0e7017ed6eb0f2aff05bc0a6969c290d4b2f4b"
+    },
+    "mkw/course_effect_roots.hpp": {
+      "bytes": 62049,
+      "sha256": "548181f55ec336e4bbac5d456b32d67377c5a20b1249e57e78e126f6fe09da42"
+    },
+    "mkw/course_lighting.hpp": {
+      "bytes": 656863,
+      "sha256": "be11e93ba86fb1fd1fa96a4518376ad5bbacbf4b8f7fe76599cd25fb828907ae"
+    },
+    "mkw/course_mii_billboards.hpp": {
+      "bytes": 8810,
+      "sha256": "d5143a0dc948a9d9382b5500c1aa5c956df0542217d06dff98a1fab038d95e97"
+    },
+    "mkw/course_phase_ranges.hpp": {
+      "bytes": 2141,
+      "sha256": "03e9d430ac1f1f363586a40f8807a3a06860be9e91f12f399783d38a1ed3cee7"
+    },
+    "mkw/cup_record_icons.hpp": {
+      "bytes": 401,
+      "sha256": "0c48908d1caa08672df04e455feaf57c4077c15c7305935b8c5569ed3200dc8c"
+    },
+    "mkw/driver_look_data.hpp": {
+      "bytes": 23186,
+      "sha256": "790155abb4275325345c8bc4d1637087d2abe8cd79252a32c5c4f642591af84f"
+    },
+    "mkw/garage.hpp": {
+      "bytes": 26727,
+      "sha256": "471db12bb6e2c02d690698878713916b55df420ef8cbf9e2fbf586bfdb07d5b4"
+    },
+    "mkw/gp_rank_times.hpp": {
+      "bytes": 878,
+      "sha256": "656defdefcdf70e85d480eb8e571374935430c0bdc5a8a6f1a5b6877ef0be84b"
+    },
+    "mkw/hanachan_joint_assets.hpp": {
+      "bytes": 53977,
+      "sha256": "eecebed2b25b2c29a79fdf4a5d64b0f73a3ff38c7ceb6a188260a70f97853672"
+    },
+    "mkw/item_box_uv.hpp": {
+      "bytes": 80605,
+      "sha256": "d6d4efc34a44cac43e71e8cd70db0a29f5303f7e2535ba62059fb44c9b5c86ca"
+    },
+    "mkw/lakitu_assets.hpp": {
+      "bytes": 15946,
+      "sha256": "cfad96d8c10b1239a69a09c868b0829ee268d4a93b4722830940eddd30b84574"
+    },
+    "mkw/license_name_characters.hpp": {
+      "bytes": 4781,
+      "sha256": "3417492e788eba1ef95009f47baeff0e6065e629ca4016b59f0f7758f0b08bf0"
+    },
+    "mkw/menu_animations.hpp": {
+      "bytes": 198309,
+      "sha256": "f5d13d0f0c7c02647f794eff4278fdcf2961c0479d4272f24fd4195545aa5754"
+    },
+    "mkw/menu_assets.hpp": {
+      "bytes": 3131487,
+      "sha256": "11039f5a0b4edee9079c79e92a2a6eaf2ea5fbe406d35b469395a8f84657d594"
+    },
+    "mkw/menu_audio_assets.hpp": {
+      "bytes": 214,
+      "sha256": "590a93c1b79655209a72b8613b33014ba7ada99effe373f3a9635be529076f69"
+    },
+    "mkw/menu_footer_text.inc": {
+      "bytes": 6899,
+      "sha256": "4197166fec80b03c61808116cb9a48074a0ba743fe9eb35dc942ac46cb74a68d"
+    },
+    "mkw/menu_icon_params.hpp": {
+      "bytes": 29951,
+      "sha256": "441b6633c339d5996f97e8777a51210e813d0deaa9e1eb59dc4570991c602ab0"
+    },
+    "mkw/menu_lighting.hpp": {
+      "bytes": 1857,
+      "sha256": "68f62ff49bc2769ffa6435d88f896c1e18cfcc939ddbc3af6f6186c91229d23c"
+    },
+    "mkw/menu_mii_materials.hpp": {
+      "bytes": 687,
+      "sha256": "a2693a34843eed5794677a445d1ca91ade2ae212cd54aea670b2fed591fc670a"
+    },
+    "mkw/menu_model_params.hpp": {
+      "bytes": 8764,
+      "sha256": "30a294645b4b36944b9532db877b65d379ad7e153f333d208c35a372b05225e8"
+    },
+    "mkw/menu_movie_assets.hpp": {
+      "bytes": 8279,
+      "sha256": "80b4061ac44b2f6ff6f55190838a5dedd23197d77eb15c7a6ccc8a8816b83f18"
+    },
+    "mkw/menu_movie_chapters.hpp": {
+      "bytes": 1095,
+      "sha256": "95932248bfa2be406b86c67b17f0a5f44901f5184e8897a0b531eb3a2086704d"
+    },
+    "mkw/menu_name_glyphs.hpp": {
+      "bytes": 104659,
+      "sha256": "3df15417fbe076730b192027b6b6ca36df38daceda443c04f2d3679a419a2fcb"
+    },
+    "mkw/menu_record_text.inc": {
+      "bytes": 2534,
+      "sha256": "55db1b1c28fe0fbff617c95166eaa8ea553624c8217c69032e5141cf755a51f3"
+    },
+    "mkw/menu_text_styles.hpp": {
+      "bytes": 3087,
+      "sha256": "255441203e856ec6445a788051a865c4b115595916a8f8e4fc545d027cba2325"
+    },
+    "mkw/menu_unlock_texts.hpp": {
+      "bytes": 10984,
+      "sha256": "73b40eb52fdf9b47429f828c0174a1a7bdae0c5f2a3a19dcb01cd4232a6d1b28"
+    },
+    "mkw/native_mii_icon_body.hpp": {
+      "bytes": 6835,
+      "sha256": "7a8f28c68ec8f8f7f721820921f88c5f73393b9018ba0b6b5e59a593537ebfe1"
+    },
+    "mkw/nw4r_sin_table.hpp": {
+      "bytes": 23966,
+      "sha256": "8366df4bef61f49dda96d6aa54bd89a1874a6626b67450d25a4705e662ca294f"
+    },
+    "mkw/object_sound_assets.hpp": {
+      "bytes": 3401,
+      "sha256": "da53eafa2fa42807b6705fcff32ee0698a8680e54d6fd0f96ba8689d73aef379"
+    },
+    "mkw/pokey_joint_assets.hpp": {
+      "bytes": 36612,
+      "sha256": "6d7bf4197fdccfc5dee07daa32d023344421c31e71c510b5c50a0addebeb4420"
+    },
+    "mkw/race_assets.hpp": {
+      "bytes": 4738,
+      "sha256": "6da5b94eb7207b78066a42a87474ac20a3cabd3758b8e8f08234dcf37bd4e96c"
+    },
+    "mkw/race_balloon.hpp": {
+      "bytes": 2815,
+      "sha256": "71c7c2a47b4675462615b3339883e9878ed0d8fde8c093a98a9bd42d621b4697"
+    },
+    "mkw/race_flow_layout.hpp": {
+      "bytes": 98223,
+      "sha256": "b77348dce910d0ed12c38a6d5b692aff468a674fe85816ead8f1c03cd6bb8ba8"
+    },
+    "mkw/race_hud_layout.hpp": {
+      "bytes": 42218,
+      "sha256": "d8cae9ac57b7f8b1f3867797e6233e460d72824568b69fbf4cfd3984ee091a2a"
+    },
+    "mkw/race_intro_layout.hpp": {
+      "bytes": 17622,
+      "sha256": "96bee12cee1ece2b8f9e3e7672632913e0e0b5972b279954066e79ea2ecc6c7f"
+    },
+    "mkw/race_map_assets.hpp": {
+      "bytes": 11081,
+      "sha256": "e8c5a99579835bd3ef08e902489d2f3d4c1dcc515168eb8ce4d81d6de0d0b898"
+    },
+    "mkw/race_voice_tables.hpp": {
+      "bytes": 22587,
+      "sha256": "93c9b34b467e355c0fc64ebb8a97d3424d3d9093e68f3c04379a7d38e4933bda"
+    },
+    "mkw/road_sampler_ranges.hpp": {
+      "bytes": 4066,
+      "sha256": "d805ff89624831b75c8a6e9f166a496da06a4ded51daa058f03f87363c6fe4a6"
+    },
+    "mkw/roster.hpp": {
+      "bytes": 1797,
+      "sha256": "98ec0a5cc1f3a35a8fd6757f7808cdcfd21a54815e8fea75ff6b0783a326e3ab"
+    },
+    "mkw/sound_ids.hpp": {
+      "bytes": 174834,
+      "sha256": "ad490260bf7df70fad9cde513321b9c26c09b28abd6b5a02295cd8b7a2b2707d"
+    },
+    "mkw/staff_camera_data.hpp": {
+      "bytes": 7409,
+      "sha256": "393d6d4d0b7944d6533e030955484fcd1024e8a8d1fe58003f6c91c9ec4e8205"
+    },
+    "mkw/staff_crowd_data.hpp": {
+      "bytes": 1357,
+      "sha256": "df1e507ef1aa00c110379f196fd374313fa93c69eb784bbb3f735701da302f9c"
+    },
+    "mkw/staff_ui_data.hpp": {
+      "bytes": 19395,
+      "sha256": "9e3b7f03819769cc3f213ac0b914456546e21a8ba6c548135f547dc31e317c46"
+    },
+    "mkw/star_colors.hpp": {
+      "bytes": 1808,
+      "sha256": "b86f6651ced0debd4dfd800982b4ba3e9fa11d67e51de957010a78aeb9752a66"
+    },
+    "mkw/vehicle_exhaust.hpp": {
+      "bytes": 7700,
+      "sha256": "67c1bf66c1c6f1f5272df1f38c567b71e1de788968754427a3ae8b7b8e469930"
+    },
+    "mkw/vehicle_rest_data.hpp": {
+      "bytes": 13698,
+      "sha256": "18cd1d0658dccc2330ea76d221296638997050e4ff388e29acbb4160ef2be791"
+    },
+    "mkw/mii_garage.hpp": {
+      "bytes": 27038,
+      "sha256": "617cf81ca84e334aa243b24341fb6e75bb8ce9919a12c60817480a022a632bf6"
+    },
+    "mkw/mii_award_materials.hpp": {
+      "bytes": 604,
+      "sha256": "bb3976018b6d765323fd4b79fab943377489c967624b2356726e8eedc253d14a"
+    },
+    "mkw/mii_voice.hpp": {
+      "bytes": 2045,
+      "sha256": "b68e4af149baeb7482f297aefd3dd8c341ee7750eaf11efa66c3d2abda2fa3c1"
+    },
+    "mkw/course_shadow_lights.hpp": {
+      "bytes": 49169,
+      "sha256": "ea2c13be4721afc32de96824ba4cfd2c00a11bfafd33b1dbefa9d2c2cc28f058"
+    },
+    "mkw/scene_shadow_lights.hpp": {
+      "bytes": 5172610,
+      "sha256": "06c8548ca5d53b60e84459d7715c67a1de18dc66c07c32d46ecb766f6a2ec84e"
+    },
+    "mkw/map_object_assets.hpp": {
+      "bytes": 45389,
+      "sha256": "4b80b7cf4a90cabc9eebd67baf9dea320106cef02d483263b1fb9d51efa4662c"
+    },
+    "mkw/judge_lamp_assets.hpp": {
+      "bytes": 62385,
+      "sha256": "3e1eb0612733f6a8170bea9198a8383afbd4fb0a78b1a7b2f1afb13575eca016"
+    },
+    "mkw/judge_lamp.inc": {
+      "bytes": 5167,
+      "sha256": "1be38ce763e16cd6d0dae69d7baf9fd7a56f699651fa7e67680d3194f364b32a"
+    },
+    "mkw/menu_header_ink.inc": {
+      "bytes": 244199,
+      "sha256": "3192c4eaa4be82ee83ca1f6e05ee80ecfc524775cfbdb65c01dff4ea5791a141"
+    },
+    "mkw/rd_rain_assets.hpp": {
+      "bytes": 163494,
+      "sha256": "5d588d089ab9083260d6055c2c3db20742c20e786063a6784505f97343613c21"
+    },
+    "mkw/rd_optimized_ink.inc": {
+      "bytes": 111264,
+      "sha256": "f0b23e61dca6a98b05a20ed8af68bfc0344466431c4dde9d215ae33241476c44"
+    },
+    "mkw/rd_meltdown_ink.inc": {
+      "bytes": 9904,
+      "sha256": "56abfaa0d0c5e07584e5f1dc3786f4b14c27aeb2493c555cbe7571fb1c448713"
+    }
+  }
+}

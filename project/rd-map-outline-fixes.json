@@ -1,0 +1,9 @@
+{
+  "keys": ["dx:101:0", "dx:101:1", "dx:78:0", "dx:78:1"],
+  "allBoundMaps": true,
+  "cameraKeys": ["dx:101:0", "dx:101:1"],
+  "sourceCamera": "original map_model posLD / posRU, clip geometry outside that rectangle",
+  "raster": "Existing 512 samples downsampled to 256 RGBA; preserve Pinball frame and coverage bindings exactly",
+  "outline": "Euclidean world distance: texture-space ellipse compensates X/Z stretch; radius equals four long-axis samples",
+  "scope": "All currently bound authored race minimaps: outline only; Moonview additionally corrects source camera; preserve every other frame/coverage. No program build or publication"
+}

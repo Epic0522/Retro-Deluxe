@@ -1,0 +1,2719 @@
+{
+  "schema": 1,
+  "rules": [
+    "Original labels retain Original category unless the family has only one selectable version",
+    "Explicit Remake labels: Remake only; other extra versions: Alts",
+    "Animal Crossing: delete Original2; existing Original becomes Summer; Spring/Summer/Autumn/Winter, all type7",
+    "Shy Guy Falls former Remake becomes Alt Route, Alts only",
+    "Only one non-Original alternate with a game/HD suffix: Remake and Alts",
+    "Lap-only versions: Alts only",
+    "Only one selectable version in the whole family: all three categories"
+  ],
+  "sourceKeysStable": true,
+  "noBuild": true,
+  "singleVersionMeaning": "one selectable version in the entire family; Original plus one alternate follows rule5",
+  "seasons": {
+    "family": 142,
+    "order": [
+      "Spring",
+      "Summer",
+      "Autumn",
+      "Winter"
+    ],
+    "keys": [
+      "dx:142:4",
+      "dx:142:0",
+      "dx:142:2",
+      "dx:142:3"
+    ],
+    "default": "dx:142:4",
+    "type": 7,
+    "removed": "dx:142:1",
+    "resourcesAndMusicRetainedBySourceKey": true
+  },
+  "cityRoutes": "Alts with original route labels/order retained; no category bypass",
+  "decisions": [
+    {
+      "key": "dx:0:2",
+      "label": "Remake",
+      "before": 6,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:0:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:1:2",
+      "label": "MKT",
+      "before": 6,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:1:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:2:2",
+      "label": "MKT",
+      "before": 6,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:2:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:3:0",
+      "label": "Remake",
+      "before": 6,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:3:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:4:0",
+      "label": "Remake",
+      "before": 6,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:4:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:5:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:6:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:6:1",
+      "label": "5 Laps",
+      "before": 4,
+      "after": 4,
+      "reason": "Rule6: lap-only alternate"
+    },
+    {
+      "key": "dx:6:2",
+      "label": "MKT",
+      "before": 2,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:7:0",
+      "label": "Remake",
+      "before": 2,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:7:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:7:2",
+      "label": "MKT",
+      "before": 4,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:8:1",
+      "label": "Remake",
+      "before": 2,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:9:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:9:1",
+      "label": "MK8DX",
+      "before": 6,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:10:2",
+      "label": "Remake",
+      "before": 6,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:10:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:11:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:11:1",
+      "label": "5 Laps",
+      "before": 4,
+      "after": 4,
+      "reason": "Rule6: lap-only alternate"
+    },
+    {
+      "key": "dx:12:1",
+      "label": "Remake",
+      "before": 2,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:13:2",
+      "label": "MKT",
+      "before": 2,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:13:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:13:3",
+      "label": "Remake",
+      "before": 4,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:14:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:14:1",
+      "label": "Remake",
+      "before": 6,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:15:2",
+      "label": "MK8",
+      "before": 6,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:15:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:16:2",
+      "label": "MKT",
+      "before": 6,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:16:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:17:0",
+      "label": "Remake",
+      "before": 6,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:17:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:18:2",
+      "label": "Remake",
+      "before": 6,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:18:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:19:3",
+      "label": "MK8",
+      "before": 2,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:19:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:19:2",
+      "label": "MK7",
+      "before": 4,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:20:1",
+      "label": "Remake",
+      "before": 2,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:21:2",
+      "label": "Remake",
+      "before": 6,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:21:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:22:2",
+      "label": "Remake",
+      "before": 6,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:22:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:23:2",
+      "label": "MK7",
+      "before": 2,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:23:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:23:3",
+      "label": "MK8DX",
+      "before": 4,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:23:4",
+      "label": "Remake",
+      "before": 4,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:24:0",
+      "label": "MK8",
+      "before": 6,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:24:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:25:0",
+      "label": "MKT",
+      "before": 2,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:25:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:25:2",
+      "label": "Remake",
+      "before": 4,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:26:0",
+      "label": "MKT",
+      "before": 6,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:26:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:27:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:27:1",
+      "label": "Night",
+      "before": 4,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:28:2",
+      "label": "Remake",
+      "before": 6,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:28:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:29:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:29:1",
+      "label": "Night",
+      "before": 4,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:30:3",
+      "label": "Remake",
+      "before": 2,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:30:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:30:2",
+      "label": "MK8",
+      "before": 4,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:31:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:31:1",
+      "label": "Dark",
+      "before": 6,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:32:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:32:1",
+      "label": "Night",
+      "before": 4,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:33:2",
+      "label": "MK8",
+      "before": 6,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:33:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:34:2",
+      "label": "Remake",
+      "before": 6,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:34:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:35:2",
+      "label": "MK8",
+      "before": 2,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:35:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:35:3",
+      "label": "Remake",
+      "before": 4,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:36:3",
+      "label": "Remake",
+      "before": 2,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:36:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:36:2",
+      "label": "MKT",
+      "before": 4,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:37:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:37:1",
+      "label": "Remake",
+      "before": 6,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:38:2",
+      "label": "MK8DX",
+      "before": 2,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:38:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:38:3",
+      "label": "Remake",
+      "before": 4,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:39:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:39:1",
+      "label": "5 Laps",
+      "before": 4,
+      "after": 4,
+      "reason": "Rule6: lap-only alternate"
+    },
+    {
+      "key": "dx:39:2",
+      "label": "MK7",
+      "before": 2,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:39:3",
+      "label": "Remake",
+      "before": 2,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:40:0",
+      "label": "MK8",
+      "before": 6,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:40:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:41:3",
+      "label": "Remake",
+      "before": 2,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:41:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:41:2",
+      "label": "MK8DX",
+      "before": 4,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:42:0",
+      "label": "MK8",
+      "before": 6,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:42:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:43:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:43:1",
+      "label": "Remake",
+      "before": 6,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:44:2",
+      "label": "Remake",
+      "before": 6,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:44:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:45:0",
+      "label": "MK8DX",
+      "before": 2,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:45:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:45:2",
+      "label": "Remake",
+      "before": 4,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:46:2",
+      "label": "MKT",
+      "before": 2,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:46:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:46:3",
+      "label": "Remake",
+      "before": 4,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:47:0",
+      "label": "MKT",
+      "before": 2,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:47:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:47:2",
+      "label": "Remake",
+      "before": 4,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:48:2",
+      "label": "MK8DX",
+      "before": 2,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:48:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:48:3",
+      "label": "Remake",
+      "before": 4,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:49:2",
+      "label": "MK8",
+      "before": 6,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:49:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:50:2",
+      "label": "MKT",
+      "before": 2,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:50:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:50:3",
+      "label": "Remake",
+      "before": 4,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:51:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:51:2",
+      "label": "Remake",
+      "before": 2,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:52:3",
+      "label": "Remake",
+      "before": 2,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:52:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:52:2",
+      "label": "MKT",
+      "before": 4,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:53:0",
+      "label": "Remake",
+      "before": 6,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:53:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:54:0",
+      "label": "MKT",
+      "before": 6,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:54:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:55:2",
+      "label": "Remake",
+      "before": 6,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:55:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:56:1",
+      "label": "Remake",
+      "before": 2,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:57:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:57:1",
+      "label": "5 Laps",
+      "before": 4,
+      "after": 4,
+      "reason": "Rule6: lap-only alternate"
+    },
+    {
+      "key": "dx:57:2",
+      "label": "Night",
+      "before": 4,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:58:2",
+      "label": "MK8",
+      "before": 6,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:58:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:59:0",
+      "label": "MK8",
+      "before": 6,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:59:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:60:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:60:0",
+      "label": "HD",
+      "before": 4,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:61:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:61:1",
+      "label": "Night",
+      "before": 4,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:62:2",
+      "label": "MK7",
+      "before": 6,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:62:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:63:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:63:1",
+      "label": "Morning",
+      "before": 6,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:64:2",
+      "label": "MK8",
+      "before": 6,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:64:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:65:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:66:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:66:1",
+      "label": "HD",
+      "before": 4,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:66:2",
+      "label": "Winter",
+      "before": 4,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:67:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:67:1",
+      "label": "Night",
+      "before": 4,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:68:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:69:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:69:0",
+      "label": "HD",
+      "before": 4,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:70:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:71:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:71:2",
+      "label": "Remake",
+      "before": 6,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:72:2",
+      "label": "Remake",
+      "before": 6,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:72:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:73:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:73:1",
+      "label": "5 Laps",
+      "before": 4,
+      "after": 4,
+      "reason": "Rule6: lap-only alternate"
+    },
+    {
+      "key": "dx:73:2",
+      "label": "Winter",
+      "before": 4,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:74:3",
+      "label": "Remake",
+      "before": 2,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:74:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:74:2",
+      "label": "MK8",
+      "before": 4,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:75:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:76:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:76:1",
+      "label": "Night",
+      "before": 4,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:77:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:77:1",
+      "label": "Night",
+      "before": 4,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:78:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:78:1",
+      "label": "MKT",
+      "before": 6,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:79:0",
+      "label": "MK8DX",
+      "before": 2,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:79:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:79:2",
+      "label": "Remake",
+      "before": 4,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:80:0",
+      "label": "Remake",
+      "before": 6,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:80:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:81:0",
+      "label": "MK8",
+      "before": 6,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:81:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:82:2",
+      "label": "Remake",
+      "before": 6,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:82:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:83:2",
+      "label": "MK7",
+      "before": 6,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:83:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:84:2",
+      "label": "MK8",
+      "before": 6,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:84:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:85:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:85:1",
+      "label": "MK8DX",
+      "before": 6,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:86:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:87:2",
+      "label": "Remake",
+      "before": 6,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:87:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:88:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:88:2",
+      "label": "Winter",
+      "before": 4,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:89:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:89:1",
+      "label": "MK8",
+      "before": 4,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:90:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:90:1",
+      "label": "MK8DX",
+      "before": 4,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:91:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:91:1",
+      "label": "Night",
+      "before": 4,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:92:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:92:1",
+      "label": "Night",
+      "before": 4,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:93:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:93:1",
+      "label": "MK8DX",
+      "before": 4,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:94:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:94:1",
+      "label": "MKT",
+      "before": 4,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:95:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:95:1",
+      "label": "Night",
+      "before": 4,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:96:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:96:1",
+      "label": "MKT",
+      "before": 4,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:97:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:97:1",
+      "label": "Night",
+      "before": 4,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:98:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:98:1",
+      "label": "MKT",
+      "before": 4,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:99:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:99:1",
+      "label": "Winter",
+      "before": 4,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:100:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:100:1",
+      "label": "Night",
+      "before": 4,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:101:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:101:1",
+      "label": "Detroit",
+      "before": 4,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:102:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:102:1",
+      "label": "Winter",
+      "before": 4,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:103:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:103:1",
+      "label": "MKT",
+      "before": 4,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:103:2",
+      "label": "MK8DX",
+      "before": 4,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:104:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:104:1",
+      "label": "HD",
+      "before": 4,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:105:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:106:1",
+      "label": "Remake",
+      "before": 2,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:107:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:108:1",
+      "label": "Remake",
+      "before": 2,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:109:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:110:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:111:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:111:1",
+      "label": "HD",
+      "before": 4,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:112:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:112:1",
+      "label": "HD",
+      "before": 4,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:113:1",
+      "label": "Remake",
+      "before": 2,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:114:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:115:1",
+      "label": "Remake",
+      "before": 2,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:116:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:116:1",
+      "label": "HD",
+      "before": 4,
+      "after": 6,
+      "reason": "Rule5: sole non-Original version, game/HD suffix"
+    },
+    {
+      "key": "dx:117:2",
+      "label": "Remake",
+      "before": 6,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:117:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:118:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:119:3",
+      "label": "Remake",
+      "before": 2,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:119:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:119:2",
+      "label": "MK8DX",
+      "before": 4,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:120:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:121:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:122:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:123:1",
+      "label": "Remake",
+      "before": 2,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:124:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:125:1",
+      "label": "Remake",
+      "before": 2,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:126:1",
+      "label": "Remake",
+      "before": 2,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:127:0",
+      "label": "Alt Route",
+      "before": 6,
+      "after": 4,
+      "reason": "Rule3: Alt Route, Alts only"
+    },
+    {
+      "key": "dx:127:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:128:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:129:1",
+      "label": "Remake",
+      "before": 2,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:130:1",
+      "label": "Remake",
+      "before": 2,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:131:1",
+      "label": "Remake",
+      "before": 2,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:132:1",
+      "label": "Remake",
+      "before": 2,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:133:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:134:1",
+      "label": "Remake",
+      "before": 2,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:135:1",
+      "label": "Remake",
+      "before": 2,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:136:1",
+      "label": "Remake",
+      "before": 2,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:137:1",
+      "label": "Remake",
+      "before": 2,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:138:1",
+      "label": "Remake",
+      "before": 2,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:139:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:140:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:141:1",
+      "label": "Remake",
+      "before": 2,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:142:4",
+      "label": "Spring",
+      "before": 4,
+      "after": 7,
+      "reason": "Animal Crossing: all four seasons in all three categories"
+    },
+    {
+      "key": "dx:142:0",
+      "label": "Summer",
+      "before": 1,
+      "after": 7,
+      "reason": "Animal Crossing: all four seasons in all three categories"
+    },
+    {
+      "key": "dx:142:2",
+      "label": "Autumn",
+      "before": 4,
+      "after": 7,
+      "reason": "Animal Crossing: all four seasons in all three categories"
+    },
+    {
+      "key": "dx:142:3",
+      "label": "Winter",
+      "before": 4,
+      "after": 7,
+      "reason": "Animal Crossing: all four seasons in all three categories"
+    },
+    {
+      "key": "dx:143:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:144:1",
+      "label": "Remake",
+      "before": 2,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:145:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:146:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:147:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:148:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:149:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:150:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:151:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:152:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:153:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:154:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:155:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:156:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:157:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:158:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:159:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:160:3",
+      "label": "Route3",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:160:1",
+      "label": "Route1",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:160:2",
+      "label": "Route2",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:160:4",
+      "label": "Route4",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:161:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:161:1",
+      "label": "Route1",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:161:2",
+      "label": "Route2",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:161:3",
+      "label": "Route3",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:161:4",
+      "label": "Route4",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:161:5",
+      "label": "Route5",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:162:0",
+      "label": "Route4",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:162:1",
+      "label": "Route1",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:162:2",
+      "label": "Route2",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:162:3",
+      "label": "Route3",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:163:1",
+      "label": "Route1",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:163:2",
+      "label": "Route2",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:163:3",
+      "label": "Route3",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:163:4",
+      "label": "Route4",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:164:1",
+      "label": "Route1",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:164:2",
+      "label": "Route2",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:164:3",
+      "label": "Route3",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:165:1",
+      "label": "Route1",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:165:2",
+      "label": "Route2",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:165:3",
+      "label": "Route3",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:166:0",
+      "label": "Route2",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:166:1",
+      "label": "Route1",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:166:2",
+      "label": "Route3",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:167:1",
+      "label": "Route1",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:167:2",
+      "label": "Route2",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:167:3",
+      "label": "Route3",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:168:1",
+      "label": "Route1",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:168:2",
+      "label": "Route2",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:168:3",
+      "label": "Route3",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:169:3",
+      "label": "Route3",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:169:1",
+      "label": "Route1",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:169:2",
+      "label": "Route2",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:170:1",
+      "label": "Remake",
+      "before": 2,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:171:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:171:1",
+      "label": "Route1",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:171:2",
+      "label": "Route2",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:171:3",
+      "label": "Route3",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:171:4",
+      "label": "Route4",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:172:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:173:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:174:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:175:1",
+      "label": "Remake",
+      "before": 2,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:176:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:176:1",
+      "label": "Route1",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:176:2",
+      "label": "Route2",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:176:3",
+      "label": "Route3",
+      "before": 7,
+      "after": 4,
+      "reason": "Rules1/4: other alternate, including additional game versions/routes"
+    },
+    {
+      "key": "dx:177:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:178:1",
+      "label": "Remake",
+      "before": 2,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:179:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:180:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:181:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:182:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:183:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:184:1",
+      "label": "Remake",
+      "before": 2,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:185:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:186:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:187:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:188:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:189:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:190:0",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    },
+    {
+      "key": "dx:190:1",
+      "label": "7 Laps",
+      "before": 4,
+      "after": 4,
+      "reason": "Rule6: lap-only alternate"
+    },
+    {
+      "key": "dx:191:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:192:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:193:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:194:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:195:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:196:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:197:1",
+      "label": "Remake",
+      "before": 2,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:198:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:199:1",
+      "label": "Remake",
+      "before": 2,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:200:1",
+      "label": "Remake",
+      "before": 2,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:201:0",
+      "label": "Original",
+      "before": 1,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:202:1",
+      "label": "Remake",
+      "before": 2,
+      "after": 7,
+      "reason": "Rule7: only one selectable version in the family"
+    },
+    {
+      "key": "dx:203:0",
+      "label": "Remake",
+      "before": 6,
+      "after": 2,
+      "reason": "Rules1/4: explicit Remake label"
+    },
+    {
+      "key": "dx:203:1",
+      "label": "Original",
+      "before": 1,
+      "after": 1,
+      "reason": "Original identity retained"
+    }
+  ],
+  "singleStyleDisplayName": "family name only, no variant suffix",
+  "singleStyleNameKeys": [
+    "dx:5:0",
+    "dx:8:1",
+    "dx:12:1",
+    "dx:20:1",
+    "dx:56:1",
+    "dx:65:0",
+    "dx:68:0",
+    "dx:70:0",
+    "dx:75:0",
+    "dx:86:0",
+    "dx:105:0",
+    "dx:106:1",
+    "dx:107:0",
+    "dx:108:1",
+    "dx:109:0",
+    "dx:110:0",
+    "dx:113:1",
+    "dx:114:0",
+    "dx:115:1",
+    "dx:118:0",
+    "dx:120:0",
+    "dx:121:0",
+    "dx:122:0",
+    "dx:123:1",
+    "dx:124:0",
+    "dx:125:1",
+    "dx:126:1",
+    "dx:128:0",
+    "dx:129:1",
+    "dx:130:1",
+    "dx:131:1",
+    "dx:132:1",
+    "dx:133:0",
+    "dx:134:1",
+    "dx:135:1",
+    "dx:136:1",
+    "dx:137:1",
+    "dx:138:1",
+    "dx:139:0",
+    "dx:140:0",
+    "dx:141:1",
+    "dx:143:0",
+    "dx:144:1",
+    "dx:145:0",
+    "dx:146:0",
+    "dx:147:0",
+    "dx:148:0",
+    "dx:149:0",
+    "dx:150:0",
+    "dx:151:0",
+    "dx:152:0",
+    "dx:153:0",
+    "dx:154:0",
+    "dx:155:0",
+    "dx:156:0",
+    "dx:157:0",
+    "dx:158:0",
+    "dx:159:0",
+    "dx:170:1",
+    "dx:172:0",
+    "dx:173:0",
+    "dx:174:0",
+    "dx:175:1",
+    "dx:177:0",
+    "dx:178:1",
+    "dx:179:0",
+    "dx:180:0",
+    "dx:181:0",
+    "dx:182:0",
+    "dx:183:0",
+    "dx:184:1",
+    "dx:185:0",
+    "dx:186:0",
+    "dx:187:0",
+    "dx:188:0",
+    "dx:189:0",
+    "dx:191:0",
+    "dx:192:0",
+    "dx:193:0",
+    "dx:194:0",
+    "dx:195:0",
+    "dx:196:0",
+    "dx:197:1",
+    "dx:198:0",
+    "dx:199:1",
+    "dx:200:1",
+    "dx:201:0",
+    "dx:202:1"
+  ],
+  "default_version_policy": "project/rd-default-version-policy-20261106.json"
+}

@@ -1,0 +1,2213 @@
+{
+  "version": 1,
+  "source": "Accepted Wii 0.9.4 / HW143 assets",
+  "race_pack": "sd-card/3ds/rd-3ds/race.pak",
+  "race_pack_sha256": "ab39a7586ae7159c1ea30145ae363aa20871d0b85873964d459fd65696ef0bd2",
+  "map_metadata_sha256": "8aa11c15199f6a2bd7c4bfd02e73e04a677239298185276e40ce35cfc0b419a6",
+  "effect_roots_sha256": "d937c3dc0bc66f9b9048f1428e6c7c3b315f7b46aa8c703f01b8ed1a93192c18",
+  "courses": [
+    {
+      "name": "Wii Luigi Circuit",
+      "id": 8,
+      "key": "beginner_course",
+      "prefix": "course_08",
+      "archive": "Race/Course/beginner_course.szs",
+      "archive_sha256": "6335dc6691251112b5171fcb99e2c7b80f4783dba7644e68be42b5c5b94eb6fc",
+      "map": {
+        "index": 0,
+        "name": "Luigi Circuit",
+        "archive": "Race/Course/beginner_course.szs",
+        "texture": "textures/race_map_00.t3x",
+        "frame": [
+          -40861.37548828125,
+          -19114.2119140625,
+          37752.83642578125,
+          59500.0
+        ],
+        "size": [
+          1024,
+          1024
+        ],
+        "roadWidth": 4152.374645708692,
+        "unitsPerPixel": 65.25593762397766,
+        "overview": "textures/race_map_00_overview.t3x",
+        "overviewSize": [
+          256,
+          256
+        ],
+        "startLeft": [
+          -21987.5,
+          25600.0
+        ],
+        "startRight": [
+          -18212.5,
+          25600.0
+        ],
+        "startCheckpoint": [
+          [
+            -25500.0,
+            25600.0
+          ],
+          [
+            -16350.0,
+            25600.0
+          ]
+        ],
+        "t3xBytes": 557098,
+        "stats": {
+          "parts": 1,
+          "triangles": 17796,
+          "coverage": 0.6303305625915527,
+          "cutPixels": 0.10808086395263672
+        },
+        "sources": {
+          "assets/courses/beginner_course/course.kcl": "9401ef8dc833751aafedf86788207e374d32b8c8f2c59e44c93079e3fd6c2a72",
+          "assets/courses/beginner_course/course.kmp": "2b292b96c62026d3ed5a4d07560872b6a19f07e872459c24656c3f1670c03529",
+          "sd-card/3ds/mkw-3ds/models/course_08_000.gmdl": "cc3df5188350fe8fe072ed949e0b0ea21afc68588e85a9ad415b78a5a363d34d"
+        }
+      },
+      "effect_roots": [
+        "rk_weed"
+      ],
+      "models": "models/course_08.list",
+      "sky": "models/course_08_sky.list"
+    },
+    {
+      "name": "Wii Moo Moo Meadows",
+      "id": 1,
+      "key": "farm_course",
+      "prefix": "course_01",
+      "archive": "Race/Course/farm_course.szs",
+      "archive_sha256": "710cd9d5e2d4238935a68885b6d86cafeb864bcbc2aea8ebfb6622e5d393e429",
+      "map": {
+        "index": 1,
+        "name": "Moo Moo Meadows",
+        "archive": "Race/Course/farm_course.szs",
+        "texture": "textures/race_map_01.t3x",
+        "frame": [
+          -39475.0,
+          -63550.0,
+          22525.0,
+          -1550.0
+        ],
+        "size": [
+          1024,
+          1024
+        ],
+        "roadWidth": 4114.413193298021,
+        "unitsPerPixel": 64.0,
+        "overview": "textures/race_map_01_overview.t3x",
+        "overviewSize": [
+          256,
+          256
+        ],
+        "startLeft": [
+          12012.5,
+          -34800.0
+        ],
+        "startRight": [
+          15687.5,
+          -34800.0
+        ],
+        "startCheckpoint": [
+          [
+            10950.0,
+            -34800.0
+          ],
+          [
+            17000.0,
+            -34800.0
+          ]
+        ],
+        "t3xBytes": 557098,
+        "stats": {
+          "parts": 1,
+          "triangles": 18212,
+          "coverage": 0.9999997615814209,
+          "cutPixels": 0.16605257987976074
+        },
+        "sources": {
+          "assets/courses/farm_course/course.kcl": "905d6473d7fc0a01a718c48f63c8e1e13ee91110c92af62c15bf6c6b0da4bad5",
+          "assets/courses/farm_course/course.kmp": "1249d0e21235e35708a4c0b47841a04078c974a42aa7986eea6c0c49939ba877",
+          "sd-card/3ds/mkw-3ds/models/course_01_000.gmdl": "1f10defea79071fd99ecadf91c112d0b0051ff30c005f601f9a425dcbef48362"
+        }
+      },
+      "effect_roots": [
+        "rk_choropuMoko1",
+        "rk_choropuMoko0",
+        "rk_weed"
+      ],
+      "models": "models/course_01.list",
+      "sky": "models/course_01_sky.list"
+    },
+    {
+      "name": "Wii Mushroom Gorge",
+      "id": 2,
+      "key": "kinoko_course",
+      "prefix": "course_02",
+      "archive": "Race/Course/kinoko_course.szs",
+      "archive_sha256": "99402ef89c2a405eb400d6a0336313db4b7c49a5462e1c535e1e1c4bebc4c910",
+      "map": {
+        "index": 2,
+        "name": "Mushroom Gorge",
+        "archive": "Race/Course/kinoko_course.szs",
+        "texture": "textures/race_map_02.t3x",
+        "frame": [
+          -58941.20703125,
+          -13950.0,
+          34608.79296875,
+          79600.0
+        ],
+        "size": [
+          1024,
+          1024
+        ],
+        "roadWidth": 3299.200347600623,
+        "unitsPerPixel": 77.65380859375,
+        "overview": "textures/race_map_02_overview.t3x",
+        "overviewSize": [
+          256,
+          256
+        ],
+        "startLeft": [
+          16397.946096437787,
+          45675.69921875
+        ],
+        "startRight": [
+          19597.94724322678,
+          45675.69921875
+        ],
+        "startCheckpoint": [
+          [
+            14210.4453125,
+            45675.69921875
+          ],
+          [
+            25110.44921875,
+            45675.69921875
+          ]
+        ],
+        "t3xBytes": 557098,
+        "stats": {
+          "parts": 1,
+          "triangles": 11952,
+          "coverage": 1.0,
+          "cutPixels": 0.10619449615478516
+        },
+        "sources": {
+          "assets/courses/kinoko_course/course.kcl": "d7f99109141bb6eb196e592fbe364113b00ef9b8b93a156edbb7cccebd1e0d06",
+          "assets/courses/kinoko_course/course.kmp": "74b21b764ba2c5ac9e0f3abde7e7acfc84131388f62add291109a6501ae685af",
+          "sd-card/3ds/mkw-3ds/models/course_02_000.gmdl": "3ac0588d1a24dfbaef0561a06456df65909e43469dd4ebd611d3bbf7aba4820d"
+        }
+      },
+      "effect_roots": [
+        "rk_weed"
+      ],
+      "models": "models/course_02.list",
+      "sky": "models/course_02_sky.list"
+    },
+    {
+      "name": "Wii Toad's Factory",
+      "id": 4,
+      "key": "factory_course",
+      "prefix": "course_04",
+      "archive": "Race/Course/factory_course.szs",
+      "archive_sha256": "d869d0bd604f917095dc1680f80918beb64f27e59ae7b2eb7b0b9cec45561750",
+      "map": {
+        "index": 3,
+        "name": "Toad's Factory",
+        "archive": "Race/Course/factory_course.szs",
+        "texture": "textures/race_map_03.t3x",
+        "frame": [
+          -45625.0,
+          -44750.0,
+          31775.0,
+          32650.0
+        ],
+        "size": [
+          1024,
+          1024
+        ],
+        "roadWidth": 6322.405977936284,
+        "unitsPerPixel": 64.248046875,
+        "overview": "textures/race_map_03_overview.t3x",
+        "overviewSize": [
+          256,
+          256
+        ],
+        "startLeft": [
+          -29437.5,
+          -19700.0
+        ],
+        "startRight": [
+          -25562.5,
+          -19700.0
+        ],
+        "startCheckpoint": [
+          [
+            -34600.0,
+            -19700.0
+          ],
+          [
+            -20950.0,
+            -19700.0
+          ]
+        ],
+        "t3xBytes": 557098,
+        "stats": {
+          "parts": 1,
+          "triangles": 18712,
+          "coverage": 0.8718974590301514,
+          "cutPixels": 0.2564809322357178
+        },
+        "sources": {
+          "assets/courses/factory_course/course.kcl": "4b7b2ff961bde3faeb819e604ae76e9eea96bafbdc1c0b182922a01bc430693c",
+          "assets/courses/factory_course/course.kmp": "20f8c4e0fba33b353515c7741f9d5df21f398a81b37f0c328b0f19215906cc91",
+          "sd-card/3ds/mkw-3ds/models/course_04_000.gmdl": "55bd173fab65d06f4e4d185e20e42578f1fd3dc56dfcf897b65525a7f245f0d0"
+        }
+      },
+      "effect_roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_woodbox",
+        "rk_block",
+        "rk_steam",
+        "rk_alarm",
+        "rk_mud"
+      ],
+      "models": "models/course_04.list",
+      "sky": "models/course_04_sky.list"
+    },
+    {
+      "name": "Wii Mario Circuit",
+      "id": 0,
+      "key": "castle_course",
+      "prefix": "course_00",
+      "archive": "Race/Course/castle_course.szs",
+      "archive_sha256": "cbbdafa736db0e29189619581068bc61619f9109866e07983665b6b41920fbb4",
+      "map": {
+        "index": 4,
+        "name": "Mario Circuit",
+        "archive": "Race/Course/castle_course.szs",
+        "texture": "textures/race_map_04.t3x",
+        "frame": [
+          -38550.0,
+          2850.0,
+          37950.0,
+          79350.0
+        ],
+        "size": [
+          1024,
+          1024
+        ],
+        "roadWidth": 3158.392393604429,
+        "unitsPerPixel": 64.0,
+        "overview": "textures/race_map_04_overview.t3x",
+        "overviewSize": [
+          256,
+          256
+        ],
+        "startLeft": [
+          -1362.4999999999998,
+          47875.0
+        ],
+        "startRight": [
+          1362.5,
+          47875.0
+        ],
+        "startCheckpoint": [
+          [
+            -3000.0,
+            47875.0
+          ],
+          [
+            2950.0,
+            47875.0
+          ]
+        ],
+        "t3xBytes": 557098,
+        "stats": {
+          "parts": 1,
+          "triangles": 14247,
+          "coverage": 0.6683354377746582,
+          "cutPixels": 0.09331846237182617
+        },
+        "sources": {
+          "assets/courses/castle_course/course.kcl": "7e526663af37c5457f4dfc9182f466010f2c54f20f8e361576cd7de3c9d7915d",
+          "assets/courses/castle_course/course.kmp": "44a61ff61454429130dacdcacb8e931ddfa4c60320a0419a651779cc90df1aff",
+          "sd-card/3ds/mkw-3ds/models/course_00_000.gmdl": "b3f55419eded87bffff2b0d53be8ed298195a5e51095fe8d9d5b95a446e1de20"
+        }
+      },
+      "effect_roots": [
+        "rk_weed"
+      ],
+      "models": "models/course_00.list",
+      "sky": "models/course_00_sky.list"
+    },
+    {
+      "name": "Wii Coconut Mall",
+      "id": 5,
+      "key": "shopping_course",
+      "prefix": "course_05",
+      "archive": "Race/Course/shopping_course.szs",
+      "archive_sha256": "5c55a86a998e79d6ad527d8fa2e862f24f34374c5bc793e8e19dc395a7584742",
+      "map": {
+        "index": 5,
+        "name": "Coconut Mall",
+        "archive": "Race/Course/shopping_course.szs",
+        "texture": "textures/race_map_05.t3x",
+        "frame": [
+          -37061.4736328125,
+          -58580.6640625,
+          48819.1904296875,
+          27300.0
+        ],
+        "size": [
+          1024,
+          1024
+        ],
+        "roadWidth": 36154.493334428415,
+        "unitsPerPixel": 71.28766059875488,
+        "overview": "textures/race_map_05_overview.t3x",
+        "overviewSize": [
+          256,
+          256
+        ],
+        "startLeft": [
+          -17662.5,
+          7900.0
+        ],
+        "startRight": [
+          -13587.5,
+          7900.0
+        ],
+        "startCheckpoint": [
+          [
+            -20100.0,
+            7900.0
+          ],
+          [
+            -10900.0,
+            7900.0
+          ]
+        ],
+        "t3xBytes": 557098,
+        "stats": {
+          "parts": 1,
+          "triangles": 19517,
+          "coverage": 0.8021502494812012,
+          "cutPixels": 0.9044914245605469
+        },
+        "sources": {
+          "assets/courses/shopping_course/course.kcl": "72d5897813f281ce09f5a4aa312b56381b8567fefbc3635f9cdc466005599981",
+          "assets/courses/shopping_course/course.kmp": "2099a02cc50d4ca142162a2a9aa8aa10de45a59343764e0576253ad05ae62b8b",
+          "sd-card/3ds/mkw-3ds/models/course_05_000.gmdl": "41e189346bc9c20d7fd116fd872e2303b52c3f2b16926a47d3c7ff62a801cdb3"
+        }
+      },
+      "effect_roots": [
+        "rk_weed"
+      ],
+      "models": "models/course_05.list",
+      "sky": "models/coconut_sky.list"
+    },
+    {
+      "name": "Wii DK Summit",
+      "id": 6,
+      "key": "boardcross_course",
+      "prefix": "course_06",
+      "archive": "Race/Course/boardcross_course.szs",
+      "archive_sha256": "fcb1705d697e5dc2ceaeb3903cdeb4a05c13b4177ac47c1dc758fd88a94069e5",
+      "map": {
+        "index": 6,
+        "name": "DK Summit",
+        "archive": "Race/Course/boardcross_course.szs",
+        "texture": "textures/race_map_06.t3x",
+        "frame": [
+          -26381.62890625,
+          -12894.566650390625,
+          37689.12109375,
+          115246.93334960938
+        ],
+        "size": [
+          512,
+          1024
+        ],
+        "roadWidth": 3576.969227267061,
+        "unitsPerPixel": 106.3674560546875,
+        "overview": "textures/race_map_06_overview.t3x",
+        "overviewSize": [
+          128,
+          256
+        ],
+        "startLeft": [
+          2976.9147222609745,
+          -1358.0142262776694
+        ],
+        "startRight": [
+          2975.4479311988466,
+          1374.2650807698565
+        ],
+        "startCheckpoint": [
+          [
+            2978.361328125,
+            -4052.693359375
+          ],
+          [
+            2973.83984375,
+            4369.74560546875
+          ]
+        ],
+        "t3xBytes": 278570,
+        "stats": {
+          "parts": 1,
+          "triangles": 15432,
+          "coverage": 0.9175152778625488,
+          "cutPixels": 0.12678766250610352
+        },
+        "sources": {
+          "assets/courses/boardcross_course/course.kcl": "c59259e9eb34378df4ae1dac7d7a76140244c7ce4cf2ac55811f183270ef238f",
+          "assets/courses/boardcross_course/course.kmp": "2068548b5c5f9afca2c0a13d8f8f96b9638d70101f56cdde15dd40698a80bc3a",
+          "sd-card/3ds/mkw-3ds/models/course_06_000.gmdl": "847b0474c002eceab5d99dcf87294ec5fe20fa14e7864e11ad99e38ba5856ef5"
+        }
+      },
+      "effect_roots": [
+        "rk_dkCannon",
+        "rk_dkCannonSnw",
+        "rk_snowHDirt",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ],
+      "models": "models/course_06.list",
+      "sky": "models/course_06_sky.list"
+    },
+    {
+      "name": "Wii Wario's Gold Mine",
+      "id": 7,
+      "key": "truck_course",
+      "prefix": "course_07",
+      "archive": "Race/Course/truck_course.szs",
+      "archive_sha256": "c8388b5c7e3e7ccd0616688b377c457000454df9c78acb5e8ef6377d01e7283c",
+      "map": {
+        "index": 7,
+        "name": "Wario's Gold Mine",
+        "archive": "Race/Course/truck_course.szs",
+        "texture": "textures/race_map_07.t3x",
+        "frame": [
+          -31340.998046875,
+          -35477.6171875,
+          46378.341796875,
+          42241.72265625
+        ],
+        "size": [
+          1024,
+          1024
+        ],
+        "roadWidth": 5584.725460611699,
+        "unitsPerPixel": 64.51312389373778,
+        "overview": "textures/race_map_07_overview.t3x",
+        "overviewSize": [
+          256,
+          256
+        ],
+        "startLeft": [
+          -19557.030202525286,
+          25720.0
+        ],
+        "startRight": [
+          -14747.332329081302,
+          25720.0
+        ],
+        "startCheckpoint": [
+          [
+            -20721.87890625,
+            25720.0
+          ],
+          [
+            -14684.7060546875,
+            25720.0
+          ]
+        ],
+        "t3xBytes": 557098,
+        "stats": {
+          "parts": 1,
+          "triangles": 18745,
+          "coverage": 0.7462904453277588,
+          "cutPixels": 0.18722176551818848
+        },
+        "sources": {
+          "assets/courses/truck_course/course.kcl": "aeb1f2ce476b429239cbc007552b1dde77378117dbb1d2e161f6f82d3913258d",
+          "assets/courses/truck_course/course.kmp": "177619956e10225f9710647a862c0ebedb27570d68f7260451bad13f89b0b7d0",
+          "sd-card/3ds/mkw-3ds/models/course_07_000.gmdl": "5d72f0327475319f3aab8367801c2fe30961e49d08278a48b3ca492bd825c023"
+        }
+      },
+      "effect_roots": [
+        "rk_truckChimSmkWCalc",
+        "rk_truckChimSmkW_A",
+        "rk_truckChimSmkW_B",
+        "rk_truckChimSmkW1T",
+        "rk_truckChimSmkW1TS"
+      ],
+      "models": "models/course_07.list",
+      "sky": "models/course_07_sky.list"
+    },
+    {
+      "name": "Wii Daisy Circuit",
+      "id": 9,
+      "key": "senior_course",
+      "prefix": "course_09",
+      "archive": "Race/Course/senior_course.szs",
+      "archive_sha256": "c46463eee305f537b9d091577c89435abc619525e34f02156f3f90351524c8db",
+      "map": {
+        "index": 8,
+        "name": "Daisy Circuit",
+        "archive": "Race/Course/senior_course.szs",
+        "texture": "textures/race_map_08.t3x",
+        "frame": [
+          -37755.078125,
+          -20587.9970703125,
+          33420.916015625,
+          50587.9970703125
+        ],
+        "size": [
+          1024,
+          1024
+        ],
+        "roadWidth": 5249.669153039771,
+        "unitsPerPixel": 64.0,
+        "overview": "textures/race_map_08_overview.t3x",
+        "overviewSize": [
+          256,
+          256
+        ],
+        "startLeft": [
+          -108.59536743164062,
+          11412.5
+        ],
+        "startRight": [
+          -108.59536743164062,
+          8637.5
+        ],
+        "startCheckpoint": [
+          [
+            -108.59536743164062,
+            13750.0
+          ],
+          [
+            -108.59536743164062,
+            7000.0
+          ]
+        ],
+        "t3xBytes": 557098,
+        "stats": {
+          "parts": 1,
+          "triangles": 21054,
+          "coverage": 0.9009292125701904,
+          "cutPixels": 0.19071435928344727
+        },
+        "sources": {
+          "assets/courses/senior_course/course.kcl": "e39d6510a189eff859ddc522d1b5d8e58f040244bc1b9e4fa78a4fd7284fd11a",
+          "assets/courses/senior_course/course.kmp": "f721f40bf50ad153b216fa9868624a3ae55868f33c6c962ff7723907900a1918",
+          "sd-card/3ds/mkw-3ds/models/course_09_000.gmdl": "ebcb599d61c276cbf1e52989c964098335e0e5cb28f29f196f31ef0f06355240"
+        }
+      },
+      "effect_roots": [
+        "rk_stoneTile"
+      ],
+      "models": "models/course_09.list",
+      "sky": "models/course_09_sky.list"
+    },
+    {
+      "name": "Wii Koopa Cape",
+      "id": 15,
+      "key": "water_course",
+      "prefix": "course_15",
+      "archive": "Race/Course/water_course.szs",
+      "archive_sha256": "5c564aeb9a97a1be904f84eac4bb9f0a1e2cc1ab2e66b5213d64bced3eff497f",
+      "map": {
+        "index": 9,
+        "name": "Koopa Cape",
+        "archive": "Race/Course/water_course.szs",
+        "texture": "textures/race_map_09.t3x",
+        "frame": [
+          -56072.748046875,
+          -65976.88671875,
+          52169.482421875,
+          42265.34375
+        ],
+        "size": [
+          1024,
+          1024
+        ],
+        "roadWidth": 2973.505090672747,
+        "unitsPerPixel": 89.84950771331786,
+        "overview": "textures/race_map_09_overview.t3x",
+        "overviewSize": [
+          256,
+          256
+        ],
+        "startLeft": [
+          -5509.6998542995625,
+          15141.665077139478
+        ],
+        "startRight": [
+          -2149.4554560950037,
+          15141.233481310923
+        ],
+        "startCheckpoint": [
+          [
+            -6725.90771484375,
+            15141.8212890625
+          ],
+          [
+            -1259.241455078125,
+            15141.119140625
+          ]
+        ],
+        "t3xBytes": 557098,
+        "stats": {
+          "parts": 1,
+          "triangles": 21360,
+          "coverage": 0.6879076957702637,
+          "cutPixels": 0.07354116439819336
+        },
+        "sources": {
+          "assets/courses/water_course/course.kcl": "c1c7fb42f9cb00746bd8b72ee3de1577147a16be8eb5754a818a80c8e186777a",
+          "assets/courses/water_course/course.kmp": "9e4d6165d609f9a8ef978607191ec5ee4a6f0e0dd07014ce528162cc0a71d85f",
+          "sd-card/3ds/mkw-3ds/models/course_15_000.gmdl": "2f8075905706507456d69755bae13b0f6809ad604261b85221bedce01d6d4cdd"
+        }
+      },
+      "effect_roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_epropeller",
+        "rk_epropellerS",
+        "rk_weed",
+        "rk_stone"
+      ],
+      "models": "models/course_15.list",
+      "sky": "models/course_15_sky.list"
+    },
+    {
+      "name": "Wii Maple Treeway",
+      "id": 11,
+      "key": "treehouse_course",
+      "prefix": "course_11",
+      "archive": "Race/Course/treehouse_course.szs",
+      "archive_sha256": "9dea045c6198ebc79b70d0e8f6a8f8549ba81e4fe2e10953676da0490f9cc3c0",
+      "map": {
+        "index": 10,
+        "name": "Maple Treeway",
+        "archive": "Race/Course/treehouse_course.szs",
+        "texture": "textures/race_map_10.t3x",
+        "frame": [
+          -38281.38671875,
+          -61492.76171875,
+          23621.919921875,
+          62313.8515625
+        ],
+        "size": [
+          512,
+          1024
+        ],
+        "roadWidth": 5876.824579754917,
+        "unitsPerPixel": 102.7691614151001,
+        "overview": "textures/race_map_10_overview.t3x",
+        "overviewSize": [
+          128,
+          256
+        ],
+        "startLeft": [
+          9219.221089336159,
+          -28197.3359375
+        ],
+        "startRight": [
+          12183.773172669491,
+          -28197.3359375
+        ],
+        "startCheckpoint": [
+          [
+            7850.0,
+            -28197.3359375
+          ],
+          [
+            12296.828125,
+            -28197.3359375
+          ]
+        ],
+        "t3xBytes": 278570,
+        "stats": {
+          "parts": 1,
+          "triangles": 21546,
+          "coverage": 0.6268858909606934,
+          "cutPixels": 0.20659255981445312
+        },
+        "sources": {
+          "assets/courses/treehouse_course/course.kcl": "d5dc5ce0d165291a88691b4a6a663283926c164227fdeb72fe7782a4fed5c329",
+          "assets/courses/treehouse_course/course.kmp": "86cfb64bae77faf9b7090c4c1e588d47cb1cd5ffddd9e0b531fa683cb7eac445",
+          "sd-card/3ds/mkw-3ds/models/course_11_000.gmdl": "cfaaed411cdbdb693292917b70e7f4a7b45691151080612bc66cd7d54a580b87"
+        }
+      },
+      "effect_roots": [
+        "rk_dkCannon",
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_hanaSmk",
+        "rk_leaf_effect",
+        "rk_leaf_effectDash",
+        "rk_karehayamaS",
+        "rk_karehayama0S",
+        "rk_truckChimSmkWCalc",
+        "rk_truckChimSmkW_A",
+        "rk_truckChimSmkW_B",
+        "rk_truckChimSmkW1T",
+        "rk_truckChimSmkW1TS",
+        "rk_weed"
+      ],
+      "models": "models/course_11.list",
+      "sky": "models/course_11_sky.list"
+    },
+    {
+      "name": "Wii Grumble Volcano",
+      "id": 3,
+      "key": "volcano_course",
+      "prefix": "course_03",
+      "archive": "Race/Course/volcano_course.szs",
+      "archive_sha256": "911c60e67ae8d64fabf73694a38798253df45d2632f80156a8e88b65b46d278f",
+      "map": {
+        "index": 11,
+        "name": "Grumble Volcano",
+        "archive": "Race/Course/volcano_course.szs",
+        "texture": "textures/race_map_11.t3x",
+        "frame": [
+          -28145.81640625,
+          -14965.673828125,
+          27847.30859375,
+          97020.576171875
+        ],
+        "size": [
+          512,
+          1024
+        ],
+        "roadWidth": 2752.053689315675,
+        "unitsPerPixel": 92.95733642578125,
+        "overview": "textures/race_map_11_overview.t3x",
+        "overviewSize": [
+          128,
+          256
+        ],
+        "startLeft": [
+          -20646.426895015495,
+          40201.16154845687
+        ],
+        "startRight": [
+          -16244.34166774277,
+          40203.023764365964
+        ],
+        "startCheckpoint": [
+          [
+            -23835.4375,
+            40199.8125
+          ],
+          [
+            -11729.703125,
+            40204.93359375
+          ]
+        ],
+        "t3xBytes": 278570,
+        "stats": {
+          "parts": 1,
+          "triangles": 13674,
+          "coverage": 1.0,
+          "cutPixels": 0.12005949020385742
+        },
+        "sources": {
+          "assets/courses/volcano_course/course.kcl": "93c20a51d8104b1bcbcff9e70d8917b7b09ff4719a9970340bc2aec72f0f7e85",
+          "assets/courses/volcano_course/course.kmp": "7fa7061057f58f4a2d3926def527f41c907af1014c74ea3b747fadea8fbaa6c2",
+          "sd-card/3ds/mkw-3ds/models/course_03_000.gmdl": "7c39b0a3f1090128faba8595e5d1e4c768a2cc1b71f42f7c98927e63b563a426"
+        }
+      },
+      "effect_roots": [
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_pochaYogan",
+        "rk_pochaYoganS",
+        "rk_volcTail",
+        "rk_volcFire_L",
+        "rk_volcErupt",
+        "rk_volcBrk",
+        "rk_stoneVolc"
+      ],
+      "models": "models/course_03.list",
+      "sky": "models/course_03_sky.list"
+    },
+    {
+      "name": "Wii Dry Dry Ruins",
+      "id": 14,
+      "key": "desert_course",
+      "prefix": "course_14",
+      "archive": "Race/Course/desert_course.szs",
+      "archive_sha256": "6a9b8ea1ac097ab29000ec298ec1ab9e34c4b1a88a221c000f5d33ed187f3c5d",
+      "map": {
+        "index": 12,
+        "name": "Dry Dry Ruins",
+        "archive": "Race/Course/desert_course.szs",
+        "texture": "textures/race_map_12.t3x",
+        "frame": [
+          -28649.283203125,
+          -43283.287109375,
+          35612.75,
+          85240.779296875
+        ],
+        "size": [
+          512,
+          1024
+        ],
+        "roadWidth": 4959.578551105798,
+        "unitsPerPixel": 106.68501605987548,
+        "overview": "textures/race_map_12_overview.t3x",
+        "overviewSize": [
+          128,
+          256
+        ],
+        "startLeft": [
+          -9727.574306841978,
+          -4883.956812278511
+        ],
+        "startRight": [
+          -6476.437805265672,
+          -4881.270510329414
+        ],
+        "startCheckpoint": [
+          [
+            -18918.287109375,
+            -4891.55078125
+          ],
+          [
+            -1937.35107421875,
+            -4877.52001953125
+          ]
+        ],
+        "t3xBytes": 278570,
+        "stats": {
+          "parts": 1,
+          "triangles": 17546,
+          "coverage": 0.25328588485717773,
+          "cutPixels": 0.13907861709594727
+        },
+        "sources": {
+          "assets/courses/desert_course/course.kcl": "b9734ca91ccdf01be0b99d875fa94e3598432ef239570195dd459abaa46421f3",
+          "assets/courses/desert_course/course.kmp": "37e50c26e3f2e5930d869c67aace419cff889dca51f28db8a73b36854f969120",
+          "sd-card/3ds/mkw-3ds/models/course_14_000.gmdl": "603875b7f6426aa98db1e3da2a26094bcec70eb11b6e8717f98a8e9277c98824"
+        }
+      },
+      "effect_roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_sanbo"
+      ],
+      "models": "models/course_14.list",
+      "sky": "models/course_14_sky.list"
+    },
+    {
+      "name": "Wii Moonview Highway",
+      "id": 10,
+      "key": "ridgehighway_course",
+      "prefix": "course_10",
+      "archive": "Race/Course/ridgehighway_course.szs",
+      "archive_sha256": "cf1ac8cd7ad352256d66b9ed07633cdcd266c7ba867c001348d53d08189da015",
+      "map": {
+        "index": 13,
+        "name": "Moonview Highway",
+        "archive": "Race/Course/ridgehighway_course.szs",
+        "texture": "textures/race_map_13.t3x",
+        "frame": [
+          -10901.8984375,
+          -43307.59375,
+          44651.8984375,
+          67800.0
+        ],
+        "size": [
+          512,
+          1024
+        ],
+        "roadWidth": 7693.783762533162,
+        "unitsPerPixel": 92.22798309326171,
+        "overview": "textures/race_map_13_overview.t3x",
+        "overviewSize": [
+          128,
+          256
+        ],
+        "startLeft": [
+          -1787.5,
+          7500.0
+        ],
+        "startRight": [
+          1787.499999999999,
+          7500.0
+        ],
+        "startCheckpoint": [
+          [
+            -4650.0,
+            7500.0
+          ],
+          [
+            3750.0,
+            7500.0
+          ]
+        ],
+        "t3xBytes": 278570,
+        "stats": {
+          "parts": 1,
+          "triangles": 20717,
+          "coverage": 0.9584779739379883,
+          "cutPixels": 0.2928628921508789
+        },
+        "sources": {
+          "assets/courses/ridgehighway_course/course.kcl": "0f75fcf76506b2aee86134b340a1971b1eab7bb84bf363ba284815c2a09b9a87",
+          "assets/courses/ridgehighway_course/course.kmp": "ba398786ff57fbc5232e89e73cc3f3a9c96a1004986bd3aa4772b1fc3ad9eecf",
+          "sd-card/3ds/mkw-3ds/models/course_10_000.gmdl": "7324b940a111410a5f66f2ee054646efe3bd8493a200600cbd7ce2b713a3849d"
+        }
+      },
+      "effect_roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ],
+      "models": "models/course_10.list",
+      "sky": "models/course_10_sky.list"
+    },
+    {
+      "name": "Wii Bowser's Castle",
+      "id": 12,
+      "key": "koopa_course",
+      "prefix": "course_12",
+      "archive": "Race/Course/koopa_course.szs",
+      "archive_sha256": "1632a2b63e30f5b3b46f8f36f48d505e7e6a4088c1a02794ca11588f32b8cb47",
+      "map": {
+        "index": 14,
+        "name": "Bowser's Castle",
+        "archive": "Race/Course/koopa_course.szs",
+        "texture": "textures/race_map_14.t3x",
+        "frame": [
+          -31796.89453125,
+          -70117.923828125,
+          41644.2734375,
+          76764.412109375
+        ],
+        "size": [
+          512,
+          1024
+        ],
+        "roadWidth": 3578.472684239535,
+        "unitsPerPixel": 110.0,
+        "overview": "textures/race_map_14_overview.t3x",
+        "overviewSize": [
+          128,
+          256
+        ],
+        "startLeft": [
+          15030.627885521732,
+          25211.963510882208
+        ],
+        "startRight": [
+          17980.863785544134,
+          25202.65293898242
+        ],
+        "startCheckpoint": [
+          [
+            -2583.280517578125,
+            25267.55078125
+          ],
+          [
+            38394.99609375,
+            25138.228515625
+          ]
+        ],
+        "t3xBytes": 278570,
+        "stats": {
+          "parts": 1,
+          "triangles": 23683,
+          "coverage": 0.7130823135375977,
+          "cutPixels": 0.11545038223266602
+        },
+        "sources": {
+          "assets/courses/koopa_course/course.kcl": "2505074d150fc7cf623a4d4f15b95357c7c05ba3b21fe1c1769c9e483040a79d",
+          "assets/courses/koopa_course/course.kmp": "aab57e87d771ee572e9d4a6c7595448810e8d050ad18a9b8e8759e8d11b907aa",
+          "sd-card/3ds/mkw-3ds/models/course_12_000.gmdl": "5380dbc5ed127839ef1bfb31e30cf0bbcd5d23761b7ffcc946519954f0564ab1"
+        }
+      },
+      "effect_roots": [
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_koopaBallS",
+        "rk_dossun",
+        "rk_pochaYogan",
+        "rk_pochaYoganS",
+        "rk_weed",
+        "rk_mud"
+      ],
+      "models": "models/course_12.list",
+      "sky": "models/course_12_sky.list"
+    },
+    {
+      "name": "Wii Rainbow Road",
+      "id": 13,
+      "key": "rainbow_course",
+      "prefix": "course_13",
+      "archive": "Race/Course/rainbow_course.szs",
+      "archive_sha256": "a43ffa55fb7067760ef694927b4fd66339ad98660a8230116a52185e265e0d6d",
+      "map": {
+        "index": 15,
+        "name": "Rainbow Road",
+        "archive": "Race/Course/rainbow_course.szs",
+        "texture": "textures/race_map_15.t3x",
+        "frame": [
+          -65100.0,
+          -57250.0,
+          24950.0,
+          32800.0
+        ],
+        "size": [
+          1024,
+          1024
+        ],
+        "roadWidth": 2244.548545189024,
+        "unitsPerPixel": 74.74853515625,
+        "overview": "textures/race_map_15_overview.t3x",
+        "overviewSize": [
+          256,
+          256
+        ],
+        "startLeft": [
+          -30100.0,
+          -36462.5
+        ],
+        "startRight": [
+          -30100.0,
+          -34112.5
+        ],
+        "startCheckpoint": [
+          [
+            -30100.0,
+            -36700.0
+          ],
+          [
+            -30100.0,
+            -33900.0
+          ]
+        ],
+        "t3xBytes": 557098,
+        "stats": {
+          "parts": 1,
+          "triangles": 19648,
+          "coverage": 1.0,
+          "cutPixels": 0.10383439064025879
+        },
+        "sources": {
+          "assets/courses/rainbow_course/course.kcl": "16a54b2f1cc6dbaf9db9631a1c5223107186117ecf1bd2b8dc1bc0e456d16f5d",
+          "assets/courses/rainbow_course/course.kmp": "02f5e6d53a330dd60e333ef59f3aee5b2efb31a73f24f1fa7236f677c3341472",
+          "sd-card/3ds/mkw-3ds/models/course_13_000.gmdl": "159f784275586b551bc07dd3d2957ababe6d9f8af8a142377f4d7c75f2365cbd"
+        }
+      },
+      "effect_roots": [
+        "rk_StarRing",
+        "rk_entry"
+      ],
+      "models": "models/course_13.list",
+      "sky": "models/course_13_sky.list"
+    },
+    {
+      "name": "GCN Peach Beach",
+      "id": 16,
+      "key": "old_peach_gc",
+      "prefix": "course_16",
+      "archive": "Race/Course/old_peach_gc.szs",
+      "archive_sha256": "18d9dd1ed366153e02b3739735b400f7f7d6f8a34362d3ae4ac68a70a2764d3d",
+      "map": {
+        "index": 16,
+        "name": "GCN Peach Beach",
+        "archive": "Race/Course/old_peach_gc.szs",
+        "texture": "textures/race_map_16.t3x",
+        "frame": [
+          -39980.455078125,
+          -43378.4140625,
+          47920.208984375,
+          44522.25
+        ],
+        "size": [
+          1024,
+          1024
+        ],
+        "roadWidth": 14721.785162952026,
+        "unitsPerPixel": 72.96441841125488,
+        "overview": "textures/race_map_16_overview.t3x",
+        "overviewSize": [
+          256,
+          256
+        ],
+        "startLeft": [
+          -12513.027389526367,
+          -4534.836133003235
+        ],
+        "startRight": [
+          -10037.927688598633,
+          -4536.54936504364
+        ],
+        "startCheckpoint": [
+          [
+            -16075.6708984375,
+            -4532.3701171875
+          ],
+          [
+            -9675.4130859375,
+            -4536.80029296875
+          ]
+        ],
+        "t3xBytes": 557098,
+        "stats": {
+          "parts": 1,
+          "triangles": 11983,
+          "coverage": 0.9391961097717285,
+          "cutPixels": 0.48657894134521484
+        },
+        "sources": {
+          "assets/courses/old_peach_gc/course.kcl": "d4dac46b44d69872921e72f42559dafca62c9e279c50eb0b4c188067696574af",
+          "assets/courses/old_peach_gc/course.kmp": "14d5d3dd057a5fd04cdc9d1d856a7189c3a4721533b2745e6f0f0328b585305f",
+          "sd-card/3ds/mkw-3ds/models/course_16_000.gmdl": "8c6a5738485a55a07acf94bd618a0a04b946eb292908fe2ac45a85d714e6000b"
+        }
+      },
+      "effect_roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ],
+      "models": "models/course_16.list",
+      "sky": "models/course_16_sky.list"
+    },
+    {
+      "name": "DS Yoshi Falls",
+      "id": 20,
+      "key": "old_falls_ds",
+      "prefix": "course_20",
+      "archive": "Race/Course/old_falls_ds.szs",
+      "archive_sha256": "c87a0b94dafa3b0a0db53d30498491079665daece85e41efcb2017e1d9bf24ea",
+      "map": {
+        "index": 17,
+        "name": "DS Yoshi Falls",
+        "archive": "Race/Course/old_falls_ds.szs",
+        "texture": "textures/race_map_17.t3x",
+        "frame": [
+          -29262.759765625,
+          -38853.0546875,
+          38376.29296875,
+          28785.998046875
+        ],
+        "size": [
+          1024,
+          1024
+        ],
+        "roadWidth": 26714.24475970171,
+        "unitsPerPixel": 64.0,
+        "overview": "textures/race_map_17_overview.t3x",
+        "overviewSize": [
+          256,
+          256
+        ],
+        "startLeft": [
+          -14438.93820955156,
+          -8126.00077187317
+        ],
+        "startRight": [
+          -10833.204365142894,
+          -8126.000442540618
+        ],
+        "startCheckpoint": [
+          [
+            -16680.001953125,
+            -8126.0009765625
+          ],
+          [
+            -5987.99951171875,
+            -8126.0
+          ]
+        ],
+        "t3xBytes": 557098,
+        "stats": {
+          "parts": 1,
+          "triangles": 10787,
+          "coverage": 0.8786036968231201,
+          "cutPixels": 0.6319077014923096
+        },
+        "sources": {
+          "assets/courses/old_falls_ds/course.kcl": "45103d0644acc48f197ab1f4295966bcdc779b8cace47cb3613982b9982c6c54",
+          "assets/courses/old_falls_ds/course.kmp": "8e2b3ed4edc75365ae3da1980fba7cca602142a118b2f9798d3d69ab2a64569a",
+          "sd-card/3ds/mkw-3ds/models/course_20_000.gmdl": "7e67830135eef1f1decf33db5922e838222373e118008464be3eb2a50db2533c"
+        }
+      },
+      "effect_roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS"
+      ],
+      "models": "models/course_20.list",
+      "sky": "models/course_20_sky.list"
+    },
+    {
+      "name": "SNES Ghost Valley 2",
+      "id": 25,
+      "key": "old_obake_sfc",
+      "prefix": "course_25",
+      "archive": "Race/Course/old_obake_sfc.szs",
+      "archive_sha256": "ceb9626b02f962cbd7069d732f97408f4834af3d4351a7fb1191f0bd6609c92e",
+      "map": {
+        "index": 18,
+        "name": "SNES Ghost Valley 2",
+        "archive": "Race/Course/old_obake_sfc.szs",
+        "texture": "textures/race_map_18.t3x",
+        "frame": [
+          -33973.5546875,
+          -25391.8486328125,
+          12146.1953125,
+          20727.9013671875
+        ],
+        "size": [
+          1024,
+          1024
+        ],
+        "roadWidth": 4015.2550288061484,
+        "unitsPerPixel": 64.0,
+        "overview": "textures/race_map_18_overview.t3x",
+        "overviewSize": [
+          256,
+          256
+        ],
+        "startLeft": [
+          -30463.18009996118,
+          -7533.0
+        ],
+        "startRight": [
+          -27254.425441576088,
+          -7533.0
+        ],
+        "startCheckpoint": [
+          [
+            -30851.740234375,
+            -7533.0
+          ],
+          [
+            -26815.728515625,
+            -7533.0
+          ]
+        ],
+        "t3xBytes": 557098,
+        "stats": {
+          "parts": 1,
+          "triangles": 2104,
+          "coverage": 0.2671990394592285,
+          "cutPixels": 0.2671337127685547
+        },
+        "sources": {
+          "assets/courses/old_obake_sfc/course.kcl": "64b0cffb4353d035d44c9a39feb609505bc9be230ea7f707426274d3d4ef95ed",
+          "assets/courses/old_obake_sfc/course.kmp": "1004894b3c0529f6cfdaf20f2dc931bda0967362ae154ce64528fcacfba10ca0",
+          "sd-card/3ds/mkw-3ds/models/course_25_000.gmdl": "3593c3fdbeb313104a90cc1047600b0fc0c502afcf8a86e521e5b22a37a1a2e2"
+        }
+      },
+      "effect_roots": [],
+      "models": "models/course_25.list",
+      "sky": "models/course_25_sky.list"
+    },
+    {
+      "name": "N64 Mario Raceway",
+      "id": 26,
+      "key": "old_mario_64",
+      "prefix": "course_26",
+      "archive": "Race/Course/old_mario_64.szs",
+      "archive_sha256": "f96bcf8aa58b6146d25bd4bd9ec07a7034151fdcf148769c2c7761a28bad6959",
+      "map": {
+        "index": 19,
+        "name": "N64 Mario Raceway",
+        "archive": "Race/Course/old_mario_64.szs",
+        "texture": "textures/race_map_19.t3x",
+        "frame": [
+          -50000.0,
+          -47400.0,
+          43700.0,
+          46300.0
+        ],
+        "size": [
+          1024,
+          1024
+        ],
+        "roadWidth": 3104.540893563987,
+        "unitsPerPixel": 77.7783203125,
+        "overview": "textures/race_map_19_overview.t3x",
+        "overviewSize": [
+          256,
+          256
+        ],
+        "startLeft": [
+          -30637.5,
+          -10600.0
+        ],
+        "startRight": [
+          -27637.5,
+          -10600.0
+        ],
+        "startCheckpoint": [
+          [
+            -37200.0,
+            -10600.0
+          ],
+          [
+            -26200.0,
+            -10600.0
+          ]
+        ],
+        "t3xBytes": 557098,
+        "stats": {
+          "parts": 1,
+          "triangles": 9919,
+          "coverage": 0.966810941696167,
+          "cutPixels": 0.08919024467468262
+        },
+        "sources": {
+          "assets/courses/old_mario_64/course.kcl": "8a7ee82d40c30ba5f4d56746558b3266263caa3e2e09890f13242c51844f6c86",
+          "assets/courses/old_mario_64/course.kmp": "230839bc5bfeaad7f7a93f1e6a0af813f9ef04e6483f268c0cff037749e189b0",
+          "sd-card/3ds/mkw-3ds/models/course_26_000.gmdl": "922bf28ffae67bf707a3bbb13b096ee8275c8e14de226cdd68e73b6e9ea0ab27"
+        }
+      },
+      "effect_roots": [
+        "rk_weed"
+      ],
+      "models": "models/course_26.list",
+      "sky": "models/course_26_sky.list"
+    },
+    {
+      "name": "N64 Sherbet Land",
+      "id": 27,
+      "key": "old_sherbet_64",
+      "prefix": "course_27",
+      "archive": "Race/Course/old_sherbet_64.szs",
+      "archive_sha256": "45a1da566b62013e18ff0b6409e61323a8d3314a9ff49cf007bee90fc4652812",
+      "map": {
+        "index": 20,
+        "name": "N64 Sherbet Land",
+        "archive": "Race/Course/old_sherbet_64.szs",
+        "texture": "textures/race_map_20.t3x",
+        "frame": [
+          -36242.93359375,
+          -43092.77734375,
+          49445.81640625,
+          42595.97265625
+        ],
+        "size": [
+          1024,
+          1024
+        ],
+        "roadWidth": 5487.79267782219,
+        "unitsPerPixel": 71.12835693359375,
+        "overview": "textures/race_map_20_overview.t3x",
+        "overviewSize": [
+          256,
+          256
+        ],
+        "startLeft": [
+          32960.55523003472,
+          993.7300431993273
+        ],
+        "startRight": [
+          36246.032829378855,
+          993.7300925549166
+        ],
+        "startCheckpoint": [
+          [
+            32847.6953125,
+            993.7300415039062
+          ],
+          [
+            36910.65234375,
+            993.7301025390625
+          ]
+        ],
+        "t3xBytes": 557098,
+        "stats": {
+          "parts": 1,
+          "triangles": 7529,
+          "coverage": 0.9999957084655762,
+          "cutPixels": 0.19768977165222168
+        },
+        "sources": {
+          "assets/courses/old_sherbet_64/course.kcl": "367b305025fe91460d4acf997d5028432f72cf08742b16a2cb68d7f3df9572ff",
+          "assets/courses/old_sherbet_64/course.kmp": "b31170fc1304e662df648567a0c5a99d303346034cc97e241c0a94198fee3847",
+          "sd-card/3ds/mkw-3ds/models/course_27_000.gmdl": "eae4322374d73799295c36884539b75802e80722410a7b21fd9627aad00af829"
+        }
+      },
+      "effect_roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_s",
+        "rk_pgnSlider_s",
+        "rk_pgnSpin_m_l"
+      ],
+      "models": "models/course_27.list",
+      "sky": "models/course_27_sky.list"
+    },
+    {
+      "name": "GBA Shy Guy Beach",
+      "id": 31,
+      "key": "old_heyho_gba",
+      "prefix": "course_31",
+      "archive": "Race/Course/old_heyho_gba.szs",
+      "archive_sha256": "e5fc7b0f1c90e90bae2c8f296b09a5862b9e34a4209a992590c6bdb1ea0c7b92",
+      "map": {
+        "index": 21,
+        "name": "GBA Shy Guy Beach",
+        "archive": "Race/Course/old_heyho_gba.szs",
+        "texture": "textures/race_map_21.t3x",
+        "frame": [
+          -38826.29296875,
+          -33689.76953125,
+          31962.62109375,
+          37099.14453125
+        ],
+        "size": [
+          1024,
+          1024
+        ],
+        "roadWidth": 3744.9712444840256,
+        "unitsPerPixel": 64.0,
+        "overview": "textures/race_map_21_overview.t3x",
+        "overviewSize": [
+          256,
+          256
+        ],
+        "startLeft": [
+          17571.806809688213,
+          9547.422246494163
+        ],
+        "startRight": [
+          22627.175670024204,
+          9552.398372989037
+        ],
+        "startCheckpoint": [
+          [
+            14255.78515625,
+            9544.158203125
+          ],
+          [
+            25242.453125,
+            9554.97265625
+          ]
+        ],
+        "t3xBytes": 557098,
+        "stats": {
+          "parts": 1,
+          "triangles": 4464,
+          "coverage": 0.9777379035949707,
+          "cutPixels": 0.15439963340759277
+        },
+        "sources": {
+          "assets/courses/old_heyho_gba/course.kcl": "9b9a37f02e2efc63bf9407533d5f342192adb0daee2b30cc91eea9d637dace65",
+          "assets/courses/old_heyho_gba/course.kmp": "b1539d9ae5bc38122fedb6160ff93c088bb969914004e6d89cb61594b03b1e48",
+          "sd-card/3ds/mkw-3ds/models/course_31_000.gmdl": "4392d79be03028722315f6dd175f3a3274edfe8c79b2257c4b8f5a62703dcdf2"
+        }
+      },
+      "effect_roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_crabHide",
+        "rk_crabPocha",
+        "rk_crab",
+        "rk_weed"
+      ],
+      "models": "models/course_31.list",
+      "sky": "models/course_31_sky.list"
+    },
+    {
+      "name": "DS Delfino Square",
+      "id": 23,
+      "key": "old_town_ds",
+      "prefix": "course_23",
+      "archive": "Race/Course/old_town_ds.szs",
+      "archive_sha256": "d4e4b85642351971d8f9efd33366dea89bb019a421a10c43c5a9d59c3ff7dd2e",
+      "map": {
+        "index": 22,
+        "name": "DS Delfino Square",
+        "archive": "Race/Course/old_town_ds.szs",
+        "texture": "textures/race_map_22.t3x",
+        "frame": [
+          -42680.87890625,
+          -42415.92578125,
+          47837.4921875,
+          48102.4453125
+        ],
+        "size": [
+          1024,
+          1024
+        ],
+        "roadWidth": 3862.9664964626354,
+        "unitsPerPixel": 75.1373197555542,
+        "overview": "textures/race_map_22_overview.t3x",
+        "overviewSize": [
+          256,
+          256
+        ],
+        "startLeft": [
+          -32530.5673828125,
+          12650.657810512086
+        ],
+        "startRight": [
+          -27944.4873046875,
+          12651.70915831743
+        ],
+        "startCheckpoint": [
+          [
+            -35400.0,
+            12650.0
+          ],
+          [
+            -25551.205078125,
+            12652.2578125
+          ]
+        ],
+        "t3xBytes": 557098,
+        "stats": {
+          "parts": 1,
+          "triangles": 15884,
+          "coverage": 0.862982988357544,
+          "cutPixels": 0.19688749313354492
+        },
+        "sources": {
+          "assets/courses/old_town_ds/course.kcl": "c6b286525a93425e911e3d2abfcad9964a110a2db9278aca3721fdd4e2fcdeee",
+          "assets/courses/old_town_ds/course.kmp": "d32d13d79d84128bad426425b07a5096f310725f148e7d8b95d6a2bf71bcf7e3",
+          "sd-card/3ds/mkw-3ds/models/course_23_000.gmdl": "ac3306e207a7f5b4963cce15226181d312eb7bd81b4c7e4d82f8b08c1ecd9c2b"
+        }
+      },
+      "effect_roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_woodbox",
+        "rk_weed",
+        "rk_mud"
+      ],
+      "models": "models/course_23.list",
+      "sky": "models/course_23_sky.list"
+    },
+    {
+      "name": "GCN Waluigi Stadium",
+      "id": 18,
+      "key": "old_waluigi_gc",
+      "prefix": "course_18",
+      "archive": "Race/Course/old_waluigi_gc.szs",
+      "archive_sha256": "81ace19f152f182399d822f83705b1719abcd356c69d93454de65ae7d565464a",
+      "map": {
+        "index": 23,
+        "name": "GCN Waluigi Stadium",
+        "archive": "Race/Course/old_waluigi_gc.szs",
+        "texture": "textures/race_map_23.t3x",
+        "frame": [
+          -22600.0,
+          -46150.48828125,
+          25383.61328125,
+          49816.73828125
+        ],
+        "size": [
+          512,
+          1024
+        ],
+        "roadWidth": 4954.051581904252,
+        "unitsPerPixel": 79.6602954864502,
+        "overview": "textures/race_map_23_overview.t3x",
+        "overviewSize": [
+          128,
+          256
+        ],
+        "startLeft": [
+          -1502.7459026518322,
+          4460.0
+        ],
+        "startRight": [
+          1512.6128096807565,
+          4460.0
+        ],
+        "startCheckpoint": [
+          [
+            -1892.229736328125,
+            4460.0
+          ],
+          [
+            2329.2724609375,
+            4460.0
+          ]
+        ],
+        "t3xBytes": 278570,
+        "stats": {
+          "parts": 1,
+          "triangles": 11825,
+          "coverage": 0.8693828582763672,
+          "cutPixels": 0.2635517120361328
+        },
+        "sources": {
+          "assets/courses/old_waluigi_gc/course.kcl": "5fb644a25674d7f3770e5bc1ef8bfb03a8f336e41b023feeb2ac9437170bcf78",
+          "assets/courses/old_waluigi_gc/course.kmp": "5aecd63f926bbc7ed4c04786ff7ceb1b1d38e4761c0ce687cf4fbef041be1688",
+          "sd-card/3ds/mkw-3ds/models/course_18_000.gmdl": "2ee56d85de1898aeef7a263f549f5a9a3081d028d2cc7af6055606f016d69aa4"
+        }
+      },
+      "effect_roots": [
+        "rk_mud"
+      ],
+      "models": "models/course_18.list",
+      "sky": "models/course_18_sky.list"
+    },
+    {
+      "name": "DS Desert Hills",
+      "id": 21,
+      "key": "old_desert_ds",
+      "prefix": "course_21",
+      "archive": "Race/Course/old_desert_ds.szs",
+      "archive_sha256": "c94d637c2685441d80d2cb29b56e00ee11380ff682e9350556916f9ccb2c0934",
+      "map": {
+        "index": 24,
+        "name": "DS Desert Hills",
+        "archive": "Race/Course/old_desert_ds.szs",
+        "texture": "textures/race_map_24.t3x",
+        "frame": [
+          -44282.9072265625,
+          -51647.265625,
+          47876.8505859375,
+          40512.4921875
+        ],
+        "size": [
+          1024,
+          1024
+        ],
+        "roadWidth": 4528.844170166545,
+        "unitsPerPixel": 76.4997989654541,
+        "overview": "textures/race_map_24_overview.t3x",
+        "overviewSize": [
+          256,
+          256
+        ],
+        "startLeft": [
+          -17384.882054044174,
+          -10262.154256146327
+        ],
+        "startRight": [
+          -14432.369971975897,
+          -10291.786639143957
+        ],
+        "startCheckpoint": [
+          [
+            -30408.462890625,
+            -10131.4453125
+          ],
+          [
+            -4011.003173828125,
+            -10396.37890625
+          ]
+        ],
+        "t3xBytes": 557098,
+        "stats": {
+          "parts": 1,
+          "triangles": 8937,
+          "coverage": 0.6759233474731445,
+          "cutPixels": 0.09958672523498535
+        },
+        "sources": {
+          "assets/courses/old_desert_ds/course.kcl": "163b0c9652ff73b8353e35a7278830edcb3cc66b42ee395fbb38a8da689910d8",
+          "assets/courses/old_desert_ds/course.kmp": "ff0b9c02df0a8385d892808b39f3a447fc7971d166c9e0caf2dc3a1d94b26e32",
+          "sd-card/3ds/mkw-3ds/models/course_21_000.gmdl": "a975bb7076b127b9efc87edb2554a96efae62eaef73270787677936697b6ab65"
+        }
+      },
+      "effect_roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_sanbo"
+      ],
+      "models": "models/course_21.list",
+      "sky": "models/course_21_sky.list"
+    },
+    {
+      "name": "GBA Bowser Castle 3",
+      "id": 30,
+      "key": "old_koopa_gba",
+      "prefix": "course_30",
+      "archive": "Race/Course/old_koopa_gba.szs",
+      "archive_sha256": "04ca8740378e9de83d3e0abe9388cbd89a68f1c51a3d174e505fbc1f5ad968b6",
+      "map": {
+        "index": 25,
+        "name": "GBA Bowser Castle 3",
+        "archive": "Race/Course/old_koopa_gba.szs",
+        "texture": "textures/race_map_25.t3x",
+        "frame": [
+          -40375.0,
+          -31550.001953125,
+          32725.001953125,
+          41550.0
+        ],
+        "size": [
+          1024,
+          1024
+        ],
+        "roadWidth": 3583.7417118272283,
+        "unitsPerPixel": 64.0,
+        "overview": "textures/race_map_25_overview.t3x",
+        "overviewSize": [
+          256,
+          256
+        ],
+        "startLeft": [
+          24062.500366210938,
+          -13813.0
+        ],
+        "startRight": [
+          27062.501451280383,
+          -13813.0
+        ],
+        "startCheckpoint": [
+          [
+            23050.0,
+            -13813.0
+          ],
+          [
+            28450.001953125,
+            -13813.0
+          ]
+        ],
+        "t3xBytes": 557098,
+        "stats": {
+          "parts": 1,
+          "triangles": 4294,
+          "coverage": 1.0,
+          "cutPixels": 0.19118928909301758
+        },
+        "sources": {
+          "assets/courses/old_koopa_gba/course.kcl": "cdc309c0d295c5680824b4ee4693b9a06ed6ecfceddc2b6111f80f48a0b048f4",
+          "assets/courses/old_koopa_gba/course.kmp": "2cb68a58417c625be1478cc67a1100397e1b8041228cb10f5f267305090c28ac",
+          "sd-card/3ds/mkw-3ds/models/course_30_000.gmdl": "abb9235598562b61b2a0f55c5f0a0d919db51ef900a8e2393bc0409a08543773"
+        }
+      },
+      "effect_roots": [
+        "rk_dossun",
+        "rk_pochaYogan",
+        "rk_pochaYoganS"
+      ],
+      "models": "models/course_30.list",
+      "sky": "models/course_30_sky.list"
+    },
+    {
+      "name": "N64 DK's Jungle Parkway",
+      "id": 29,
+      "key": "old_donkey_64",
+      "prefix": "course_29",
+      "archive": "Race/Course/old_donkey_64.szs",
+      "archive_sha256": "1d34de18ffe45b6cdb6a73b04e99b01b44b8d3d41a6a8682e1ced0267b165db3",
+      "map": {
+        "index": 26,
+        "name": "N64 DK's Jungle Parkway",
+        "archive": "Race/Course/old_donkey_64.szs",
+        "texture": "textures/race_map_26.t3x",
+        "frame": [
+          -51600.0,
+          -46700.0,
+          33800.0,
+          38700.0
+        ],
+        "size": [
+          1024,
+          1024
+        ],
+        "roadWidth": 2805.3807737676616,
+        "unitsPerPixel": 70.888671875,
+        "overview": "textures/race_map_26_overview.t3x",
+        "overviewSize": [
+          256,
+          256
+        ],
+        "startLeft": [
+          8800.0,
+          7162.5
+        ],
+        "startRight": [
+          8800.0,
+          3987.5
+        ],
+        "startCheckpoint": [
+          [
+            8800.0,
+            8200.0
+          ],
+          [
+            8800.0,
+            1000.0
+          ]
+        ],
+        "t3xBytes": 557098,
+        "stats": {
+          "parts": 1,
+          "triangles": 11889,
+          "coverage": 0.5011143684387207,
+          "cutPixels": 0.10680341720581055
+        },
+        "sources": {
+          "assets/courses/old_donkey_64/course.kcl": "2f78b97d525693632cf1de3f905ad87765cc924e7965f58cac83151cf555f476",
+          "assets/courses/old_donkey_64/course.kmp": "884141d3fe08296e0cfbd6001aaa5c109806ed8c0b91db27a5d253b9ae68cae6",
+          "sd-card/3ds/mkw-3ds/models/course_29_000.gmdl": "30fd48c37d9c72bf450edcd99a512befbf69a56308e11b5dbb6b6f641da4813f"
+        }
+      },
+      "effect_roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed",
+        "rk_mud"
+      ],
+      "models": "models/course_29.list",
+      "sky": "models/course_29_sky.list"
+    },
+    {
+      "name": "GCN Mario Circuit",
+      "id": 17,
+      "key": "old_mario_gc",
+      "prefix": "course_17",
+      "archive": "Race/Course/old_mario_gc.szs",
+      "archive_sha256": "1c65b065f80ce494f55a7f94553c4f1576a6ef7a2a4d6bbb3d96b13e7990561e",
+      "map": {
+        "index": 27,
+        "name": "GCN Mario Circuit",
+        "archive": "Race/Course/old_mario_gc.szs",
+        "texture": "textures/race_map_27.t3x",
+        "frame": [
+          -40137.85546875,
+          -40393.109375,
+          43242.81640625,
+          42987.5625
+        ],
+        "size": [
+          1024,
+          1024
+        ],
+        "roadWidth": 6995.442174017582,
+        "unitsPerPixel": 69.21247177124023,
+        "overview": "textures/race_map_27_overview.t3x",
+        "overviewSize": [
+          256,
+          256
+        ],
+        "startLeft": [
+          16662.5,
+          -4200.0013559977215
+        ],
+        "startRight": [
+          19637.5,
+          -4200.001598103841
+        ],
+        "startCheckpoint": [
+          [
+            12000.0,
+            -4200.0009765625
+          ],
+          [
+            24000.0,
+            -4200.001953125
+          ]
+        ],
+        "t3xBytes": 557098,
+        "stats": {
+          "parts": 1,
+          "triangles": 12914,
+          "coverage": 0.5575399398803711,
+          "cutPixels": 0.2052774429321289
+        },
+        "sources": {
+          "assets/courses/old_mario_gc/course.kcl": "4b649bb738933060b13060dedf8b3f754a103f25d007f247b5d8b9d215bcf3ec",
+          "assets/courses/old_mario_gc/course.kmp": "8092a6840b260e7ef4732d1f8d862bcc79b1332f1b5e314b18d8bbfa4e1ed288",
+          "sd-card/3ds/mkw-3ds/models/course_17_000.gmdl": "2065cc51e32742a888af154774e6b55542a2e76f824002e963ed9496edfedf00"
+        }
+      },
+      "effect_roots": [
+        "rk_weed"
+      ],
+      "models": "models/course_17.list",
+      "sky": "models/course_17_sky.list"
+    },
+    {
+      "name": "SNES Mario Circuit 3",
+      "id": 24,
+      "key": "old_mario_sfc",
+      "prefix": "course_24",
+      "archive": "Race/Course/old_mario_sfc.szs",
+      "archive_sha256": "3359eb379814c009a5e16dda1850d97d21f4c9b38d6bde1df4f0cbaaedf081c8",
+      "map": {
+        "index": 28,
+        "name": "SNES Mario Circuit 3",
+        "archive": "Race/Course/old_mario_sfc.szs",
+        "texture": "textures/race_map_28.t3x",
+        "frame": [
+          -21448.23046875,
+          -24473.029296875,
+          27015.857421875,
+          23991.05859375
+        ],
+        "size": [
+          1024,
+          1024
+        ],
+        "roadWidth": 3188.243125663062,
+        "unitsPerPixel": 64.0,
+        "overview": "textures/race_map_28_overview.t3x",
+        "overviewSize": [
+          256,
+          256
+        ],
+        "startLeft": [
+          -16235.445146111168,
+          -3239.449926291302
+        ],
+        "startRight": [
+          -13001.991476848627,
+          -3251.3539090490644
+        ],
+        "startCheckpoint": [
+          [
+            -18303.3515625,
+            -3231.8369140625
+          ],
+          [
+            -10432.7744140625,
+            -3260.8125
+          ]
+        ],
+        "t3xBytes": 557098,
+        "stats": {
+          "parts": 1,
+          "triangles": 3549,
+          "coverage": 0.9788718223571777,
+          "cutPixels": 0.2575690746307373
+        },
+        "sources": {
+          "assets/courses/old_mario_sfc/course.kcl": "476cd11c5000e35f5dbccfeba12b0be85461964b19ecc9dd8c25088d4c555edc",
+          "assets/courses/old_mario_sfc/course.kmp": "fc72792479e1ae223e23549dc79c79215f945139c77ad3f1bd5e90924900e8cc",
+          "sd-card/3ds/mkw-3ds/models/course_24_000.gmdl": "a603acf92df972ffe27ee43547d0d5374581e96744dada048b17d3a86c90236a"
+        }
+      },
+      "effect_roots": [],
+      "models": "models/course_24.list",
+      "sky": "models/course_24_sky.list"
+    },
+    {
+      "name": "DS Peach Gardens",
+      "id": 22,
+      "key": "old_garden_ds",
+      "prefix": "course_22",
+      "archive": "Race/Course/old_garden_ds.szs",
+      "archive_sha256": "330dd5a0c1d2f0f1bda9bffdd79e11754bf52c913b06a75715468320dcf79b40",
+      "map": {
+        "index": 29,
+        "name": "DS Peach Gardens",
+        "archive": "Race/Course/old_garden_ds.szs",
+        "texture": "textures/race_map_29.t3x",
+        "frame": [
+          -43356.8984375,
+          -45668.921875,
+          45019.484375,
+          42707.4609375
+        ],
+        "size": [
+          1024,
+          1024
+        ],
+        "roadWidth": 41151.17479031208,
+        "unitsPerPixel": 73.35930213928222,
+        "overview": "textures/race_map_29_overview.t3x",
+        "overviewSize": [
+          256,
+          256
+        ],
+        "startLeft": [
+          -1437.498144361709,
+          21803.224609375
+        ],
+        "startRight": [
+          1437.502050611707,
+          21803.224609375
+        ],
+        "startCheckpoint": [
+          [
+            -7199.99853515625,
+            21803.224609375
+          ],
+          [
+            7200.00244140625,
+            21803.224609375
+          ]
+        ],
+        "t3xBytes": 557098,
+        "stats": {
+          "parts": 1,
+          "triangles": 13576,
+          "coverage": 0.9291713237762451,
+          "cutPixels": 0.7867414951324463
+        },
+        "sources": {
+          "assets/courses/old_garden_ds/course.kcl": "8a66e747b14a79babebd0032d88d41be741318c163116d57e76ae3fbecf71de0",
+          "assets/courses/old_garden_ds/course.kmp": "26c931feb8f176981a73adb35f4b6ed8ff06fb269ebb7fedf7a6abec543e0b97",
+          "sd-card/3ds/mkw-3ds/models/course_22_000.gmdl": "da54ed666c3b0875247f13abbcf7975a42bc0ea020f219ca6a4c478ef7eee561"
+        }
+      },
+      "effect_roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_choropuMoko1",
+        "rk_choropuMoko0",
+        "rk_weed",
+        "rk_flower"
+      ],
+      "models": "models/course_22.list",
+      "sky": "models/course_22_sky.list"
+    },
+    {
+      "name": "GCN DK Mountain",
+      "id": 19,
+      "key": "old_donkey_gc",
+      "prefix": "course_19",
+      "archive": "Race/Course/old_donkey_gc.szs",
+      "archive_sha256": "c06ea9649c3da82a32390e91b2e68d27762048696b540beabb905e257927d8ff",
+      "map": {
+        "index": 30,
+        "name": "GCN DK Mountain",
+        "archive": "Race/Course/old_donkey_gc.szs",
+        "texture": "textures/race_map_30.t3x",
+        "frame": [
+          -30220.1259765625,
+          -38819.17578125,
+          43582.7939453125,
+          108786.6640625
+        ],
+        "size": [
+          512,
+          1024
+        ],
+        "roadWidth": 4437.337969704389,
+        "unitsPerPixel": 110.0,
+        "overview": "textures/race_map_30_overview.t3x",
+        "overviewSize": [
+          128,
+          256
+        ],
+        "startLeft": [
+          21650.091767169677,
+          -1130.5423057179034
+        ],
+        "startRight": [
+          24621.85200065352,
+          -912.7735584099484
+        ],
+        "startCheckpoint": [
+          [
+            20014.375,
+            -1250.4066162109375
+          ],
+          [
+            26582.21484375,
+            -769.119384765625
+          ]
+        ],
+        "t3xBytes": 278570,
+        "stats": {
+          "parts": 1,
+          "triangles": 12029,
+          "coverage": 0.9697937965393066,
+          "cutPixels": 0.14455890655517578
+        },
+        "sources": {
+          "assets/courses/old_donkey_gc/course.kcl": "550ae18516fd52f2cddf1271db1c545c91b100bacc5cbac4c96690cf5f511fea",
+          "assets/courses/old_donkey_gc/course.kmp": "71026021362592bee9dcaeced332aeedbc4857fccb61e430d9e270e858c663a4",
+          "sd-card/3ds/mkw-3ds/models/course_19_000.gmdl": "99a55e5ad64364a4125c0d02b9acd1749e2583165b34a7df8df2b5bcbb67b72c"
+        }
+      },
+      "effect_roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_dkCannon",
+        "rk_DKrockGC",
+        "rk_weed"
+      ],
+      "models": "models/course_19.list",
+      "sky": "models/course_19_sky.list"
+    },
+    {
+      "name": "N64 Bowser's Castle",
+      "id": 28,
+      "key": "old_koopa_64",
+      "prefix": "course_28",
+      "archive": "Race/Course/old_koopa_64.szs",
+      "archive_sha256": "4671c3aeb8e6c50237043af870bd1ed8cae20a56c9f44a5e793caa677f656774",
+      "map": {
+        "index": 31,
+        "name": "N64 Bowser's Castle",
+        "archive": "Race/Course/old_koopa_64.szs",
+        "texture": "textures/race_map_31.t3x",
+        "frame": [
+          -35319.333984375,
+          -46410.94140625,
+          52961.361328125,
+          41869.75390625
+        ],
+        "size": [
+          1024,
+          1024
+        ],
+        "roadWidth": 3771.580281499549,
+        "unitsPerPixel": 73.27987403869629,
+        "overview": "textures/race_map_31_overview.t3x",
+        "overviewSize": [
+          256,
+          256
+        ],
+        "startLeft": [
+          -19109.974739583333,
+          11250.0
+        ],
+        "startRight": [
+          -16396.470412660256,
+          11250.0
+        ],
+        "startCheckpoint": [
+          [
+            -20253.1640625,
+            11250.0
+          ],
+          [
+            -15353.78125,
+            11250.0
+          ]
+        ],
+        "t3xBytes": 557098,
+        "stats": {
+          "parts": 1,
+          "triangles": 13442,
+          "coverage": 1.0,
+          "cutPixels": 0.16475915908813477
+        },
+        "sources": {
+          "assets/courses/old_koopa_64/course.kcl": "2486975039b392d3319f9fed4828dfa22e3669f755e996cf929e04af08e69683",
+          "assets/courses/old_koopa_64/course.kmp": "801a91dee2822b830c0d0d26e895dc256645432b12341b9446e28761ca51456a",
+          "sd-card/3ds/mkw-3ds/models/course_28_000.gmdl": "0aae956c06ba51d767da0a691cf3ec54599547b02589bbe3efe4610ac88ef0a0"
+        }
+      },
+      "effect_roots": [
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_flamePoleL",
+        "rk_dossun",
+        "rk_pochaYogan",
+        "rk_pochaYoganS",
+        "rk_weed",
+        "rk_koopaFire",
+        "rk_koopaFireL"
+      ],
+      "models": "models/course_28.list",
+      "sky": "models/course_28_sky.list"
+    }
+  ],
+  "source_catalog": "Accepted Wii course_catalog.hpp model and sky paths"
+}

@@ -1,0 +1,658 @@
+{
+  "schema": 1,
+  "defaultKeys": [
+    "dx:0:1",
+    "dx:1:1",
+    "dx:2:1",
+    "dx:3:1",
+    "dx:4:1",
+    "dx:5:0",
+    "dx:6:0",
+    "dx:7:1",
+    "dx:8:1",
+    "dx:9:0",
+    "dx:10:1",
+    "dx:11:0",
+    "dx:12:1",
+    "dx:13:1",
+    "dx:14:0",
+    "dx:15:1",
+    "dx:16:1",
+    "dx:17:1",
+    "dx:18:1",
+    "dx:19:1",
+    "dx:20:1",
+    "dx:21:1",
+    "dx:22:1",
+    "dx:23:1",
+    "dx:24:1",
+    "dx:25:1",
+    "dx:26:1",
+    "dx:27:0",
+    "dx:28:1",
+    "dx:29:0",
+    "dx:30:1",
+    "dx:31:0",
+    "dx:32:0",
+    "dx:33:1",
+    "dx:34:1",
+    "dx:35:1",
+    "dx:36:1",
+    "dx:37:0",
+    "dx:38:1",
+    "dx:39:0",
+    "dx:40:1",
+    "dx:41:1",
+    "dx:42:1",
+    "dx:43:0",
+    "dx:44:1",
+    "dx:45:1",
+    "dx:46:1",
+    "dx:47:1",
+    "dx:48:1",
+    "dx:49:1",
+    "dx:50:1",
+    "dx:51:0",
+    "dx:52:1",
+    "dx:53:1",
+    "dx:54:1",
+    "dx:55:1",
+    "dx:56:1",
+    "dx:57:0",
+    "dx:58:1",
+    "dx:59:1",
+    "dx:60:1",
+    "dx:61:0",
+    "dx:62:1",
+    "dx:63:0",
+    "dx:64:1",
+    "dx:65:0",
+    "dx:66:0",
+    "dx:67:0",
+    "dx:68:0",
+    "dx:69:1",
+    "dx:70:0",
+    "dx:71:0",
+    "dx:72:1",
+    "dx:73:0",
+    "dx:74:1",
+    "dx:75:0",
+    "dx:76:0",
+    "dx:77:0",
+    "dx:78:0",
+    "dx:79:1",
+    "dx:80:1",
+    "dx:81:1",
+    "dx:82:1",
+    "dx:83:1",
+    "dx:84:1",
+    "dx:85:0",
+    "dx:86:0",
+    "dx:87:1",
+    "dx:88:0",
+    "dx:89:0",
+    "dx:90:0",
+    "dx:91:0",
+    "dx:92:0",
+    "dx:93:0",
+    "dx:94:0",
+    "dx:95:0",
+    "dx:96:0",
+    "dx:97:0",
+    "dx:98:0",
+    "dx:99:0",
+    "dx:100:0",
+    "dx:101:0",
+    "dx:102:0",
+    "dx:103:0",
+    "dx:104:0",
+    "dx:105:0",
+    "dx:106:1",
+    "dx:107:0",
+    "dx:108:1",
+    "dx:109:0",
+    "dx:110:0",
+    "dx:111:0",
+    "dx:112:0",
+    "dx:113:1",
+    "dx:114:0",
+    "dx:115:1",
+    "dx:116:0",
+    "dx:117:1",
+    "dx:118:0",
+    "dx:119:1",
+    "dx:120:0",
+    "dx:121:0",
+    "dx:122:0",
+    "dx:123:1",
+    "dx:124:0",
+    "dx:125:1",
+    "dx:126:1",
+    "dx:127:1",
+    "dx:128:0",
+    "dx:129:1",
+    "dx:130:1",
+    "dx:131:1",
+    "dx:132:1",
+    "dx:133:0",
+    "dx:134:1",
+    "dx:135:1",
+    "dx:136:1",
+    "dx:137:1",
+    "dx:138:1",
+    "dx:139:0",
+    "dx:140:0",
+    "dx:141:1",
+    "dx:142:4",
+    "dx:143:0",
+    "dx:144:1",
+    "dx:145:0",
+    "dx:146:0",
+    "dx:147:0",
+    "dx:148:0",
+    "dx:149:0",
+    "dx:150:0",
+    "dx:151:0",
+    "dx:152:0",
+    "dx:153:0",
+    "dx:154:0",
+    "dx:155:0",
+    "dx:156:0",
+    "dx:157:0",
+    "dx:158:0",
+    "dx:159:0",
+    "dx:160:1",
+    "dx:161:0",
+    "dx:162:1",
+    "dx:163:1",
+    "dx:164:1",
+    "dx:165:1",
+    "dx:166:1",
+    "dx:167:1",
+    "dx:168:1",
+    "dx:169:1",
+    "dx:170:1",
+    "dx:171:0",
+    "dx:172:0",
+    "dx:173:0",
+    "dx:174:0",
+    "dx:175:1",
+    "dx:176:0",
+    "dx:177:0",
+    "dx:178:1",
+    "dx:179:0",
+    "dx:180:0",
+    "dx:181:0",
+    "dx:182:0",
+    "dx:183:0",
+    "dx:184:1",
+    "dx:185:0",
+    "dx:186:0",
+    "dx:187:0",
+    "dx:188:0",
+    "dx:189:0",
+    "dx:190:0",
+    "dx:191:0",
+    "dx:192:0",
+    "dx:193:0",
+    "dx:194:0",
+    "dx:195:0",
+    "dx:196:0",
+    "dx:197:1",
+    "dx:198:0",
+    "dx:199:1",
+    "dx:200:1",
+    "dx:201:0",
+    "dx:202:1",
+    "dx:203:1"
+  ],
+  "allCategoriesFirst": true,
+  "categoryOrder": [
+    "Original",
+    "Remake",
+    "Alts"
+  ],
+  "cityRoutesNumeric": true,
+  "seasons": [
+    "Spring",
+    "Summer",
+    "Autumn",
+    "Winter"
+  ],
+  "sourceKeysAndAssetsRetained": true,
+  "changes": [
+    {
+      "index": 0,
+      "before": "dx:0:2",
+      "after": "dx:0:1",
+      "beforeLabel": "Remake",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 1,
+      "before": "dx:1:2",
+      "after": "dx:1:1",
+      "beforeLabel": "MKT",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 2,
+      "before": "dx:2:2",
+      "after": "dx:2:1",
+      "beforeLabel": "MKT",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 3,
+      "before": "dx:3:0",
+      "after": "dx:3:1",
+      "beforeLabel": "Remake",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 4,
+      "before": "dx:4:0",
+      "after": "dx:4:1",
+      "beforeLabel": "Remake",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 7,
+      "before": "dx:7:0",
+      "after": "dx:7:1",
+      "beforeLabel": "Remake",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 10,
+      "before": "dx:10:2",
+      "after": "dx:10:1",
+      "beforeLabel": "Remake",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 13,
+      "before": "dx:13:2",
+      "after": "dx:13:1",
+      "beforeLabel": "MKT",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 15,
+      "before": "dx:15:2",
+      "after": "dx:15:1",
+      "beforeLabel": "MK8",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 16,
+      "before": "dx:16:2",
+      "after": "dx:16:1",
+      "beforeLabel": "MKT",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 17,
+      "before": "dx:17:0",
+      "after": "dx:17:1",
+      "beforeLabel": "Remake",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 18,
+      "before": "dx:18:2",
+      "after": "dx:18:1",
+      "beforeLabel": "Remake",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 19,
+      "before": "dx:19:3",
+      "after": "dx:19:1",
+      "beforeLabel": "MK8",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 21,
+      "before": "dx:21:2",
+      "after": "dx:21:1",
+      "beforeLabel": "Remake",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 22,
+      "before": "dx:22:2",
+      "after": "dx:22:1",
+      "beforeLabel": "Remake",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 23,
+      "before": "dx:23:2",
+      "after": "dx:23:1",
+      "beforeLabel": "MK7",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 24,
+      "before": "dx:24:0",
+      "after": "dx:24:1",
+      "beforeLabel": "MK8",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 25,
+      "before": "dx:25:0",
+      "after": "dx:25:1",
+      "beforeLabel": "MKT",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 26,
+      "before": "dx:26:0",
+      "after": "dx:26:1",
+      "beforeLabel": "MKT",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 28,
+      "before": "dx:28:2",
+      "after": "dx:28:1",
+      "beforeLabel": "Remake",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 30,
+      "before": "dx:30:3",
+      "after": "dx:30:1",
+      "beforeLabel": "Remake",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 33,
+      "before": "dx:33:2",
+      "after": "dx:33:1",
+      "beforeLabel": "MK8",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 34,
+      "before": "dx:34:2",
+      "after": "dx:34:1",
+      "beforeLabel": "Remake",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 35,
+      "before": "dx:35:2",
+      "after": "dx:35:1",
+      "beforeLabel": "MK8",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 36,
+      "before": "dx:36:3",
+      "after": "dx:36:1",
+      "beforeLabel": "Remake",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 38,
+      "before": "dx:38:2",
+      "after": "dx:38:1",
+      "beforeLabel": "MK8DX",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 40,
+      "before": "dx:40:0",
+      "after": "dx:40:1",
+      "beforeLabel": "MK8",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 41,
+      "before": "dx:41:3",
+      "after": "dx:41:1",
+      "beforeLabel": "Remake",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 42,
+      "before": "dx:42:0",
+      "after": "dx:42:1",
+      "beforeLabel": "MK8",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 44,
+      "before": "dx:44:2",
+      "after": "dx:44:1",
+      "beforeLabel": "Remake",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 45,
+      "before": "dx:45:0",
+      "after": "dx:45:1",
+      "beforeLabel": "MK8DX",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 46,
+      "before": "dx:46:2",
+      "after": "dx:46:1",
+      "beforeLabel": "MKT",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 47,
+      "before": "dx:47:0",
+      "after": "dx:47:1",
+      "beforeLabel": "MKT",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 48,
+      "before": "dx:48:2",
+      "after": "dx:48:1",
+      "beforeLabel": "MK8DX",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 49,
+      "before": "dx:49:2",
+      "after": "dx:49:1",
+      "beforeLabel": "MK8",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 50,
+      "before": "dx:50:2",
+      "after": "dx:50:1",
+      "beforeLabel": "MKT",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 52,
+      "before": "dx:52:3",
+      "after": "dx:52:1",
+      "beforeLabel": "Remake",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 53,
+      "before": "dx:53:0",
+      "after": "dx:53:1",
+      "beforeLabel": "Remake",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 54,
+      "before": "dx:54:0",
+      "after": "dx:54:1",
+      "beforeLabel": "MKT",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 55,
+      "before": "dx:55:2",
+      "after": "dx:55:1",
+      "beforeLabel": "Remake",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 58,
+      "before": "dx:58:2",
+      "after": "dx:58:1",
+      "beforeLabel": "MK8",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 59,
+      "before": "dx:59:0",
+      "after": "dx:59:1",
+      "beforeLabel": "MK8",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 62,
+      "before": "dx:62:2",
+      "after": "dx:62:1",
+      "beforeLabel": "MK7",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 64,
+      "before": "dx:64:2",
+      "after": "dx:64:1",
+      "beforeLabel": "MK8",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 72,
+      "before": "dx:72:2",
+      "after": "dx:72:1",
+      "beforeLabel": "Remake",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 74,
+      "before": "dx:74:3",
+      "after": "dx:74:1",
+      "beforeLabel": "Remake",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 79,
+      "before": "dx:79:0",
+      "after": "dx:79:1",
+      "beforeLabel": "MK8DX",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 80,
+      "before": "dx:80:0",
+      "after": "dx:80:1",
+      "beforeLabel": "Remake",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 81,
+      "before": "dx:81:0",
+      "after": "dx:81:1",
+      "beforeLabel": "MK8",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 82,
+      "before": "dx:82:2",
+      "after": "dx:82:1",
+      "beforeLabel": "Remake",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 83,
+      "before": "dx:83:2",
+      "after": "dx:83:1",
+      "beforeLabel": "MK7",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 84,
+      "before": "dx:84:2",
+      "after": "dx:84:1",
+      "beforeLabel": "MK8",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 87,
+      "before": "dx:87:2",
+      "after": "dx:87:1",
+      "beforeLabel": "Remake",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 117,
+      "before": "dx:117:2",
+      "after": "dx:117:1",
+      "beforeLabel": "Remake",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 119,
+      "before": "dx:119:3",
+      "after": "dx:119:1",
+      "beforeLabel": "Remake",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 127,
+      "before": "dx:127:0",
+      "after": "dx:127:1",
+      "beforeLabel": "Alt Route",
+      "afterLabel": "Original"
+    },
+    {
+      "index": 160,
+      "before": "dx:160:3",
+      "after": "dx:160:1",
+      "beforeLabel": "Route3",
+      "afterLabel": "Route1"
+    },
+    {
+      "index": 162,
+      "before": "dx:162:0",
+      "after": "dx:162:1",
+      "beforeLabel": "Route4",
+      "afterLabel": "Route1"
+    },
+    {
+      "index": 166,
+      "before": "dx:166:0",
+      "after": "dx:166:1",
+      "beforeLabel": "Route2",
+      "afterLabel": "Route1"
+    },
+    {
+      "index": 169,
+      "before": "dx:169:3",
+      "after": "dx:169:1",
+      "beforeLabel": "Route3",
+      "afterLabel": "Route1"
+    },
+    {
+      "index": 203,
+      "before": "dx:203:0",
+      "after": "dx:203:1",
+      "beforeLabel": "Remake",
+      "afterLabel": "Original"
+    }
+  ],
+  "retiredDisabledKeys": [
+    "dx:71:1",
+    "dx:88:1"
+  ],
+  "sharedMusicRetained": "audio/tracks/0f6.brstm",
+  "noBuild": true
+}

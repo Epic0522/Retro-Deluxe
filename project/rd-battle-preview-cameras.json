@@ -1,0 +1,8 @@
+{
+  "bt:20:0": {
+    "mode": "arena-overview",
+    "reason": "The native DS Palm Shore opening yields mostly black/enclosed offline scene frames (samples 60,120,420 fully black); use its KMP arena-point overview for the new menu film only.",
+    "evidence": "build/rd-battle-previews/palm-samples.png",
+    "scope": "Offline battle preview only; original KMP and gameplay camera are preserved."
+  }
+}
