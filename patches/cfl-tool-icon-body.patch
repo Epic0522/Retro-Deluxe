@@ -1,0 +1,116 @@
+diff --git a/dependencies.json b/dependencies.json
+index 885f4a0..08ff430 100644
+--- a/dependencies.json
++++ b/dependencies.json
+@@ -47,7 +47,8 @@
+     "commit": "be72a29be54b04201372516aa64bab129e3ead7a",
+     "path": "vendor/cfl-tool",
+     "provided": false,
+-    "usage": "Acquire separately for data/IconBody.iqm used by generate_native_icon.py.",
++    "icon_body_sha256": "7c34edabe6c1d2b5c2b16de03a24b9dc6123ba7bcdd44c66e7da22f6dc5071ba",
++    "usage": "Provide data/IconBody.iqm from this revision or a matching snapshot. The generator verifies the file digest.",
+     "license_status": "No explicit license identified in upstream repository metadata during 2026-10-25 review."
+   },
+   "pycgfx": {
+diff --git a/docs/MANUAL-BUILD.md b/docs/MANUAL-BUILD.md
+index 163f7ae..f053d2a 100644
+--- a/docs/MANUAL-BUILD.md
++++ b/docs/MANUAL-BUILD.md
+@@ -6,7 +6,15 @@ Run from the **Retro Deluxe source package** in a writable directory. Commands u
+ 
+ Install devkitARM, libctru, picasso, 3dsxtool, tex3ds, Python 3, Node.js, npm, FFmpeg, Git, a host C/C++ compiler and Wiimms SZS Tools. Put the executables on PATH. Use the versions in [dependencies.json](../dependencies.json) and [toolchain.lock.json](../tools/release/toolchain.lock.json).
+ 
+-Keep the bundled Kinoko, Citro3D and CFL patches. Place the pinned noclip.website, gclib and cfl-tool checkouts under `vendor/noclip`, `vendor/gclib` and `vendor/cfl-tool`. Apply `patches/noclip-brres.patch` to noclip.
++Keep the bundled Kinoko, Citro3D and CFL patches. Place the pinned noclip.website and gclib checkouts under `vendor/noclip` and `vendor/gclib`. Apply `patches/noclip-brres.patch` to noclip.
++
++For Mii portraits, place the original CFL Tool checkout or its extracted snapshot at `vendor/cfl-tool`. The only file needed is `vendor/cfl-tool/data/IconBody.iqm`. The generator checks its SHA-256 against the value recorded in `dependencies.json` before reading the model. The snapshot needs no Git history or built demo.
++
++To keep the snapshot outside the source tree, use the following command in place of the native Mii icon generation step in [the resource stages](MANUAL-RESOURCE-STAGES.md). Point it at the extracted directory containing `data/`.
++
++```sh
++python3 tools/generate_native_icon.py --cfl-tool /external/cfl-tool
++```
+ 
+ ```sh
+ python3 -m venv .venv
+diff --git a/tools/generate_native_icon.py b/tools/generate_native_icon.py
+index feb9039..362e74f 100755
+--- a/tools/generate_native_icon.py
++++ b/tools/generate_native_icon.py
+@@ -1,29 +1,51 @@
+ #!/usr/bin/env python3
+-"""Convert the pinned public CFL-tool icon body at build time; no mesh in Git."""
+-import struct,subprocess
++"""Generate native Mii icon geometry from the pinned CFL Tool model."""
++import argparse
++import hashlib
++import json
++import struct
+ from pathlib import Path
++
+ from course_catalog import ROOT
+-PIN='be72a29be54b04201372516aa64bab129e3ead7a'
++
++
++def read_icon_body(directory):
++    dependency = json.loads((ROOT / 'dependencies.json').read_text(encoding='utf-8'))['cfl_tool']
++    folder = directory if directory is not None else ROOT / dependency['path']
++    path = folder / 'data' / 'IconBody.iqm'
++    if not path.is_file():
++        raise SystemExit(f'Missing {path}. Use --cfl-tool DIR to select the CFL Tool snapshot.')
++    data = path.read_bytes()
++    expected = dependency['icon_body_sha256']
++    actual = hashlib.sha256(data).hexdigest()
++    if actual != expected:
++        raise SystemExit(f'{path}: SHA-256 mismatch (expected {expected}, got {actual})')
++    return data
++
++
+ def main():
+- repo=ROOT/'vendor/cfl-tool'
+- if not repo.exists():raise FileNotFoundError('Acquire the pinned cfl-tool checkout manually; see dependencies.json and docs/MANUAL-BUILD.md')
+- actual=subprocess.check_output(['git','-C',str(repo),'rev-parse','HEAD'],text=True).strip()
+- if actual!=PIN:raise ValueError('cfl-tool revision mismatch')
+- b=(repo/'data/IconBody.iqm').read_bytes()
+- if b[:16]!=b'INTERQUAKEMODEL\0':raise ValueError('Not IQM')
+- h=struct.unpack_from('<27I',b,16);text=b[h[4]:h[4]+h[3]];attrs={}
+- for i in range(h[7]):
+-  kind,flags,fmt,size,off=struct.unpack_from('<5I',b,h[9]+20*i)
+-  if kind in (0,2):
+-   if (fmt,size)!=(7,3):raise ValueError('Unsupported icon attribute')
+-   attrs[kind]=[struct.unpack_from('<3f',b,off+12*j) for j in range(h[8])]
+- indices=struct.unpack_from('<'+str(h[10]*3)+'I',b,h[11]);neck=None
+- for i in range(h[13]):
+-  off=h[14]+i*48;name=struct.unpack_from('<I',b,off)[0]
+-  if text[name:].split(b'\0')[0]==b'head':neck=struct.unpack_from('<f',b,off+12)[0]
+- if neck is None or max(indices)>=256:raise ValueError('Unexpected icon topology')
+- f=lambda x:repr(x)+'f'
+- rows=['{'+','.join('{'+','.join(map(f,attrs[k][i]))+'}' for k in (0,2))+',{0,0}}' for i in range(h[8])]
+- s='#pragma once\nnamespace mkw {\nstruct NativeMiiIconVertex {float position[3],normal[3],uv[2];};\ninline constexpr NativeMiiIconVertex NativeMiiIconBody[]={\n'+',\n'.join(rows)+'\n};\ninline constexpr unsigned char NativeMiiIconBodyIndices[]={'+','.join(map(str,indices))+'};\ninline constexpr float NativeMiiIconNeckY='+f(neck)+';\n}\n'
+- (ROOT/'include/mkw/native_mii_icon_body.hpp').write_text(s)
+-if __name__=='__main__':main()
++    parser = argparse.ArgumentParser(description=__doc__)
++    parser.add_argument('--cfl-tool', type=Path, metavar='DIR',
++                        help='Checkout or extracted snapshot containing data/IconBody.iqm '
++                             '(default: vendor/cfl-tool)')
++    b = read_icon_body(parser.parse_args().cfl_tool)
++    if b[:16]!=b'INTERQUAKEMODEL\0':raise ValueError('Not IQM')
++    h=struct.unpack_from('<27I',b,16);text=b[h[4]:h[4]+h[3]];attrs={}
++    for i in range(h[7]):
++        kind,flags,fmt,size,off=struct.unpack_from('<5I',b,h[9]+20*i)
++        if kind in (0,2):
++            if (fmt,size)!=(7,3):raise ValueError('Unsupported icon attribute')
++            attrs[kind]=[struct.unpack_from('<3f',b,off+12*j) for j in range(h[8])]
++    indices=struct.unpack_from('<'+str(h[10]*3)+'I',b,h[11]);neck=None
++    for i in range(h[13]):
++        off=h[14]+i*48;name=struct.unpack_from('<I',b,off)[0]
++        if text[name:].split(b'\0')[0]==b'head':neck=struct.unpack_from('<f',b,off+12)[0]
++    if neck is None or max(indices)>=256:raise ValueError('Unexpected icon topology')
++    f=lambda x:repr(x)+'f'
++    rows=['{'+','.join('{'+','.join(map(f,attrs[k][i]))+'}' for k in (0,2))+',{0,0}}' for i in range(h[8])]
++    s='#pragma once\nnamespace mkw {\nstruct NativeMiiIconVertex {float position[3],normal[3],uv[2];};\ninline constexpr NativeMiiIconVertex NativeMiiIconBody[]={\n'+',\n'.join(rows)+'\n};\ninline constexpr unsigned char NativeMiiIconBodyIndices[]={'+','.join(map(str,indices))+'};\ninline constexpr float NativeMiiIconNeckY='+f(neck)+';\n}\n'
++    (ROOT/'include/mkw/native_mii_icon_body.hpp').write_text(s)
++
++
++if __name__ == '__main__':
++    main()

@@ -47,7 +47,8 @@
     "commit": "be72a29be54b04201372516aa64bab129e3ead7a",
     "path": "vendor/cfl-tool",
     "provided": false,
-    "usage": "Acquire separately for data/IconBody.iqm used by generate_native_icon.py.",
+    "icon_body_sha256": "7c34edabe6c1d2b5c2b16de03a24b9dc6123ba7bcdd44c66e7da22f6dc5071ba",
+    "usage": "Provide data/IconBody.iqm from this revision or a matching snapshot. The generator verifies the file digest.",
     "license_status": "No explicit license identified in upstream repository metadata during 2026-10-25 review."
   },
   "pycgfx": {

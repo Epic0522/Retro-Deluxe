@@ -6,7 +6,15 @@ Run from the **Retro Deluxe source package** in a writable directory. Commands u
 
 Install devkitARM, libctru, picasso, 3dsxtool, tex3ds, Python 3, Node.js, npm, FFmpeg, Git, a host C/C++ compiler and Wiimms SZS Tools. Put the executables on PATH. Use the versions in [dependencies.json](../dependencies.json) and [toolchain.lock.json](../tools/release/toolchain.lock.json).
 
-Keep the bundled Kinoko, Citro3D and CFL patches. Place the pinned noclip.website, gclib and cfl-tool checkouts under `vendor/noclip`, `vendor/gclib` and `vendor/cfl-tool`. Apply `patches/noclip-brres.patch` to noclip.
+Keep the bundled Kinoko, Citro3D and CFL patches. Place the pinned noclip.website and gclib checkouts under `vendor/noclip` and `vendor/gclib`. Apply `patches/noclip-brres.patch` to noclip.
+
+For Mii portraits, place the original CFL Tool checkout or its extracted snapshot at `vendor/cfl-tool`. The only file needed is `vendor/cfl-tool/data/IconBody.iqm`. The generator checks its SHA-256 against the value recorded in `dependencies.json` before reading the model. The snapshot needs no Git history or built demo.
+
+To keep the snapshot outside the source tree, use the following command in place of the native Mii icon generation step in [the resource stages](MANUAL-RESOURCE-STAGES.md). Point it at the extracted directory containing `data/`.
+
+```sh
+python3 tools/generate_native_icon.py --cfl-tool /external/cfl-tool
+```
 
 ```sh
 python3 -m venv .venv

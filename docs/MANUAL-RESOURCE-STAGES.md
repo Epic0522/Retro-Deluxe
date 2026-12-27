@@ -101,3 +101,5 @@ MANUAL-BUILD.md; those entrypoints are unavailable.
 | Mii menu/team/metadata | `{py} tools/finish_mii_racers.py {disc} build/mii-racers --jobs {jobs}` | `build/mii-racers/models/mii-complete.json` |
 | Mii award bodies | `{py} tools/cook_mii_awards.py build/mii-racers` | `build/mii-racers/models/mii-awards.json` |
 | Mii voice tables | `{py} tools/cook_mii_voice.py build/itembox-retail.rel` | `include/mkw/mii_voice.hpp` |
+
+The native Mii icon step accepts a [CFL Tool](https://github.com/jamesrhg/cfl-tool) checkout or an extracted snapshot. See [manual setup](MANUAL-BUILD.md) for the external directory option. This tree already supports snapshots. The [compatibility patch](../patches/cfl-tool-icon-body.patch) is for older Retro Deluxe checkouts at `374ab95` only.
