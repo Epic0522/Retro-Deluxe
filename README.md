@@ -53,7 +53,7 @@ Choose **Off**, **Course** (matching platform only) or **All**. **Display Range*
 ### Steps
 
 1. [Prepare the workspace and extract the disc](docs/MANUAL-BUILD.md#1-prepare-the-workspace).
-2. [Fetch and verify 443 course inputs](docs/RD-DISTRIBUTION.md). The legacy Tokyo Blur Dynamic archive is download-only.
+2. [Fetch and verify 443 course inputs](docs/RD-DISTRIBUTION.md) or [import manual downloads](docs/MANUAL-COURSE-DOWNLOADS.md). [All 397 download links](docs/COURSE-DOWNLOAD-LINKS.md). The legacy Tokyo Blur Dynamic archive is download-only.
 3. [Convert resources](docs/MANUAL-BUILD.md#2-convert-resources).
 4. [Pack the SD resources](docs/MANUAL-BUILD.md#3-pack-the-sd-resources).
 5. [Build the 3DSX](docs/MANUAL-BUILD.md#4-compile-the-game).

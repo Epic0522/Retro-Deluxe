@@ -13,6 +13,7 @@ import subprocess
 import sys
 import tempfile
 from concurrent.futures import ThreadPoolExecutor
+from html import escape
 from http.client import HTTPException
 from pathlib import Path
 from urllib.parse import urlencode, urlsplit
@@ -296,8 +297,98 @@ def extract_zip_member(archive, member_name, candidate):
         shutil.copyfileobj(content, output)
 
 
-def fetch_wbz(url, wbz):
-    fetch(url, wbz)
+def course_stem(key):
+    return "rd_" + key.replace(":", "_")
+
+
+def manual_names(rows):
+    # Use the whole manifest so a shared file keeps its name even with --keys.
+    names = {}
+    for row in rows:
+        source = row["source"]
+        if source["kind"] not in ("wbz", "direct"):
+            continue
+        stem = course_stem(row["key"])
+        suffix = ".wbz" if source["kind"] == "wbz" else ".zip" if "zip_member" in source else ".szs"
+        names.setdefault(source["url"], stem + suffix)
+        if "ai_parameters" in source:
+            names.setdefault(source["ai_parameters"]["action_url"], stem + "_ai.wbz")
+    return names
+
+
+def write_manual_list(rows, args):
+    downloads = {}
+    invalid = []
+    for row in rows:
+        key, source = row["key"], row["source"]
+        if (args.output / (course_stem(key) + ".szs")).exists():
+            _, status, ok = stage(row, args)
+            if not ok:
+                invalid.append(f"{key} — {status}")
+            continue
+        if source["kind"] not in ("wbz", "direct"):
+            continue
+        label = f'{key} · {row["name"]} {source.get("version", "")}'.strip()
+        page = source.get("page", "")
+        description = escape(label)
+        if urlsplit(page).scheme == "https":
+            description += f' · <a href="{escape(page)}">Source</a>'
+        if "zip_member" in source:
+            description += f'<br><small>{escape(source["zip_member"])}</small>'
+        downloads.setdefault(source["url"], []).append(description)
+        if "ai_parameters" in source:
+            url = source["ai_parameters"]["action_url"]
+            downloads.setdefault(url, []).append(escape(label + " · AI data"))
+
+    selection = " --keys " + " ".join(args.keys) if args.keys else ""
+    path = args.manual_list
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("w", encoding="utf-8") as out:
+        out.write("""<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retro Deluxe · Manual course downloads</title>
+<style>
+body{max-width:64rem;margin:2rem auto;padding:0 1rem;font:16px/1.5 system-ui;color:#192640}
+h1{line-height:1.15} a{color:#1348b8} code{font-size:1rem;overflow-wrap:anywhere} table{border-collapse:collapse;width:100%}
+td,th{text-align:left;padding:.7rem;overflow-wrap:anywhere} th{background:#192640;color:white}
+tr:nth-child(even){background:#eff5ff} small{color:#485974}
+</style>
+<h1>Retro Deluxe · Manual course downloads</h1>
+<p>Find a key with Ctrl+F or ⌘F. Save each download once in <code>data/manual-courses/</code>
+under the exact name shown. Keep ZIPs intact. If a host limits requests, wait before retrying.</p>
+<p>Use the updated script and the setup in <code>docs/MANUAL-COURSE-DOWNLOADS.md</code>.
+Disc files and derived variants need no download. For the standard build paths, run from the project root.</p>
+<code>python3 tools/fetch_rd_courses.py --manual-dir data/manual-courses --output data/course-inputs --retail-courses data/extracted/Race/Course --autoadd build/auto-add""")
+        out.write(selection)
+        out.write("""</code>
+<p>Verify the full set before continuing with resource conversion.</p>
+<code>python3 tools/fetch_rd_courses.py --verify-only --output data/course-inputs</code>
+""")
+        if invalid:
+            out.write("<h2>Existing files that failed verification</h2>"
+                      "<p>Check dependencies or move the affected files aside, then regenerate this list.</p>")
+            for issue in invalid:
+                out.write(f"<p>{escape(issue)}</p>\n")
+        out.write(f"<h2>{len(downloads)} downloads for missing inputs</h2>")
+        out.write("<table><tr><th>Course</th><th>Link</th><th>Save as</th></tr>\n")
+        for url, labels in downloads.items():
+            out.write(f'<tr><td>{"<br>".join(labels)}</td><td><a href="{escape(url)}">Download</a></td>'
+                      f'<td><code>{args.manual_names[url]}</code></td></tr>\n')
+        out.write("</table></html>\n")
+    print(f"{len(downloads)} downloads, {len(invalid)} invalid existing inputs. Open {path}")
+
+
+def copy_local(path, target):
+    if path.stat().st_size > MAX_DOWNLOAD:
+        raise ValueError(f"Course archive exceeds the size limit: {path}")
+    shutil.copyfile(path, target)
+
+
+def fetch_wbz(url, wbz, args):
+    if args.manual_dir is None:
+        fetch(url, wbz)
+    else:
+        copy_local(args.manual_dir / args.manual_names[url], wbz)
     with wbz.open("rb") as stream:
         if len(header := stream.read(16)) < 16 or header[:4] != b"WBZa":
             raise ValueError("Download was not a WBZ archive")
@@ -326,12 +417,12 @@ def stage(row, args):
     key = row["key"]
     source = row["source"]
     kind = source["kind"]
-    destination = args.output / ("rd_" + key.replace(":", "_") + ".szs")
+    destination = args.output / (course_stem(key) + ".szs")
     try:
         if destination.exists():
             check_course(destination, row)
             return key, "verified existing file", True
-        if args.verify_only:
+        if args.verify_only or args.manual_list:
             return key, "missing", False
         if kind == "unresolved":
             return key, "public source still needs an exact match", False
@@ -341,7 +432,7 @@ def stage(row, args):
             candidate = work / "course.szs"
             if kind == "manual_laps":
                 base_key = source["base_key"]
-                base = args.output / ("rd_" + base_key.replace(":", "_") + ".szs")
+                base = args.output / (course_stem(base_key) + ".szs")
                 check_course(base, args.by_key[base_key])
                 candidate.write_bytes(lap_variant(base, source["laps"]))
             elif key == "dx:191:0" and args.dx_tracks is not None and (args.dx_tracks / "191.szs").is_file():
@@ -350,6 +441,10 @@ def stage(row, args):
                 if args.retail_courses is None:
                     return key, "set --retail-courses to the extracted Race/Course directory", False
                 shutil.copyfile(args.retail_courses / source["file"], candidate)
+            elif (args.manual_dir is not None and (kind == "wbz" or "zip_member" in source)
+                  and (args.manual_dir / destination.name).is_file()):
+                # A finished SZS can replace the original source only if it passes check_course.
+                copy_local(args.manual_dir / destination.name, candidate)
             elif kind == "wbz":
                 if args.autoadd is None or not args.autoadd.is_dir():
                     return key, "set --autoadd to the Wiimms SZS Tools auto-add directory", False
@@ -357,7 +452,7 @@ def stage(row, args):
                 if decoder is None:
                     return key, "wszst is required to decode WBZ files", False
                 wbz = work / "course.wbz"
-                fetch_wbz(source["url"], wbz)
+                fetch_wbz(source["url"], wbz, args)
                 decompress = [
                     str(Path(decoder).resolve()), "decompress", "--u8",
                     "--autoadd-path", str(args.autoadd.resolve()),
@@ -393,7 +488,7 @@ def stage(row, args):
                     else:
                         donor = work / "ai-action.wbz"
                         donor_u8 = work / "ai-action.u8"
-                        fetch_wbz(ai["action_url"], donor)
+                        fetch_wbz(ai["action_url"], donor, args)
                         subprocess.run([*decompress, "--dest", donor_u8.name, donor.name], cwd=work,
                                        check=True, capture_output=True, text=True, timeout=120)
                         data = read_u8(donor_u8)
@@ -408,6 +503,13 @@ def stage(row, args):
                     candidate.unlink()
                     subprocess.run([tool, "create", "--u8", "--dest", candidate.name, extracted.name],
                                    cwd=work, check=True, capture_output=True, text=True, timeout=120)
+            elif args.manual_dir is not None:
+                local = args.manual_dir / args.manual_names[source["url"]]
+                if "zip_member" in source:
+                    with ZipFile(local) as archive:
+                        extract_zip_member(archive, source["zip_member"], candidate)
+                else:
+                    copy_local(local, candidate)
             elif source.get("zip_range"):
                 with RemoteZip(source["url"]) as download, ZipFile(download) as archive:
                     extract_zip_member(archive, source["zip_member"], candidate)
@@ -449,15 +551,26 @@ def main():
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--list", action="store_true", help="List inputs without downloads")
     mode.add_argument("--verify-only", action="store_true", help="Verify already staged files without downloads")
+    mode.add_argument("--manual-list", type=Path, metavar="FILE.html",
+                      help="Write a browser checklist of missing downloads without network access")
+    mode.add_argument("--manual-dir", type=Path, help="Use only local course downloads, never the network")
     args = parser.parse_args()
+    if args.manual_list and args.manual_list.suffix.lower() != ".html":
+        parser.error("--manual-list requires an .html output file")
+    if args.manual_dir and not args.manual_dir.is_dir():
+        parser.error(f"Manual download directory does not exist: {args.manual_dir}")
     if not args.list and args.output is None:
-        parser.error("--output is required for staging and verification")
+        parser.error("--output is required except with --list")
+    if args.manual_dir and args.manual_dir.resolve() == args.output.resolve():
+        parser.error("Keep --manual-dir separate from the verified --output directory")
     if not 1 <= args.jobs <= 8:
         parser.error("--jobs must be between 1 and 8")
     try:
         rows = load_manifest(args.manifest)
     except (KeyError, OSError, TypeError, ValueError) as error:
         parser.error(f"Invalid manifest: {error}")
+    if args.manual_list or args.manual_dir:
+        args.manual_names = manual_names(rows)
     args.by_key = by_key = {row["key"]: row for row in rows}
     if args.keys:
         unknown = set(args.keys) - by_key.keys()
@@ -475,7 +588,7 @@ def main():
         return 0
 
     args.output = args.output.resolve()
-    if not args.verify_only:
+    if not args.verify_only and not args.manual_list:
         args.output.mkdir(parents=True, exist_ok=True)
     failures = 0
     with ThreadPoolExecutor(max_workers=args.jobs) as pool:
@@ -486,15 +599,23 @@ def main():
         if not args.verify_only:
             for row in variants:
                 base = row["source"]["base_key"]
-                target = args.output / ("rd_" + row["key"].replace(":", "_") + ".szs")
+                target = args.output / (course_stem(row["key"]) + ".szs")
                 if base not in requested and not target.exists():
                     ready.append(by_key[base])
                     requested.add(base)
+        if args.manual_list:
+            try:
+                write_manual_list(ready + variants, args)
+            except OSError as error:
+                parser.error(str(error))
+            return 0
         for batch in (ready, variants):
             for key, status, ok in pool.map(lambda row: stage(row, args), batch):
                 print(f"{key}: {status}", flush=True)
                 failures += not ok
     print(f"Verified {len(requested) - failures}/{len(requested)} course inputs.")
+    if failures and not args.verify_only and not args.manual_dir:
+        print("Download trouble? See docs/MANUAL-COURSE-DOWNLOADS.md for offline import.")
     return 1 if failures else 0
 
 

@@ -1,5 +1,7 @@
 # Course downloader
 
+[Browse all 397 download links and filenames](COURSE-DOWNLOAD-LINKS.md) without running the downloader.
+
 Start in the project root after [extracting the disc](MANUAL-BUILD.md#1-prepare-the-workspace). Keep the virtual environment active. Use a fresh `data/course-inputs` directory for the first build.
 
 ## 1. Prepare the WBZ decoder
@@ -14,6 +16,8 @@ wszst autoadd --DEST "$PWD/build/auto-add" "$disc" \
 ```
 
 ## 2. Fetch the courses
+
+**HTTP 403, 429 or timeouts?** Keep your verified files and [download missing courses by hand](MANUAL-COURSE-DOWNLOADS.md). The offline importer writes to the same build directory.
 
 The downloader fetches [GP DK Jungle RC2b](https://library.mkwiiki.org/track.php?id=8555) automatically, sets it to five laps and verifies the result. This course also appears as **ARC DK Jungle**.
 

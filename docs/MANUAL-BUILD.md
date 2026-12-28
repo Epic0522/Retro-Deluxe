@@ -30,7 +30,7 @@ python3 tools/stage_native_mii_resource.py /external/CFL_Res.dat
 cp build/native-mii-resource/mii/CFL_Res.dat sd-card/3ds/rd-3ds/mii/
 ```
 
-Check the game ID in `data/extracted/disc-files.json`. Use **RMCE01**. WBFS is also supported. [Fetch and verify the courses](RD-DISTRIBUTION.md) before continuing.
+Check the game ID in `data/extracted/disc-files.json`. Use **RMCE01**. WBFS is also supported. [Fetch and verify the courses](RD-DISTRIBUTION.md) or [import manual downloads offline](MANUAL-COURSE-DOWNLOADS.md) before continuing.
 
 ## 2. Convert resources
 
