@@ -43,8 +43,10 @@
     "license_status": "No explicit license found in bundled source or upstream root during 2026-10-25 review; permission must be clarified."
   },
   "cfl_tool": {
-    "url": "https://github.com/jamesrhg/cfl-tool",
-    "commit": "be72a29be54b04201372516aa64bab129e3ead7a",
+    "url": "https://github.com/Epic0522/cfl-tool-archive",
+    "commit": "e75c8add3b91da024b1d6d50c24dd8dea28a6e0e",
+    "upstream_url": "https://github.com/jamesrhg/cfl-tool",
+    "upstream_commit": "be72a29be54b04201372516aa64bab129e3ead7a",
     "path": "vendor/cfl-tool",
     "provided": false,
     "icon_body_sha256": "7c34edabe6c1d2b5c2b16de03a24b9dc6123ba7bcdd44c66e7da22f6dc5071ba",
