@@ -35,7 +35,6 @@
         "id": 24789,
         "page": "https://library.mkwiiki.org/track.php?id=24789",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=24789",
-        "author": "ZPL",
         "version": "v1.0",
         "source_u8_sha1": "50c7e9830a38164eb86ee92d44d185f4e4a0654d",
         "match": "identical_archive_members"
@@ -53,7 +52,6 @@
         "id": 24795,
         "page": "https://library.mkwiiki.org/track.php?id=24795",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=24795",
-        "author": "ZPL",
         "version": "v1.0",
         "source_u8_sha1": "bc81e65b4e207a1fe536594fcf8d1e570a0cad2b",
         "match": "identical_archive_members"
@@ -99,7 +97,6 @@
         "id": 24622,
         "page": "https://library.mkwiiki.org/track.php?id=24622",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=24622",
-        "author": "TheBeefBai",
         "version": "v1.0"
       }
     },
@@ -128,7 +125,6 @@
         "id": 24728,
         "page": "https://library.mkwiiki.org/track.php?id=24728",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=24728",
-        "author": "ZPL",
         "version": "v1.0",
         "source_u8_sha1": "d6ca5ee9d7453d8371230139cc41b7ebd4e008a9",
         "match": "identical_archive_members"
@@ -160,7 +156,6 @@
         "id": 24791,
         "page": "https://library.mkwiiki.org/track.php?id=24791",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=24791",
-        "author": "ZPL",
         "version": "v1.1",
         "source_u8_sha1": "321a7fc21736b7b31b69a72aeb940d120aaccac9",
         "match": "identical_archive_members"
@@ -218,7 +213,6 @@
         "id": 24679,
         "page": "https://library.mkwiiki.org/track.php?id=24679",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=24679",
-        "author": "ZPL",
         "version": "v1.0"
       }
     },
@@ -248,7 +242,6 @@
         "id": 24730,
         "page": "https://library.mkwiiki.org/track.php?id=24730",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=24730",
-        "author": "ZPL",
         "version": "v1.1",
         "source_u8_sha1": "562bc71cb87223127eb1793ac1ea9fe7b9161fd5",
         "match": "identical_archive_members"
@@ -266,7 +259,6 @@
         "id": 24727,
         "page": "https://library.mkwiiki.org/track.php?id=24727",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=24727",
-        "author": "ZPL",
         "version": "v1.0",
         "source_u8_sha1": "763bba1c5fa45d2c67d26be6178d238edb4bc050",
         "match": "identical_archive_members"
@@ -284,7 +276,6 @@
         "id": 24732,
         "page": "https://library.mkwiiki.org/track.php?id=24732",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=24732",
-        "author": "ZPL",
         "version": "v1.1",
         "source_u8_sha1": "3286e37f732d0e49818fb57bfd32c83fb6fb9ddc",
         "match": "identical_archive_members"
@@ -385,7 +376,6 @@
         "id": 24702,
         "page": "https://library.mkwiiki.org/track.php?id=24702",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=24702",
-        "author": "ZPL",
         "version": "v1.0",
         "source_u8_sha1": "54468037e35f7dffad9ac711ec76c09163b05238",
         "match": "identical_archive_members"
@@ -472,7 +462,6 @@
         "id": 26269,
         "page": "https://library.mkwiiki.org/track.php?id=26269",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=26269",
-        "author": "Zeraora,Ro",
         "version": "v1.1"
       }
     },
@@ -488,7 +477,6 @@
         "id": 24790,
         "page": "https://library.mkwiiki.org/track.php?id=24790",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=24790",
-        "author": "ZPL,TheBeefBai",
         "version": "v1.0",
         "source_u8_sha1": "64f1b30534ef4df72d605b66d116fada1b26d2ea",
         "match": "identical_archive_members"
@@ -506,7 +494,6 @@
         "id": 24734,
         "page": "https://library.mkwiiki.org/track.php?id=24734",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=24734",
-        "author": "ZPL",
         "version": "v1.0",
         "source_u8_sha1": "f193e18e9559de8fa4d591ed76d65723c732a0ed",
         "match": "identical_archive_members"
@@ -524,7 +511,6 @@
         "id": 24794,
         "page": "https://library.mkwiiki.org/track.php?id=24794",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=24794",
-        "author": "ZPL,TheBeefBai",
         "version": "v1.0",
         "source_u8_sha1": "bf27cbc78746ceed92ecc52a345597cc5624e90f",
         "match": "identical_archive_members"
@@ -556,7 +542,6 @@
         "id": 24703,
         "page": "https://library.mkwiiki.org/track.php?id=24703",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=24703",
-        "author": "ZPL",
         "version": "v1.0",
         "source_u8_sha1": "31c526fa974833fa8c82832188efb6968d37f761",
         "match": "identical_archive_members"
@@ -574,7 +559,6 @@
         "id": 24796,
         "page": "https://library.mkwiiki.org/track.php?id=24796",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=24796",
-        "author": "ZPL,TheBeefBai",
         "version": "v1.0",
         "source_u8_sha1": "ce91267580f148d79f0a0109c58649853ee61591",
         "match": "identical_archive_members"
@@ -620,7 +604,6 @@
         "id": 24733,
         "page": "https://library.mkwiiki.org/track.php?id=24733",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=24733",
-        "author": "ZPL",
         "version": "v1.0",
         "source_u8_sha1": "b07eeb8058ea35b442fec40a814b0191b39f2e49",
         "match": "identical_archive_members"
@@ -652,7 +635,6 @@
         "page": "https://library.mkwiiki.org/track.php?id=9550",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=9550",
         "id": 9550,
-        "author": "ZPL,Jasperr",
         "version": "v2.51",
         "appears_in_dx80_index": true,
         "laps": 5,
@@ -685,7 +667,6 @@
         "page": "https://library.mkwiiki.org/track.php?id=11639",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=11639",
         "id": 11639,
-        "author": "Luca",
         "version": "v1.1",
         "appears_in_dx80_index": true,
         "laps": 5,
@@ -788,7 +769,6 @@
         "page": "https://library.mkwiiki.org/track.php?id=7814",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=7814",
         "id": 7814,
-        "author": "Luca",
         "version": "v2.1",
         "appears_in_dx80_index": true,
         "laps": 5,
@@ -832,7 +812,6 @@
         "page": "https://library.mkwiiki.org/track.php?id=15489",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=15489",
         "id": 15489,
-        "author": "the_j_d0c",
         "version": "v1",
         "appears_in_dx80_index": true,
         "laps": 5,
@@ -919,7 +898,6 @@
         "id": 20506,
         "page": "https://library.mkwiiki.org/track.php?id=20506",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=20506",
-        "author": "TailsCraft",
         "version": "v2.0",
         "source_u8_sha1": "fa6ba0983cc69956893420ec00db91c4412619c4",
         "match": "identical_archive_members"
@@ -953,7 +931,6 @@
         "page": "https://library.mkwiiki.org/track.php?id=17892",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=17892",
         "id": 17892,
-        "author": "Luca, FJRoyet",
         "version": "v1.1-mkd",
         "appears_in_dx80_index": true,
         "laps": 5,
@@ -1125,7 +1102,6 @@
         "page": "https://library.mkwiiki.org/track.php?id=11494",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=11494",
         "id": 11494,
-        "author": "Luca, FJRoyet",
         "version": "v1.3-mkd",
         "appears_in_dx80_index": true,
         "laps": 5,
@@ -1274,7 +1250,6 @@
         "page": "https://library.mkwiiki.org/track.php?id=15417",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=15417",
         "id": 15417,
-        "author": "ZPL",
         "version": "v1.1",
         "appears_in_dx80_index": true,
         "laps": 5,
@@ -1351,7 +1326,6 @@
         "page": "https://library.mkwiiki.org/track.php?id=17678",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=17678",
         "id": 17678,
-        "author": "SamanthaMK",
         "version": "v1.0-MK8D",
         "appears_in_dx80_index": true,
         "speed_factor": 0.8,
@@ -1902,7 +1876,6 @@
         "page": "https://library.mkwiiki.org/track.php?id=17901",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=17901",
         "id": 17901,
-        "author": "ZPL, FJRoyet",
         "version": "v2.5-mkd",
         "appears_in_dx80_index": true,
         "laps": 5,
@@ -2146,7 +2119,6 @@
         "page": "https://library.mkwiiki.org/track.php?id=10840",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=10840",
         "id": 10840,
-        "author": "SquireTurnbolt,Kozakura",
         "version": "v1.0",
         "appears_in_dx80_index": true,
         "laps": 5,
@@ -2435,7 +2407,6 @@
         "id": 20513,
         "page": "https://library.mkwiiki.org/track.php?id=20513",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=20513",
-        "author": "SamanthaMK, Demonz",
         "version": "v1.1.2"
       }
     },
@@ -2534,7 +2505,6 @@
         "page": "https://library.mkwiiki.org/track.php?id=13454",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=13454",
         "id": 13454,
-        "author": "Darkmario957, FJRoyet",
         "version": "v1.mkd",
         "appears_in_dx80_index": true,
         "laps": 5,
@@ -2609,7 +2579,6 @@
         "id": 25384,
         "page": "https://library.mkwiiki.org/track.php?id=25384",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=25384",
-        "author": "Jaunn666",
         "version": "v2.0",
         "source_u8_sha1": "21af4de75263d9f243dc6270e3a5da686fc6cd37",
         "match": "identical_archive_members"
@@ -2627,7 +2596,6 @@
         "id": 20463,
         "page": "https://library.mkwiiki.org/track.php?id=20463",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=20463",
-        "author": "Tock",
         "version": "v1.6"
       }
     },
@@ -2765,7 +2733,6 @@
         "id": 24833,
         "page": "https://library.mkwiiki.org/track.php?id=24833",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=24833",
-        "author": "Jaunn666,Hyruyoshi",
         "version": "v1.2",
         "source_u8_sha1": "0086fa80eb479b2d2c80c8531ad5c783b05db1c9",
         "match": "identical_archive_members"
@@ -2851,7 +2818,6 @@
         "id": 24857,
         "page": "https://library.mkwiiki.org/track.php?id=24857",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=24857",
-        "author": "Jaunn666",
         "version": "v1.6",
         "source_u8_sha1": "b0445c6b1dd9d13416fe0eafb4a7d71a46a177c6",
         "match": "identical_archive_members"
@@ -2897,7 +2863,6 @@
         "id": 24793,
         "page": "https://library.mkwiiki.org/track.php?id=24793",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=24793",
-        "author": "Riidefi,Tock, Josei",
         "version": "v1.2-GCN",
         "source_u8_sha1": "b8d1cf24a421dfa95dd69852725646c6412ade52",
         "match": "identical_archive_members"
@@ -2982,7 +2947,6 @@
         "page": "https://library.mkwiiki.org/track.php?id=14609",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=14609",
         "id": 14609,
-        "author": "xMeap826",
         "version": "v1-night",
         "appears_in_dx80_index": true,
         "laps": 5,
@@ -3638,7 +3602,6 @@
         "id": 26983,
         "page": "https://library.mkwiiki.org/track.php?id=26983",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=26983",
-        "author": "-Frax-,Velo, FJRoyet",
         "version": "v1.1b.mkd"
       }
     },
@@ -3798,7 +3761,6 @@
         "id": 20696,
         "page": "https://library.mkwiiki.org/track.php?id=20696",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=20696",
-        "author": "LTC 91, Jaunn666",
         "version": "v3.2-hotfix",
         "source_u8_sha1": "1d5e8190e247c7e1b39f09e5516cb4793e97ba92",
         "match": "identical_archive_members"
@@ -3816,7 +3778,6 @@
         "id": 20693,
         "page": "https://library.mkwiiki.org/track.php?id=20693",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=20693",
-        "author": "LTC 91,Jaunn666, Jaunn666",
         "version": "v2.1-hotfix",
         "source_u8_sha1": "d978a5430d388b70a4c83db117cc44fec0e13fb5",
         "match": "identical_archive_members"
@@ -3834,7 +3795,6 @@
         "id": 26821,
         "page": "https://library.mkwiiki.org/track.php?id=26821",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=26821",
-        "author": "Jaunn666",
         "version": "v1.2-hotfix2",
         "source_u8_sha1": "d612e7e9c45669d72eefcacc7095bc56e2d55934",
         "match": "identical_archive_members"
@@ -3852,7 +3812,6 @@
         "page": "https://library.mkwiiki.org/track.php?id=2260",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=2260",
         "id": 2260,
-        "author": "Torran",
         "version": "v1.4",
         "appears_in_dx80_index": true,
         "laps": 5,
@@ -3899,7 +3858,6 @@
         "id": 25398,
         "page": "https://library.mkwiiki.org/track.php?id=25398",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=25398",
-        "author": "Atlas, Jaunn666",
         "version": "v2.0c-alt3",
         "source_u8_sha1": "62cda687be81809c1d694ae095cc6fc894145834",
         "match": "identical_archive_members"
@@ -3959,7 +3917,6 @@
         "id": 24832,
         "page": "https://library.mkwiiki.org/track.php?id=24832",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=24832",
-        "author": "Jaunn666",
         "version": "v1.7",
         "source_u8_sha1": "935af62f81e8fa7300cf08dc0f4a5892071f99bf",
         "match": "identical_archive_members"
@@ -3991,7 +3948,6 @@
         "id": 26667,
         "page": "https://library.mkwiiki.org/track.php?id=26667",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=26667",
-        "author": "Jaunn666",
         "version": "v1.2-hotfix2",
         "source_u8_sha1": "950fb410ef5c47ce9692070d4ffa5cb471baa698",
         "match": "identical_archive_members"
@@ -4037,7 +3993,6 @@
         "id": 25882,
         "page": "https://library.mkwiiki.org/track.php?id=25882",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=25882",
-        "author": "Jaunn666",
         "version": "v1.1-hotfix-mkd",
         "source_u8_sha1": "24975d7545e2d1f7efea65b4634453b0165e03f0",
         "match": "identical_archive_members"
@@ -4069,7 +4024,6 @@
         "id": 25992,
         "page": "https://library.mkwiiki.org/track.php?id=25992",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=25992",
-        "author": "ZPL, Jaunn666",
         "version": "v2.12-alt4",
         "source_u8_sha1": "0ba2614a17c85d8fdf8e37f3e5957c636171b0a6",
         "match": "identical_archive_members"
@@ -4157,7 +4111,6 @@
         "id": 23277,
         "page": "https://library.mkwiiki.org/track.php?id=23277",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=23277",
-        "author": "Diego Vapy",
         "version": "v4.0-mk8d.fix",
         "source_u8_sha1": "02c705b381b38ae7fd38d21dc8feb1a851b286ee",
         "match": "identical_archive_members"
@@ -4245,7 +4198,6 @@
         "id": 23515,
         "page": "https://library.mkwiiki.org/track.php?id=23515",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=23515",
-        "author": "TheGamingBram, Waltz",
         "version": "v2.5-mkd",
         "source_u8_sha1": "ee46223b8b2c9c3706cf6c262fb5c990254fd9aa",
         "match": "identical_archive_members"
@@ -4422,7 +4374,6 @@
         "id": 27119,
         "page": "https://library.mkwiiki.org/track.php?id=27119",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=27119",
-        "author": "Squadaloo, KaneTheSnowman",
         "version": "v1.5.2"
       }
     },
@@ -4480,7 +4431,6 @@
         "id": 26653,
         "page": "https://library.mkwiiki.org/track.php?id=26653",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=26653",
-        "author": "Iggy Ze Koopa, Jaunn666",
         "version": "v1.1",
         "source_u8_sha1": "faa4855c042ac2bc94b09013a62e3a307d7df7ce",
         "match": "identical_archive_members"
@@ -4498,7 +4448,6 @@
         "id": 20485,
         "page": "https://library.mkwiiki.org/track.php?id=20485",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=20485",
-        "author": "TheGamingBram, Diego Vapy",
         "version": "v2.5",
         "source_u8_sha1": "3f9e8c4e3fab5e69e78e66720906cad3d406d822",
         "match": "identical_archive_members"
@@ -4530,7 +4479,6 @@
         "id": 23466,
         "page": "https://library.mkwiiki.org/track.php?id=23466",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=23466",
-        "author": "ZPL",
         "version": "v1.0-summer-rr2",
         "source_u8_sha1": "4623756496fbe2a0b7d501f1b341712c29e530d0",
         "match": "identical_archive_members"
@@ -4618,7 +4566,6 @@
         "id": 26818,
         "page": "https://library.mkwiiki.org/track.php?id=26818",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=26818",
-        "author": "JealCat,Iggy Ze Koopa, Jaunn666",
         "version": "v1.1",
         "source_u8_sha1": "7a365bf4234079b3b0c35312df82b734e7d975ee",
         "match": "identical_archive_members"
@@ -4649,7 +4596,6 @@
         "id": 26802,
         "page": "https://library.mkwiiki.org/track.php?id=26802",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=26802",
-        "author": "Iggy Ze Koopa",
         "version": "v4.0",
         "source_u8_sha1": "1b0767d962ee5908036f72992ec92cf954cfce62",
         "match": "identical_archive_members"
@@ -4693,7 +4639,6 @@
         "id": 26597,
         "page": "https://library.mkwiiki.org/track.php?id=26597",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=26597",
-        "author": "Iggy Ze Koopa",
         "version": "v6.0.1-day",
         "source_u8_sha1": "42a73620e2180a977914daab4d0b97d959c9b8d3",
         "match": "identical_archive_members"
@@ -4711,7 +4656,6 @@
         "id": 26604,
         "page": "https://library.mkwiiki.org/track.php?id=26604",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=26604",
-        "author": "Iggy Ze Koopa",
         "version": "v4.0.1-day",
         "source_u8_sha1": "e06d84baafd57d7aa71418b4ad2673796528c6f4",
         "match": "identical_archive_members"
@@ -4742,7 +4686,6 @@
         "id": 25578,
         "page": "https://library.mkwiiki.org/track.php?id=25578",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=25578",
-        "author": "Iggy Ze Koopa",
         "version": "v1.0",
         "source_u8_sha1": "313fef2bb7acc3a811a18aca97796043044fe059",
         "match": "identical_archive_members"
@@ -4760,7 +4703,6 @@
         "id": 26815,
         "page": "https://library.mkwiiki.org/track.php?id=26815",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=26815",
-        "author": "Outlaw Runner",
         "version": "v1.3"
       }
     },
@@ -4802,7 +4744,6 @@
         "id": 26577,
         "page": "https://library.mkwiiki.org/track.php?id=26577",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=26577",
-        "author": "Iggy Ze Koopa, Iggy Ze Koopa,SeaOfPixels",
         "version": "v3.0-hotfix-afternoon"
       }
     },
@@ -4818,7 +4759,6 @@
         "id": 25739,
         "page": "https://library.mkwiiki.org/track.php?id=25739",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=25739",
-        "author": "Fuffina, KaneTheSnowman",
         "version": "v1.2-day"
       }
     },
@@ -4873,7 +4813,6 @@
         "url": "https://gamebanana.com/dl/1825302",
         "zip_member": "SW2 Mario Circuit + SNES Tributes/sw2MC.szs",
         "page": "https://gamebanana.com/mods/644523",
-        "author": "Iggy Ze Koopa",
         "version": "v3.5"
       }
     },
@@ -4889,7 +4828,6 @@
         "id": 27211,
         "page": "https://library.mkwiiki.org/track.php?id=27211",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=27211",
-        "author": "JealCat, Iggy Ze Koopa",
         "version": "v4.1",
         "source_u8_sha1": "52b118e7929556450fc54240f5da7ab9abddc34a",
         "match": "identical_archive_members"
@@ -4963,7 +4901,6 @@
         "id": 23486,
         "page": "https://library.mkwiiki.org/track.php?id=23486",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=23486",
-        "author": "SamanthaMK, FJRoyet",
         "version": "v1.2-mkd",
         "source_u8_sha1": "c3e7a81cd1e37bee4c39aa98605f8795e339a809",
         "match": "identical_archive_members"
@@ -5037,7 +4974,6 @@
         "page": "https://library.mkwiiki.org/track.php?id=15750",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=15750",
         "id": 15750,
-        "author": "SamanthaMK",
         "version": "v1.1-MK8D",
         "appears_in_dx80_index": true,
         "speed_factor": 0.8,
@@ -5154,7 +5090,6 @@
         "page": "https://library.mkwiiki.org/track.php?id=16424",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=16424",
         "id": 16424,
-        "author": "Toadette Hack Fan, SamanthaMK",
         "version": "RC2",
         "appears_in_dx80_index": true,
         "speed_factor": 0.8,
@@ -5353,7 +5288,6 @@
         "page": "https://library.mkwiiki.org/track.php?id=15342",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=15342",
         "id": 15342,
-        "author": "FunkyRacer, SamanthaMK",
         "version": "v1.3",
         "appears_in_dx80_index": true,
         "laps": 5,
@@ -5456,7 +5390,6 @@
         "id": 25482,
         "page": "https://library.mkwiiki.org/track.php?id=25482",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=25482",
-        "author": "SamanthaMK, FJRoyet",
         "version": "v1.0-mkd",
         "source_u8_sha1": "402020f02aab2e43ccfda4c5d8e05b043dbca9e9",
         "match": "identical_archive_members"
@@ -5516,7 +5449,6 @@
         "page": "https://library.mkwiiki.org/track.php?id=16416",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=16416",
         "id": 16416,
-        "author": "SamanthaMK",
         "version": "v1.0-MK8D",
         "appears_in_dx80_index": true,
         "speed_factor": 0.8,
@@ -5549,7 +5481,6 @@
         "id": 25379,
         "page": "https://library.mkwiiki.org/track.php?id=25379",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=25379",
-        "author": "FunkyRacer",
         "version": "v2.0-mkd",
         "source_u8_sha1": "a88a035ed82cd80105d78a69fddb6e9a1361166a",
         "match": "identical_archive_members"
@@ -5597,7 +5528,6 @@
         "id": 23485,
         "page": "https://library.mkwiiki.org/track.php?id=23485",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=23485",
-        "author": "SamanthaMK, FJRoyet",
         "version": "v1.1-mkd",
         "source_u8_sha1": "ec78070318743e7b82e8c598b6c88eee0ffa660a",
         "match": "identical_archive_members"
@@ -5657,7 +5587,6 @@
         "id": 23255,
         "page": "https://library.mkwiiki.org/track.php?id=23255",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=23255",
-        "author": "SamanthaMK, Jaunn666",
         "version": "v1.1",
         "source_u8_sha1": "9ccf7c83cccb7cf16b6aec5284d62df9713034aa",
         "match": "identical_archive_members"
@@ -5891,7 +5820,6 @@
         "id": 8555,
         "page": "https://library.mkwiiki.org/track.php?id=8555",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=8555",
-        "author": "Pointy Pighead Games, FJRoyet",
         "version": "RC2b",
         "source_u8_sha1": "4ff26bff4093ce7e4e27d8e6ab0cdabd103c5406",
         "laps": 5
@@ -5937,7 +5865,6 @@
         "id": 23038,
         "page": "https://library.mkwiiki.org/track.php?id=23038",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=23038",
-        "author": "Dylanmario",
         "version": "v1.0",
         "source_u8_sha1": "b411cdb3279f1cf0f7b0068be79bc2cce69e2879",
         "match": "identical_archive_members"
@@ -5983,7 +5910,6 @@
         "id": 20996,
         "page": "https://library.mkwiiki.org/track.php?id=20996",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=20996",
-        "author": "Diego Vapy, KantoEpic",
         "version": "v1.1"
       }
     },
@@ -5999,7 +5925,6 @@
         "id": 20669,
         "page": "https://library.mkwiiki.org/track.php?id=20669",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=20669",
-        "author": "Diego Vapy, KantoEpic",
         "version": "v2.1"
       }
     },
@@ -6151,7 +6076,6 @@
         "id": 26060,
         "page": "https://library.mkwiiki.org/track.php?id=26060",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=26060",
-        "author": "TheGamingBram,FunkyRacer",
         "version": "v1.1-day"
       }
     },
@@ -6167,7 +6091,6 @@
         "id": 26989,
         "page": "https://library.mkwiiki.org/track.php?id=26989",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=26989",
-        "author": "TheGamingBram,FunkyRacer, Iggy Ze Koopa,FunkyRacer",
         "version": "v1.0-rr-day",
         "source_u8_sha1": "fac9376258ee727620ba7ed7bf2620bda21087a6",
         "match": "identical_archive_members"
@@ -6185,7 +6108,6 @@
         "id": 17932,
         "page": "https://ct.wiimm.de/i/17932",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=17932",
-        "author": "Riidefi, FJRoyet",
         "version": "Beta 2-mkd"
       }
     },
@@ -6199,9 +6121,6 @@
       "source": {
         "kind": "wbz",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=21710",
-        "authors": [
-          "ZPL"
-        ],
         "version": "v1.0",
         "page": "https://library.mkwiiki.org/track.php?id=21710",
         "match": "individually_published_archive"
@@ -6217,9 +6136,6 @@
       "source": {
         "kind": "wbz",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=26259",
-        "authors": [
-          "ZPL"
-        ],
         "version": "v1.1",
         "page": "https://library.mkwiiki.org/track.php?id=26259",
         "match": "individually_published_archive"
@@ -6235,9 +6151,6 @@
       "source": {
         "kind": "direct",
         "url": "https://icedrive.net/s/NtwfkDxzhahw6TyjCywSDtbaaTiB",
-        "authors": [
-          "ZPL"
-        ],
         "version": "v1.01",
         "page": "https://library.mkwiiki.org/track.php?id=21724",
         "match": "individually_published_archive"
@@ -6253,9 +6166,6 @@
       "source": {
         "kind": "wbz",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=24991",
-        "authors": [
-          "ZPL"
-        ],
         "version": "v1.0",
         "page": "https://library.mkwiiki.org/track.php?id=24991",
         "match": "individually_published_archive"
@@ -6271,9 +6181,6 @@
       "source": {
         "kind": "wbz",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=20124",
-        "authors": [
-          "ZPL"
-        ],
         "version": "v1.2",
         "page": "https://library.mkwiiki.org/track.php?id=20124",
         "match": "individually_published_archive"
@@ -6289,9 +6196,6 @@
       "source": {
         "kind": "wbz",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=26228",
-        "authors": [
-          "ZPL"
-        ],
         "version": "v1.1",
         "page": "https://library.mkwiiki.org/track.php?id=26228",
         "match": "individually_published_archive"
@@ -6307,9 +6211,6 @@
       "source": {
         "kind": "wbz",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=26356",
-        "authors": [
-          "TheGamingBram"
-        ],
         "version": "v3.0",
         "page": "https://library.mkwiiki.org/track.php?id=26356",
         "match": "individually_published_archive"
@@ -6325,9 +6226,6 @@
       "source": {
         "kind": "wbz",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=22531",
-        "authors": [
-          "Cats4Life, ZPL"
-        ],
         "version": "v1.12",
         "page": "https://library.mkwiiki.org/track.php?id=22531",
         "match": "individually_published_archive"
@@ -6343,9 +6241,6 @@
       "source": {
         "kind": "wbz",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=22131",
-        "authors": [
-          "SquireTurnbolt, Waltz"
-        ],
         "version": "v1.8",
         "page": "https://library.mkwiiki.org/track.php?id=22131",
         "match": "individually_published_archive"
@@ -6361,9 +6256,6 @@
       "source": {
         "kind": "wbz",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=27175",
-        "authors": [
-          "Waltz"
-        ],
         "version": "v1.0",
         "page": "https://mkwiiki.org/wiki/Wii_U_Sunshine_Airport_(Waltz)",
         "match": "individually_published_archive"
@@ -6379,9 +6271,6 @@
       "source": {
         "kind": "wbz",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=21665",
-        "authors": [
-          "TheGamingBram & Cats4Life"
-        ],
         "version": "v1.0",
         "page": "https://mkwiiki.org/wiki/Wii_U_Mount_Wario_(TheGamingBram_%26_Cats4Life)",
         "match": "individually_published_archive"
@@ -6397,9 +6286,6 @@
       "source": {
         "kind": "wbz",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=21606",
-        "authors": [
-          "Iggy Ze Koopa"
-        ],
         "version": "v1.0",
         "page": "https://mkwiiki.org/wiki/Wii_U_Bone-Dry_Dunes_(Iggy_Ze_Koopa)",
         "match": "individually_published_archive"
@@ -6415,9 +6301,6 @@
       "source": {
         "kind": "wbz",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=24164",
-        "authors": [
-          "TheGamingBram"
-        ],
         "version": "v4.3",
         "page": "https://mkwiiki.org/wiki/Wii_U_Bowser%27s_Castle_(TheGamingBram)",
         "match": "individually_published_archive"
@@ -6433,9 +6316,6 @@
       "source": {
         "kind": "wbz",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=24429",
-        "authors": [
-          "Mr. Brian"
-        ],
         "version": "v1.0",
         "page": "https://mkwiiki.org/wiki/Wii_U_Dragon_Driftway_(Mr._Brian)",
         "match": "individually_published_archive"
@@ -6451,9 +6331,6 @@
       "source": {
         "kind": "wbz",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=21802",
-        "authors": [
-          "BBO214"
-        ],
         "version": "v3.3",
         "page": "https://mkwiiki.org/wiki/Wii_U_Mute_City_(BBO214)",
         "match": "individually_published_archive"
@@ -6469,9 +6346,6 @@
       "source": {
         "kind": "wbz",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=26142",
-        "authors": [
-          "Iggy Ze Koopa"
-        ],
         "version": "v3.5-hotfix",
         "page": "https://mkwiiki.org/wiki/SW2_Whistlestop_Summit_(Iggy_Ze_Koopa)",
         "match": "individually_published_archive"
@@ -6487,9 +6361,6 @@
       "source": {
         "kind": "wbz",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=23960",
-        "authors": [
-          "SamanthaMK"
-        ],
         "version": "v1.0.1-hotfix2",
         "page": "https://mkwiiki.org/wiki/SW2_Boo_Cinema_(SamanthaMK)",
         "match": "individually_published_archive"
@@ -6505,9 +6376,6 @@
       "source": {
         "kind": "wbz",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=24503",
-        "authors": [
-          "Saiveeon"
-        ],
         "version": "v1.0.1",
         "page": "https://mkwiiki.org/wiki/Tour_New_York_Minute_(Saiveeon)",
         "match": "individually_published_archive"
@@ -6523,9 +6391,6 @@
       "source": {
         "kind": "wbz",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=20406",
-        "authors": [
-          "TheGamingBram"
-        ],
         "version": "v1.0",
         "page": "https://mkwiiki.org/wiki/Tour_London_Loop_(TheGamingBram)",
         "match": "individually_published_archive"
@@ -6541,9 +6406,6 @@
       "source": {
         "kind": "wbz",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=19952",
-        "authors": [
-          "ZPL"
-        ],
         "version": "v1.1",
         "page": "https://mkwiiki.org/wiki/Tour_Vancouver_Velocity_(ZPL)",
         "match": "individually_published_archive"
@@ -6559,9 +6421,6 @@
       "source": {
         "kind": "wbz",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=22278",
-        "authors": [
-          "FunkyRacer"
-        ],
         "version": "v2.0",
         "page": "https://mkwiiki.org/wiki/Tour_Singapore_Speedway_(FunkyRacer)",
         "match": "individually_published_archive"
@@ -6577,9 +6436,6 @@
       "source": {
         "kind": "wbz",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=20229",
-        "authors": [
-          "TheGamingBram,Cats4Life"
-        ],
         "version": "v1.0",
         "page": "https://mkwiiki.org/wiki/Tour_Bangkok_Rush_(TheGamingBram_%26_Cats4Life)",
         "match": "individually_published_archive"
@@ -6595,9 +6451,6 @@
       "source": {
         "kind": "wbz",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=11308",
-        "authors": [
-          "Mystora, Toadette Hack Fan"
-        ],
         "version": "RC1",
         "page": "https://mkwiiki.org/wiki/Tour_Ninja_Hideaway_(Mystora)",
         "match": "individually_published_archive"
@@ -6613,9 +6466,6 @@
       "source": {
         "kind": "wbz",
         "url": "https://library.mkwiiki.org/scripts/download.php?id=22798",
-        "authors": [
-          "ZPL"
-        ],
         "version": "v1.0",
         "page": "https://mkwiiki.org/wiki/RMX_Rainbow_Road_2_(ZPL)",
         "match": "individually_published_archive"

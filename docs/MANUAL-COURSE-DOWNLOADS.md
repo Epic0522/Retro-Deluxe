@@ -1,5 +1,7 @@
 # Download courses by hand
 
+**Optional catalog workflow.** For a partial build, [map local files to slots](COURSES.md). You can stop after obtaining your chosen files. The 443-file check applies only to the complete legacy catalog.
+
 [Browse all 397 download links and filenames](COURSE-DOWNLOAD-LINKS.md) without running the downloader.
 
 If you see HTTP 403, HTTP 429 or repeated timeouts, stop the automatic fetch with Ctrl+C. **Keep `data/course-inputs/`**. The importer checks files already there and leaves them in place. You can finish a few missing courses at a time.
@@ -28,8 +30,8 @@ Create **`data/manual-courses/`** in your file manager. Click **Download** and s
 
 | Log key | Download | Save as |
 | --- | --- | --- |
-| `dx:21:2` | [N64 Moo Moo Farm (Remake) v1.1](https://library.mkwiiki.org/scripts/download.php?id=15417) | `data/manual-courses/rd_dx_21_2.wbz` |
-| `dx:22:1` | [N64 Koopa Troopa Beach (Original)](https://ct.wiimm.de/d/7791) | `data/manual-courses/rd_dx_22_1.wbz` |
+| `dx:21:2` | [Download WBZ](https://library.mkwiiki.org/scripts/download.php?id=15417) | `data/manual-courses/rd_dx_21_2.wbz` |
+| `dx:22:1` | [Download WBZ](https://ct.wiimm.de/d/7791) | `data/manual-courses/rd_dx_22_1.wbz` |
 
 - Keep WBZ files and ZIPs intact. Renaming a WBZ to SZS will fail. For a large ZIP, you can instead extract the exact member shown and save it as the destination SZS for that key, e.g. `rd_bt_28_0.szs`.
 - Download a shared file once. For `dx:190:1`, save both `rd_dx_190_0.wbz` and `rd_dx_190_1_ai.wbz`.

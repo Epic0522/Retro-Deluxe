@@ -1,6 +1,6 @@
 # Retro Deluxe course downloads
 
-**397 distinct download links** for the default build. Find a log key with Ctrl+F or ⌘F. Save each file once in `data/manual-courses/` under the exact name shown. Keep ZIPs intact. For `dx:190:1`, get both the course and the AI data.
+**397 optional download links.** Choose the files you want for [your slots](COURSES.md). Find a log key with Ctrl+F or ⌘F. Save each file once in `data/manual-courses/` under the exact name shown. Keep ZIPs intact. For `dx:190:1`, get both the course and the AI data.
 
 Follow the [offline import guide](MANUAL-COURSE-DOWNLOADS.md) to verify your files or generate a list of only the missing downloads. Disc files and generated variants have no download links.
 

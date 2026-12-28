@@ -1,5 +1,7 @@
 # Course downloader
 
+**Optional catalog workflow.** For a partial build, [map local files to slots](COURSES.md). You can stop after obtaining your chosen files. The 443-file check applies only to the complete legacy catalog.
+
 [Browse all 397 download links and filenames](COURSE-DOWNLOAD-LINKS.md) without running the downloader.
 
 Start in the project root after [extracting the disc](MANUAL-BUILD.md#1-prepare-the-workspace). Keep the virtual environment active. Use a fresh `data/course-inputs` directory for the first build.
@@ -19,7 +21,7 @@ wszst autoadd --DEST "$PWD/build/auto-add" "$disc" \
 
 **HTTP 403, 429 or timeouts?** Keep your verified files and [download missing courses by hand](MANUAL-COURSE-DOWNLOADS.md). The offline importer writes to the same build directory.
 
-The downloader fetches [GP DK Jungle RC2b](https://library.mkwiiki.org/track.php?id=8555) automatically, sets it to five laps and verifies the result. This course also appears as **ARC DK Jungle**.
+The downloader also prepares derived variants using the source manifest, including this [five-lap source](https://library.mkwiiki.org/track.php?id=8555).
 
 ```sh
 python3 tools/fetch_rd_courses.py --output data/course-inputs \
@@ -45,4 +47,4 @@ Continue with [resource conversion](MANUAL-BUILD.md#2-convert-resources) when th
 | Fix a mismatch | Move the reported file aside. Fetch that key again or obtain the exact version from the [source manifest](../config/rd-release-courses.json). |
 | Locate a missing decoder | Pass `--wszst /path/to/wszst`. If a WBZ needs missing objects, rebuild auto-add with all three demo archives. |
 
-Verification accepts a matching decoded U8 hash or identical file paths and contents. Some inputs need source-specific lap, speed, checkpoint or object fixes. The downloader applies those before checking the result. The legacy Tokyo Blur Dynamic archive (`dx:161:0`) is downloaded and verified but never converted or packed. The playable Dynamic version is `dx:161:5`. Two historical Ancient Lake entries marked `package-only` are excluded by default.
+Verification accepts a matching decoded U8 hash or identical file paths and contents. Some inputs need source-specific lap, speed, checkpoint or object fixes. The downloader applies those before checking the result. The reserved archive `dx:161:0` is verified only. The two `package-only` entries are excluded by default.

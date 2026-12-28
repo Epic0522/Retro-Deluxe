@@ -1,5 +1,7 @@
 # Manual build
 
+**Optional catalog workflow.** For a partial build, [map local files to slots](COURSES.md). You can stop after obtaining your chosen files. The 443-file check applies only to the complete legacy catalog.
+
 For a prepared workspace, use the [build launcher](BUILD.md) to compile the program in one step.
 
 Run from the **Retro Deluxe source package** in a writable directory. Commands use a POSIX shell. Replace `/external` with your own input directory. Keep the disc, extracted data, native Mii files and builds out of source control.
@@ -57,7 +59,7 @@ python3 tools/generate_startline_policy.py
 | Maps and effects | Prepare `build/rd-maps/<content>.json` and its textures, then `build/rd-effects/<content>/course-effects.json` and its banks. Use the map and race effect tools in the resource reference. Run `python3 tools/configure_rd_maps.py` after all maps exist. |
 | Interface | Prepare RD title, labels, cup icons and loading art using the corresponding `cook_rd_*` converters. Assemble preview movies with `tools/assemble_course_previews.py`. Keep movies and audio loose. |
 
-Try a single course before converting the complete set. The legacy Tokyo Blur Dynamic slot keeps save and preview indices stable. It counts toward the 443 verified inputs but is skipped during conversion and packing. The current Dynamic version uses `dx:161:5`. Check the per-course receipt under `build/rd-courses/` for missing inputs.
+One reserved archive is verified but skipped during full conversion. Check per-course receipts under `build/rd-courses/` for missing inputs.
 
 ```sh
 python3 tools/cook_retro_deluxe.py --keys dx:11:0 --jobs 1

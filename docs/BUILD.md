@@ -1,8 +1,8 @@
 # Build Retro Deluxe
 
-**For a prepared workspace**, double-click [build.bat](../build.bat) on Windows or [build.command](../build.command) on macOS. On Linux, run `sh build.command`. The launchers use Python 3.11 or newer. You can also run the commands below directly from the repository root.
+Start with [Map your courses](COURSES.md) to build from any subset of local files. The launcher reads `data/slots.csv` automatically. On a fresh checkout with no prepared headers it creates a blank table. Use `--init-slots` to create one explicitly. This step never downloads courses.
 
-**For a fresh checkout**, you can automate input preparation and course downloads. The source release still requires manually converted Wii resources, RD map and effect data, interface assets, previews and generated headers. An ISO and CFL file alone cannot produce a complete playable SD tree. Check the [resource prerequisites](#resource-prerequisites) before starting large downloads.
+A fresh checkout still needs shared Wii resources, interface assets and generated headers. See [resource prerequisites](#resource-prerequisites). The sections below cover the original program and optional full-catalog stages.
 
 ## Rebuild the program
 
@@ -12,7 +12,7 @@ The repository includes a manifest of filenames and SHA-256 hashes. The 74 gener
 
 1. Put the 74 generated RD files listed in [generated-inputs.json](../config/generated-inputs.json) under `build/generated/mkw/`. The compiler also looks in `include/mkw/`. Use `--headers PATH` for a different directory containing `mkw/`.
 2. Run `python3 tools/build_rd.py --check` to check the SDK, source list and generated file hashes. Course and music counts only show which files are present.
-3. Double-click the launcher or run `python3 tools/build_rd.py --stage program`. This works offline. The result is **`sd-card/3ds/rd-3ds/rd-3ds.3dsx`**. Use it with the matching RD SD resources.
+3. Run `python3 tools/build_rd.py --stage program`. This works offline. The result is **`sd-card/3ds/rd-3ds/rd-3ds.3dsx`**. Use it with the matching RD SD resources.
 
 The program build assembles and validates the shaders, builds Citro3D and CFL, compiles the 281 [program sources](MANUAL-PROGRAM-SOURCES.txt), then links the ELF and creates the 3DSX. Reruns reuse unchanged objects. Use `--jobs 2` on low-memory hosts.
 
@@ -42,7 +42,7 @@ python3 tools/stage_native_mii_resource.py data/CFL_Res.dat
 
 If validation fails, check that you copied the individual file inside `romfs/`. Renaming an `.app` or `romfs.bin` file will fail.
 
-## Prepare inputs
+## Prepare inputs for the optional full catalog
 
 Use the [build requirements](../README.md#requirements). Put your own US RMCE01 revision 0 ISO or WBFS in `data/` and [your 3DS Mii resource](#copy-cfl_resdat-with-godmode9) at `data/CFL_Res.dat`. The launcher prompts for missing paths. If more than one image is present, select one with `--disc`. On Windows use `py -3` instead of `python3` if needed.
 
@@ -63,7 +63,7 @@ python3 tools/build_rd.py --stage courses --offline --keys dx:21:2 dx:22:1
 python3 tools/build_rd.py --stage courses --jobs 1
 ```
 
-Use `--wszst /path/to/wszst` if the decoder is outside PATH. A filtered run covers only the selected keys. The default set requires 443 verified inputs.
+Use `--wszst /path/to/wszst` if the decoder is outside PATH. A filtered run covers only the selected keys. Only the full legacy conversion requires 443 verified inputs.
 
 ## Resource prerequisites
 
@@ -98,4 +98,4 @@ Paths are relative to the repository root. This table covers the launcher's main
 python3 tools/build_rd.py --stage all
 ```
 
-With no stage specified, the launcher rebuilds the program when the headers are ready. Missing generated inputs or explicit disc, CFL, music or manual course paths select the full workflow. Use an explicit stage to run just that step. A failure stops the build. Keep the working files, correct the reported prerequisite and rerun. Use a dedicated checkout for conversion since the converters regenerate files under `include/mkw/` and `sd-card/`.
+Explicit stages run independently of the slot table. Without a table, the launcher can rebuild a prepared program. Only explicit resource stages request catalog downloads. Use a dedicated checkout for the full conversion since it regenerates files under `include/mkw/` and `sd-card/`.

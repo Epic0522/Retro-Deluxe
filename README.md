@@ -4,15 +4,15 @@
 
 # Retro Deluxe
 
-Retro Deluxe brings [Mario Kart Wii 3DS Redux](https://github.com/Epic0522/MarioKartWii-3DS-Redux) to courses from across the Mario Kart series.
+Retro Deluxe is an offline course launcher built on [Mario Kart Wii 3DS Redux](https://github.com/Epic0522/MarioKartWii-3DS-Redux). You choose the Wii-format courses, assign them to slots and build your own local pack. Leave any positions you don't want blank.
 
-**Offline play only.** Requires a New Nintendo 3DS family system.
+**Hardware target** · New Nintendo 3DS family. A small selection reduces downloads and storage. Performance on older systems depends on the individual course and remains unverified.
 
-[Course list](docs/COURSES.md) | [Platform features](#platform-features) | [Controls](#controls) | [Build guide](#building) | [Course credits](docs/COURSE-CREDITS.md)
+[Map your courses](docs/COURSES.md) | [Platform features](#platform-features) | [Controls](#controls) | [Build guide](#building)
 
 ## Features
 
-- **Courses.** 52 cups, 208 tracks and 40 battle arenas. The [443-entry catalog](docs/COURSES.md) includes alternate layouts and one download-only archive. Filter by platform or version.
+- **Course slots.** 52 cups with 208 race positions, additional variant slots and 40 battle positions. Start with one race or one arena. Grand Prix needs four filled positions in the same cup.
 - **Modes.** Grand Prix, Time Trials, solo or team VS, Balloon Battle and Coin Runners. Choose Mirror or 200cc as the extra class.
 - **Free Roam.** Practise with a chosen item or random item boxes.
 - **VS items.** Item Switch, Fever and Meltdown.
@@ -44,11 +44,17 @@ Choose **Off**, **Course** (matching platform only) or **All**. **Display Range*
 
 ## Building
 
-### Build launcher
+### Map and build
 
-Double-click [build.bat](build.bat) on Windows or [build.command](build.command) on macOS. On Linux run `sh build.command`. See the [launcher guide](docs/BUILD.md) for offline builds and individual stages.
+With a [prepared workspace](docs/COURSES.md#shared-inputs), run these commands from the project root.
 
-To rebuild the 3DSX, install Python 3.11+ and the devkitPro 3DS toolchain, then provide the [74 generated RD files](config/generated-inputs.json). These files are absent from a fresh checkout. Run `python3 tools/build_rd.py --check` to list missing program inputs. For a full SD build, check the [required resource paths](docs/BUILD.md#resource-prerequisites) before downloading courses.
+```sh
+python3 tools/build_rd.py --init-slots
+# Fill in the file column in data/slots.csv and save it.
+python3 tools/build_rd.py --slots data/slots.csv
+```
+
+You can also double-click [build.bat](build.bat) on Windows or [build.command](build.command) on macOS once the table exists. On Linux run `sh build.command`. Only the files you assign are converted. The [slot guide](docs/COURSES.md) covers paths, validation and installation.
 
 ### Requirements
 
@@ -56,18 +62,13 @@ To rebuild the 3DSX, install Python 3.11+ and the devkitPro 3DS toolchain, then 
 - Local music in `asset/audio/` or a separate `Retro-Deluxe-3DS-Music` folder with the [499 listed audio files](config/rd-music.json).
 - Python 3.11+, Node.js, npm, Git, FFmpeg, a host C/C++ compiler, Wiimms SZS Tools, devkitARM, libctru, picasso, tex3ds and 3dsxtool. CIA builds also need makerom and bannertool.
 
-### Manual steps
+### Other tools
 
-1. [Prepare the workspace and extract the disc](docs/MANUAL-BUILD.md#1-prepare-the-workspace).
-2. [Fetch and verify 443 course inputs](docs/RD-DISTRIBUTION.md) or [import manual downloads](docs/MANUAL-COURSE-DOWNLOADS.md). [All 397 download links](docs/COURSE-DOWNLOAD-LINKS.md). The legacy Tokyo Blur Dynamic archive is download-only.
-3. [Convert resources](docs/MANUAL-BUILD.md#2-convert-resources).
-4. [Pack the SD resources](docs/MANUAL-BUILD.md#3-pack-the-sd-resources).
-5. [Build the 3DSX](docs/MANUAL-BUILD.md#4-compile-the-game).
-6. [Build the CIA](docs/MANUAL-BUILD.md#5-optional-cia) (optional).
+The [build guide](docs/BUILD.md) covers program-only builds and shared assets. The [downloader](docs/RD-DISTRIBUTION.md), [manual import](docs/MANUAL-COURSE-DOWNLOADS.md) and [download links](docs/COURSE-DOWNLOAD-LINKS.md) are optional sources. The [manual build reference](docs/MANUAL-BUILD.md) documents the full legacy workflow.
 
 ## Installing and running
 
-Copy `sd-card/3ds/rd-3ds/` to `sd:/3ds/rd-3ds/`. Both launch methods require these files.
+For a mapped build, copy the contents of `build/rd-slots/3ds/rd-3ds/` into a [prepared RD installation](docs/COURSES.md#install) at `sd:/3ds/rd-3ds/`. Keep the generated program and its slot packs together.
 
 - **Homebrew Launcher** — Run `rd-3ds.3dsx`.
 - **HOME Menu** — Install the matching CIA.
@@ -154,12 +155,6 @@ Keep game assets, generated files, saves and system resources out of source chan
 - **CFL contributors** - native Mii rendering support.
 - **ogws and mkw decompilation projects** - original-behavior references.
 - **Project CTR / makerom and bannertool contributors** - packaging tools.
-
-### Course authors
-
-[Full credits by course and version](docs/COURSE-CREDITS.md) cover all 403 racing layouts and 40 battle arenas. Thanks to the Mario Kart Wii Deluxe and Retro Rewind teams for their course collections and to the MKWiiki Library and Wiimm for cataloguing the releases.
-
--Frax-, acaruso, AltairYoshi, AndyK, Atlas, BBO214, Bear, Betelrama, Brawlboxgaming, Bri, Bruh de la Boi, bugsy, Cats4Life, ChaosShadow23, Cotni, cpFusion, CrazyManRick, Crile, CyrusTheYoshi, D-Turnip, Darkmario957, DarkyBenji, Demonz, Destiney13131vr, Diego Vapy, DJ Lowgey, Dylanmario, Ermelber, FJRoyet, Flint, Fraz, Fuffina, FunkyDude15, FunkyRacer, Gabriela, Golden RS, Hyruyoshi, Iggy Ze Koopa, ISwearChris, James, Jasperr, Jaunn666, JealCat, JorisMKW, Josei, KaneTheSnowman, KantoEpic, kHacker35000vr, King Boo Gaming, Kozakura, LTC 91, Luca, maczkopeti, MikuMK, Mr. Brian, MrFluffy, MrKoeikoei, MysterE99, Mystora, NiAlBlack, Nintendo, Numerosity, ordartz, Outlaw Runner, Paratroopa3, PlayersPurity, Pointy Pighead Games, Quajeek99, Questorian, Retrostyle12, Riidefi, Ro, Saiveeon, SamanthaMK, ScyHigh, SeaOfPixels, Seeky, Skipper93653, Slimeserver, Sniki, Squadaloo, SquireTurnbolt, Strobenz, sup3rsmash8, Super-Daisy55, SuperMario64DS, TacoJosh, TailsCraft, the_j_d0c, TheBeefBai, TheGamingBram, Toadette Hack Fan, Tock, Torran, UltraWario, Vanillavaquita, Velo, Waltz, Wexos, xBlue98, xMeap826, Yoshidude4, Zachruff, Zeraora, zilly, ZPL.
 
 See [LICENSE](LICENSE), [NOTICE](NOTICE) and [licenses/](licenses/) for
 attribution and licensing, including unresolved original-port and CFL license

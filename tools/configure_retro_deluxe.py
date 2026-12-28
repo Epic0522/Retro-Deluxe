@@ -15,6 +15,8 @@ ROUTE_LABELS = {
 
 
 def course_display_name(entry):
+    if 'slot_content' in entry:
+        return entry['name']
     route = ROUTE_LABELS.get(entry['key'])
     if route:
         return f"{entry['family_name']} ({route})"
@@ -134,6 +136,9 @@ def main():
         'inline unsigned variantCount(unsigned base){unsigned n=0;for(const auto& c:Courses)if(c.base==base)++n;return n;}',
         'inline const char* cupName(unsigned cup){return Courses[cup*4].cup;}',
         '}', '']
+    if 'slot_platforms' in profile:
+        lines.insert(-2, 'inline constexpr unsigned SlotPlatforms[]={' +
+                     ','.join(map(str, profile['slot_platforms'])) + '};')
     labels = profile.get("CourseVariantNames") or variant_labels(rows)
     if profile.get('public_layout'):
         menu_names = profile['RaceCourseNames']

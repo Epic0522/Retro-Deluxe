@@ -164,7 +164,12 @@ public:
  unsigned cupSlot(unsigned cup)const;
  void focusCup(unsigned cup);
  bool cupInScope(unsigned cup)const;
- bool baseInScope(unsigned base)const{return courseInScope(base,selection.platformMask);}
+ bool baseInScope(unsigned base)const{
+#ifdef MKW_SLOT_BUILD
+  if(base>=CourseCount||!(base<RaceCourseCount?selectableStyleCount(base)>0:Courses[base].supported))return false;
+#endif
+  return courseInScope(base,selection.platformMask);
+ }
  bool hasScopedCourses(bool battle=false,bool fullCup=false,unsigned variants=0)const;
  unsigned pendingPlatformMask=AllCoursePlatforms;
  static constexpr unsigned FeatureVisibleRows=6;

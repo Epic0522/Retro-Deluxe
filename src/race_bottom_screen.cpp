@@ -235,7 +235,11 @@ bool RaceBottomScreen::load(Renderer& renderer,unsigned course){
     m.statusIcons.loadMemory(RaceStatusTextureData,sizeof(RaceStatusTextureData));
     if(Courses[course].battle)renderer.loadVramTexture(m.scores,BattleBottomScoreTexture);
     if(!Courses[course].battle)renderer.loadVramTexture(m.map,c.texture);
+#ifdef MKW_SLOT_BUILD
+    m.authored=nullptr;
+#else
     m.authored=rdAuthoredMap(course);
+#endif
     if(m.authored){
         if(!renderer.loadVramTexture(m.overview,m.authored->texture)){
             std::fprintf(stderr,"authored overview missing: %s\n",m.authored->texture);

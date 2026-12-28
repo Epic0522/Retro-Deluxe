@@ -23,7 +23,7 @@ def digest(path):
         return hashlib.file_digest(stream, 'sha256').hexdigest()
 
 
-def preflight(headers):
+def preflight(headers, mapped=False):
     tools = [sdk.arm('arm-none-eabi-' + n) for n in ('gcc', 'g++', 'ar')]
     tools += [sdk.tool('3dsxtool'), sdk.tool('picasso'), sdk.root() / 'libctru/lib/libctru.a']
     issues = [f'Missing {p} (check DEVKITPRO)' for p in tools if not p.is_file()]
@@ -33,6 +33,8 @@ def preflight(headers):
     issues += ['Missing source ' + s for s in sources if not (ROOT / s).is_file()]
     files = json.loads((ROOT / 'config/generated-inputs.json').read_text())['files']
     for name, expected in files.items():
+        if mapped and name in ('mkw/course_catalog.hpp', 'mkw/course_effect_roots.hpp'):
+            continue
         path = next((base / name for base in (headers, ROOT / 'include')
                      if (base / name).is_file()), None)
         if path is None:
@@ -108,8 +110,12 @@ def libraries(jobs):
         temp.replace(BUILD / archive)
 
 
-def build(headers, jobs, art=None, version=505):
-    issues = preflight(headers)
+def build(headers, jobs, art=None, version=505, *, slot_headers=None, game=GAME):
+    issues = preflight(headers, mapped=slot_headers is not None)
+    if slot_headers:
+        for name in ('course_catalog.hpp', 'course_effect_roots.hpp', 'rd_map_assets.hpp'):
+            if not (slot_headers / 'mkw' / name).is_file():
+                issues.append('Missing slot header ' + name)
     if issues:
         raise ValueError('\n'.join(issues) + '\nSee docs/BUILD.md for generated input requirements.')
     if art and not all((art / n).is_file() for n in ('banner.bnr', 'icon.icn')):
@@ -124,6 +130,9 @@ def build(headers, jobs, art=None, version=505):
                    '-ffunction-sections', '-fdata-sections', '-fno-exceptions', '-fno-rtti',
                    '-fcheck-new', '-fno-strict-aliasing', '-D__3DS__', '-DREVOLUTION',
                    '-DMKW_RELEASE', '-DKINOKO_QUIET', '-Wno-psabi', '-Wno-attributes', f'-ffile-prefix-map={ROOT}/=']
+    if slot_headers:
+        flags.append('-DMKW_SLOT_BUILD')
+        includes.insert(0, slot_headers)
     flags += ['-I' + path.as_posix() for path in includes] + ['-Ibuild']
     sources = [Path(s) for s in (ROOT / 'docs/MANUAL-PROGRAM-SOURCES.txt').read_text().splitlines()]
     cxx = sdk.arm('arm-none-eabi-g++')
@@ -135,13 +144,13 @@ def build(headers, jobs, art=None, version=505):
         '-Wl,--gc-sections', *['-Wl,--wrap=' + name for name in WRAPS], '@build/objects.rsp',
         'build/libCFL.a', 'build/libcitro3d.a', '-L' + str(sdk.root() / 'libctru/lib'),
         '-lctru', '-lm', '-o', elf)
-    GAME.mkdir(parents=True, exist_ok=True)
+    game.mkdir(parents=True, exist_ok=True)
     tmp = BUILD / 'rd-3ds.3dsx'
     run(sdk.tool('3dsxtool'), elf, tmp)
     with tmp.open('rb') as stream:
         if tmp.stat().st_size < 32 or stream.read(4) != b'3DSX':
             raise ValueError('3dsxtool did not produce a valid 3DSX header')
-    program = GAME / tmp.name
+    program = game / tmp.name
     tmp.replace(program)
     print('Built', program, digest(program), flush=True)
     if art:

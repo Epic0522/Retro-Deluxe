@@ -298,10 +298,19 @@ def stage_sd():
 
 
 def check(args):
-    issues = program.preflight(args.headers)
+    import rd_slots
+    csv = args.slots or rd_slots.DEFAULT
+    mapped = args.stage == 'auto' and (args.slots or csv.exists())
+    if mapped:
+        print(f'Assigned slots: {len(rd_slots.read_slots(csv))}. Unassigned slots are optional.')
+    issues = [] if args.pack_only else program.preflight(args.headers, mapped=bool(mapped))
     for issue in issues:
         print(issue)
-    print(f'Program check: {len(issues)} issue(s)')
+    if not args.pack_only:
+        print(f'Program check: {len(issues)} issue(s)')
+    if mapped:
+        print('Course conversion and shared assets are not checked. See docs/COURSES.md.')
+        return int(bool(issues))
     music = args.music or ROOT / 'asset'
     expected = read(ROOT / 'config/rd-music.json')
     print('Local music files present:', sum((music / n).is_file() for n in expected), '/', len(expected))
@@ -316,7 +325,11 @@ def check(args):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--stage', choices=('auto', 'prepare', 'courses', 'convert', 'pack', 'program', 'all'),
-                        default='auto', help='auto builds the program when headers are ready, else runs all stages')
+                        default='auto', help='auto uses data/slots.csv, builds a prepared program or creates a blank slot table')
+    parser.add_argument('--slots', type=Path, help='Use a local slot CSV with --stage auto')
+    parser.add_argument('--pack-only', action='store_true', help='Generate slot packs and headers without compiling the program')
+    parser.add_argument('--init-slots', action='store_true', help='Create an empty slot CSV without overwriting')
+    parser.add_argument('--extracted', type=Path, help='Existing RMCE01 extraction for a slot build')
     parser.add_argument('--check', action='store_true', help='Check program inputs and report local resource counts')
     parser.add_argument('--disc', type=Path, help='US RMCE01 ISO or WBFS')
     parser.add_argument('--cfl', type=Path, help='Your 3DS CFL_Res.dat')
@@ -343,16 +356,28 @@ def main():
     os.environ['PYTHONPATH'] = str(ROOT / 'vendor/gclib') + os.pathsep + os.environ.get('PYTHONPATH', '')
     os.environ['PATH'] = os.pathsep.join([str(sdk.root() / 'tools/bin'), str(sdk.root() / 'devkitARM/bin'),
                                          os.environ.get('PATH', '')])
+    stage = args.stage
+    if stage != 'auto' and (args.slots or args.init_slots or args.extracted or args.pack_only):
+        parser.error('Slot options require --stage auto')
+    if args.pack_only and (args.cia_art or args.init_slots):
+        parser.error('--pack-only requires a slot table and cannot create a CIA')
+    if args.pack_only and not args.slots:
+        args.slots = DATA / 'slots.csv'
     if args.check:
         return check(args)
     BUILD.mkdir(exist_ok=True)
-    stage = args.stage
     if stage == 'auto':
-        explicit_inputs = args.disc or args.cfl or args.music or args.manual_dir
-        missing = program.preflight(args.headers)
-        if not explicit_inputs and missing and any(not s.startswith('Missing generated input') for s in missing):
-            raise ValueError('\n'.join(s for s in missing if not s.startswith('Missing generated input')))
-        stage = 'all' if explicit_inputs or missing else 'program'
+        import rd_slots
+        if args.init_slots:
+            return rd_slots.template(args.slots or rd_slots.DEFAULT)
+        if args.slots or rd_slots.DEFAULT.exists():
+            args.slots = args.slots or rd_slots.DEFAULT
+            if args.extracted and args.disc:
+                parser.error('Choose --disc or --extracted')
+            return rd_slots.build(args, sys.modules[__name__])
+        if args.extracted or args.disc or args.cfl or args.music or args.manual_dir or program.preflight(args.headers):
+            return rd_slots.template(rd_slots.DEFAULT)
+        stage = 'program'
     print('Retro Deluxe build:', stage, flush=True)
     if stage == 'all':
         print('The full run also needs prepared Wii, UI, map, effect and generated inputs. See docs/BUILD.md.', flush=True)

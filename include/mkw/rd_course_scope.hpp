@@ -42,6 +42,9 @@ inline constexpr const char* PlatformFeatureNames[PlatformFeatureCount]={
 inline constexpr unsigned AllCoursePlatforms=(1u<<CoursePlatformCount)-1;
 inline unsigned coursePlatform(unsigned base){
  if(base>=CourseCount)return CoursePlatformCount;
+#ifdef MKW_SLOT_BUILD
+ return SlotPlatforms[base];
+#else
  const char* name=Courses[base].name;
  if(!std::strncmp(name,"Wii U ",6))return 7;
  if(!std::strncmp(name,"Tour ",5)||!std::strncmp(name,"RMX ",4))return unsigned(PlatformFeature::AutoAccelerate);
@@ -53,6 +56,7 @@ inline unsigned coursePlatform(unsigned base){
   if(!std::strncmp(name,CoursePlatforms[i],n)&&name[n]==' ')return i;
  }
  return CoursePlatformCount;
+#endif
 }
 inline unsigned raceCoursePlatform(unsigned content){
  if(content>=CourseCount)return CoursePlatformCount;

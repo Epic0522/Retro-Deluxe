@@ -46,6 +46,9 @@ inline int uiScopedCupPreviewRow(const MenuState& state){
  return count&&(!full||count<4)?int(rows[(state.age/480u)%count]):-1;
 }
 inline unsigned uiCupPreviewRegion(const MenuState& state){
+#ifdef MKW_SLOT_BUILD
+ return unsigned(std::size(UiMovieRegions));
+#endif
  if(state.page!=UiPage::Cup&&state.page!=UiPage::BattleCup)return unsigned(std::size(UiMovieRegions));
  const bool battle=state.page==UiPage::BattleCup;
  const int row=uiScopedCupPreviewRow(state);

@@ -142,7 +142,7 @@ def entries():
     if catalog.get('public_layout'):
         rows = sorted((e for c in catalog['categories'] for e in c['entries']),
                       key=lambda e: e['runtime_index'])
-        return [dict(e, asset_index=e['legacy_index'], content='rd_' + e['key'].replace(':', '_'))
+        return [dict(e, asset_index=e['legacy_index'], content=e.get('slot_content') or 'rd_' + e['key'].replace(':', '_'))
                 for e in rows]
     main = [e for c in catalog['categories'] for e in c['entries'] if not e['variant']]
     variants = [e for c in catalog['categories'] for e in c['entries'] if e['variant']]

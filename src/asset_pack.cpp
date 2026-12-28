@@ -24,7 +24,13 @@ struct Archive {
 // Only the current course index joins the shared menu and race archives.
 struct Archives {
  LightLock lock;bool tried=false;
- std::array<Archive,6> list{{{""},{"menu.pak"},{"race.pak"},{"resources.pak"},{"courses-0.pak"},{"courses-1.pak"}}};
+ std::array<Archive,6> list{{{""},{"menu.pak"},{"race.pak"},{"resources.pak"},
+#ifdef MKW_SLOT_BUILD
+ {"slots-0.pak"},{"slots-1.pak"}
+#else
+ {"courses-0.pak"},{"courses-1.pak"}
+#endif
+ }};
  Archives(){LightLock_Init(&lock);}
 };
 Archives& archives(){static Archives value;return value;}
@@ -149,8 +155,16 @@ FILE* openFile(const char* path,const char* mode){
  while(*path=='/')++path;
  if(std::strncmp(path,"models/",7)&&std::strncmp(path,"textures/",9)&&std::strncmp(path,"Race/",5))return nullptr;
  auto& all=archives();LightLock_Lock(&all.lock);const Entry* unused=nullptr;lookup(all,"",&unused);
- const auto* entry=all.list[3].find(path);const Entry copy=entry?*entry:Entry{};LightLock_Unlock(&all.lock);
+ const Archive* source=&all.list[3];
+ const auto* entry=source->find(path);
+#ifdef MKW_SLOT_BUILD
+ // Slot archives and model lists are streamed before opening the nested pack.
+ for(unsigned i=4;!entry&&i<all.list.size();++i){
+  source=&all.list[i];entry=source->find(path);
+ }
+#endif
+ const Entry copy=entry?*entry:Entry{};LightLock_Unlock(&all.lock);
  if(!entry||std::uint64_t(copy.offset)+copy.size>std::uint64_t(std::numeric_limits<long>::max()))return nullptr;
- return fileView("resources.pak",copy);
+ return fileView(source->path.c_str(),copy);
 }
 }

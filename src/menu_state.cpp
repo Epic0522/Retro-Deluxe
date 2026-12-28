@@ -435,11 +435,16 @@ bool MenuState::cupUnlocked(unsigned cup)const{
   any|=available;
  }
  if(!any)return false;
+#ifdef MKW_SLOT_BUILD
+ // A sparse layout may have no earlier cups to unlock this one.
+ return true;
+#else
  const int retail=retailCupForRd(cup);
  if(retail<0)return true;
  if(selection.mode==UiMode::GrandPrix)return licenseCupUnlocked(unlocks(),unsigned(retail),recordEngine(unsigned(selection.engineClass)));
  for(unsigned cc=0;cc<4;++cc)if(licenseCupUnlocked(unlocks(),unsigned(retail),cc))return true;
  return false;
+#endif
 }
 bool MenuState::supportsRace()const{
  // Browsing a retail menu does not silently change the chosen race rules or

@@ -2,9 +2,13 @@
 
 See [features and controls](README.md). The source includes the latest wheel shadow selection optimization. Hardware timing is pending.
 
+## Unreleased
+
+- Build a personal pack from local files with the slot mapper. Empty positions require no download.
+
 ## RD 505
 
-- The downloader now prepares the five-lap ARC DK Jungle automatically. The 443-entry catalog includes the legacy Tokyo Blur Dynamic archive for verification only.
+- Updated the optional downloader to handle derived lap counts and a verification-only archive.
 - Added directional air tricks, wall rides and charged jumps under Platform Features. Multiple tricks in one jump give one landing boost.
 - Added Fever and Meltdown VS rules, Auto spectator controls and a finish flag in the item display.
 - Updated wrong-way warnings, lap display, mushroom bounce recovery, Desert Hills fire snakes and local shadow lights.

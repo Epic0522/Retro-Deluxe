@@ -269,7 +269,7 @@ def course_lighting(archive, source_asset=None):
     """Lights (flags, space, direction, colour) and ambient colours of one course
     from include/mkw/course_lighting.hpp (tools/cook_course_lighting.py)."""
     import re
-    if source_asset is not None or Path(archive).stem.startswith('rd_dx_'):
+    if source_asset is not None or Path(archive).stem.startswith(('rd_dx_', 'rd_slot_')):
         from cook_course_lighting import archive as read_archive, parse_blight
         source = ROOT / 'assets/courses' / (source_asset or Path(archive).stem) / 'posteffect/posteffect.blight'
         if source.is_file():

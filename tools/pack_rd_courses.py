@@ -87,7 +87,8 @@ def pack_entry(entry):
     # Original Wii courses continue using their native water behavior.
     water_assets={}
     water_name='models/'+key+'_water.bin'
-    if 'stock_course' not in entry:
+    # Authored water patches are bound to exact source archives.
+    if 'stock_course' not in entry and not key.startswith('rd_slot_'):
         staged=ROOT/'build/rd-water-final'/water_name
         source=staged if staged.is_file() else OUT/water_name
         raw=add(water_name,source) if source.is_file() else None

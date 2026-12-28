@@ -942,6 +942,9 @@ public:
  void movie(const char* prefix,unsigned i,const char* base,const char* name,Pose p={},float a=1,float u0=0,float v0=0,float u1=1,float v1=1){
   const bool battlePreview=!std::strcmp(prefix,"battle_preview_"),battleCup=!std::strcmp(prefix,"battle_cup_movie_");
   const bool coursePreview=!std::strcmp(prefix,"course_preview_")||battlePreview,cupPreview=!std::strcmp(prefix,"cup_movie_")||battleCup;
+#ifdef MKW_SLOT_BUILD
+  if(coursePreview||cupPreview)return; // The stock movies depict different courses.
+#endif
   if(coursePreview||cupPreview){
    char key[64];std::snprintf(key,sizeof key,battlePreview?"rd_battle_preview_%u":battleCup?"rd_battle_cup_movie_%u":coursePreview?"rd_course_preview_%u":"rd_cup_movie_%u",i);
    const unsigned region=uiFindMovieRegion(key);if(region>=std::size(UiMovieRegions))return;
