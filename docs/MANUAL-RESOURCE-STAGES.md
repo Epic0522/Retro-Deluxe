@@ -1,8 +1,7 @@
 # Manual resource stage reference
 
-Each row describes one former stage. Execute individual operations yourself;
-there is no scheduler, resume mechanism or build-all command. Prerequisites and
-output locations must be supplied manually. This is an operation reference,
+The [build launcher](BUILD.md) handles the program build and selected resource stages.
+This table describes individual operations and inputs for the remaining manual work. This is an operation reference,
 not a newly validated from-disc recipe. `{py}`, `{disc}`, `{jobs}` are placeholders.
 Rows referencing removed batch entrypoints must be split as described in
 MANUAL-BUILD.md; those entrypoints are unavailable.

@@ -44,13 +44,19 @@ Choose **Off**, **Course** (matching platform only) or **All**. **Display Range*
 
 ## Building
 
+### Build launcher
+
+Double-click [build.bat](build.bat) on Windows or [build.command](build.command) on macOS. On Linux run `sh build.command`. See the [launcher guide](docs/BUILD.md) for offline builds and individual stages.
+
+To rebuild the 3DSX, install Python 3.11+ and the devkitPro 3DS toolchain, then provide the [74 generated RD files](config/generated-inputs.json). These files are absent from a fresh checkout. Run `python3 tools/build_rd.py --check` to list missing program inputs. For a full SD build, check the [required resource paths](docs/BUILD.md#resource-prerequisites) before downloading courses.
+
 ### Requirements
 
 - Your own US Mario Kart Wii disc image (RMCE01, ISO or WBFS) and your own 3DS `CFL_Res.dat`.
-- The separate `Retro-Deluxe-3DS-Music` folder with the [499 listed audio files](config/rd-music.json).
-- Python 3, Node.js, npm, Git, FFmpeg, a host C/C++ compiler, Wiimms SZS Tools, devkitARM, libctru, picasso, tex3ds and 3dsxtool. CIA builds also need makerom and bannertool.
+- Local music in `asset/audio/` or a separate `Retro-Deluxe-3DS-Music` folder with the [499 listed audio files](config/rd-music.json).
+- Python 3.11+, Node.js, npm, Git, FFmpeg, a host C/C++ compiler, Wiimms SZS Tools, devkitARM, libctru, picasso, tex3ds and 3dsxtool. CIA builds also need makerom and bannertool.
 
-### Steps
+### Manual steps
 
 1. [Prepare the workspace and extract the disc](docs/MANUAL-BUILD.md#1-prepare-the-workspace).
 2. [Fetch and verify 443 course inputs](docs/RD-DISTRIBUTION.md) or [import manual downloads](docs/MANUAL-COURSE-DOWNLOADS.md). [All 397 download links](docs/COURSE-DOWNLOAD-LINKS.md). The legacy Tokyo Blur Dynamic archive is download-only.

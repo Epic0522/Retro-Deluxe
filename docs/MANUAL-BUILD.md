@@ -1,5 +1,7 @@
 # Manual build
 
+For a prepared workspace, use the [build launcher](BUILD.md) to compile the program in one step.
+
 Run from the **Retro Deluxe source package** in a writable directory. Commands use a POSIX shell. Replace `/external` with your own input directory. Keep the disc, extracted data, native Mii files and builds out of source control.
 
 ## 1. Prepare the workspace
@@ -34,12 +36,12 @@ Check the game ID in `data/extracted/disc-files.json`. Use **RMCE01**. WBFS is a
 
 ## 2. Convert resources
 
-Set `game` to the local SD staging folder. Copy the two music directories from the separate music package. The [music manifest](../config/rd-music.json) lists 499 files, including the looping title theme at `audio/rd/title.brstm`. Stock streams and sound effects come from the disc.
+Set `game` to the local SD staging folder. Use the two music directories under `asset/audio/` or copy them from the separate music package. The [music manifest](../config/rd-music.json) lists 499 files, including the looping title theme at `audio/rd/title.brstm`. Stock streams and sound effects come from the disc.
 
 ```sh
 game=sd-card/3ds/rd-3ds
 mkdir -p "$game/audio"
-cp -R /external/Retro-Deluxe-3DS-Music/audio/tracks /external/Retro-Deluxe-3DS-Music/audio/rd "$game/audio/"
+cp -R asset/audio/tracks asset/audio/rd "$game/audio/"
 python3 tools/unpack_szs.py data/extracted/Race/Common.szs assets/common
 python3 tools/unpack_szs.py data/extracted/Scene/UI/Font.szs assets/race-ui/Font
 node tools/bundle_cooker.mjs tools/export_brres.ts
