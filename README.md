@@ -52,7 +52,7 @@ To rebuild the 3DSX, install Python 3.11+ and the devkitPro 3DS toolchain, then 
 
 ### Requirements
 
-- Your own US Mario Kart Wii disc image (RMCE01, ISO or WBFS) and your own 3DS `CFL_Res.dat`.
+- Your own US Mario Kart Wii disc image (RMCE01, ISO or WBFS) and [`CFL_Res.dat` from your own 3DS](docs/BUILD.md#copy-cfl_resdat-with-godmode9).
 - Local music in `asset/audio/` or a separate `Retro-Deluxe-3DS-Music` folder with the [499 listed audio files](config/rd-music.json).
 - Python 3.11+, Node.js, npm, Git, FFmpeg, a host C/C++ compiler, Wiimms SZS Tools, devkitARM, libctru, picasso, tex3ds and 3dsxtool. CIA builds also need makerom and bannertool.
 

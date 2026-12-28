@@ -24,9 +24,27 @@ python3 tools/build_rd.py --stage program --cia-art /path/to/production --cia-ve
 
 The CIA appears at `build/Mario-Kart-Retro-Deluxe.cia`. It still needs the SD resources. The script does not install anything on the console.
 
+## Copy CFL_Res.dat with GodMode9
+
+The build uses the shared Mii graphics archive from your own 3DS. This is separate from the CFL Tool model `IconBody.iqm`. If you already have a working copy, skip to step 5.
+
+1. With [GodMode9](https://3ds.hacks.guide/godmode9-usage.html) already installed as a Luma3DS payload, hold **START** while powering on. Select **GodMode9** if the chainloader menu appears.
+2. Open **[1:] SYSNAND CTRNAND** and browse to `title/0004009b/00010202/content/`. This is [shared data title 0004009B00010202](https://docs.mikage.app/Title_list/#0004009b-shared-data-archives).
+3. Press **A** on the `.app` file, choose **NCCH image options…** → **Mount image to drive**, and open the mounted drive. Enter the **romfs** folder. If the title has multiple `.app` files, use the one containing `romfs/CFL_Res.dat`.
+4. Highlight **CFL_Res.dat**, press **A** and select **Copy to 0:/gm9/out**. This only needs read access to NAND. Cancel any prompt to unlock NAND writing. Power off before removing the SD card.
+5. On your computer, copy `SD:/gm9/out/CFL_Res.dat` to **`data/CFL_Res.dat`** in the project, creating `data/` if needed. Keep the filename unchanged.
+
+To validate the file on its own, run the following command from the repository root. It checks all 20 sections and stages a copy in `build/native-mii-resource/mii/`. The launcher's `prepare` stage does this automatically.
+
+```sh
+python3 tools/stage_native_mii_resource.py data/CFL_Res.dat
+```
+
+If validation fails, check that you copied the individual file inside `romfs/`. Renaming an `.app` or `romfs.bin` file will fail.
+
 ## Prepare inputs
 
-Use the [build requirements](../README.md#requirements). Put your own US RMCE01 revision 0 ISO or WBFS in `data/` and your 3DS resource at `data/CFL_Res.dat`. The launcher prompts for missing paths. If more than one image is present, select one with `--disc`. On Windows use `py -3` instead of `python3` if needed.
+Use the [build requirements](../README.md#requirements). Put your own US RMCE01 revision 0 ISO or WBFS in `data/` and [your 3DS Mii resource](#copy-cfl_resdat-with-godmode9) at `data/CFL_Res.dat`. The launcher prompts for missing paths. If more than one image is present, select one with `--disc`. On Windows use `py -3` instead of `python3` if needed.
 
 ```sh
 python3 tools/build_rd.py --stage prepare --disc "/path/to/Mario Kart Wii.iso" --cfl "/path/to/CFL_Res.dat"

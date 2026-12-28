@@ -10,6 +10,8 @@ Install devkitARM, libctru, picasso, 3dsxtool, tex3ds, Python 3, Node.js, npm, F
 
 Keep the bundled Kinoko, Citro3D and CFL patches. Place the pinned noclip.website and gclib checkouts under `vendor/noclip` and `vendor/gclib`. Apply `patches/noclip-brres.patch` to noclip.
 
+For the 3DS Mii resources, [copy `CFL_Res.dat` with GodMode9](BUILD.md#copy-cfl_resdat-with-godmode9) to `data/CFL_Res.dat` in this checkout.
+
 For Mii portraits, download [IconBody.iqm](https://github.com/Epic0522/cfl-tool-archive/blob/e75c8add3b91da024b1d6d50c24dd8dea28a6e0e/data/IconBody.iqm) from the [CFL Tool archive](https://github.com/Epic0522/cfl-tool-archive) and save it as `vendor/cfl-tool/data/IconBody.iqm`. The generator verifies the file against `icon_body_sha256` in `dependencies.json`. You can also use an existing checkout or extracted snapshot.
 
 For automated downloads, use `cfl_tool.url` and `cfl_tool.commit`. The `upstream_url` and `upstream_commit` fields identify [jamesrhg’s original CFL Tool](https://github.com/jamesrhg/cfl-tool) for attribution.
@@ -28,7 +30,7 @@ npm ci --no-audit --no-fund
 mkdir -p build sd-card/3ds/rd-3ds/mii
 python3 tools/extract_disc.py /external/RMCE01.iso data/extracted --list-only
 python3 tools/extract_disc.py /external/RMCE01.iso data/extracted --prefix Race/ --prefix Scene/ --prefix sound/ --prefix thp/ --prefix Boot/ --prefix rel/
-python3 tools/stage_native_mii_resource.py /external/CFL_Res.dat
+python3 tools/stage_native_mii_resource.py data/CFL_Res.dat
 cp build/native-mii-resource/mii/CFL_Res.dat sd-card/3ds/rd-3ds/mii/
 ```
 
