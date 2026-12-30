@@ -12,7 +12,7 @@ import struct
 import subprocess
 import sys
 import tempfile
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
 from html import escape
 from http.client import HTTPException
 from pathlib import Path
@@ -171,13 +171,111 @@ def member_sha256(data):
     return digest.hexdigest()
 
 
-def check_course(path, row):
-    data = read_u8(path)
+def validate_course_structure(data, row):
+    """Check the input formats used by the converters, without claiming file identity."""
+    members = u8_members(data)
+
+    def require(name, minimum):
+        offset, size = members.get(name.encode(), (0, 0))
+        if size < minimum:
+            raise ValueError(f"Missing or truncated {name}")
+        return memoryview(data)[offset:offset + size]
+
+    # import_courses.kmp_database and the race builder consume the section
+    # table, a starting grid, stage settings and (for races) checkpoints.
+    kmp = require("course.kmp", 16)
+    magic, length, count, header = struct.unpack_from(">4sIHH", kmp)
+    if (magic != b"RKMD" or length != len(kmp) or not count
+            or not 16 + 4 * count <= header <= length):
+        raise ValueError("Invalid course.kmp header")
+    offsets = [header + offset for offset in struct.unpack_from(f">{count}I", kmp, 16)]
+    strides = {b"KTPT": 28, b"ENPT": 20, b"ENPH": 16, b"ITPT": 20, b"ITPH": 16,
+               b"CKPT": 20, b"CKPH": 16, b"GOBJ": 60, b"AREA": 48, b"CAME": 72,
+               b"JGPT": 28, b"CNPT": 28, b"MSPT": 28, b"STGI": 8, b"POTI": 4}
+    sections = {}
+    for start, end in zip(offsets, offsets[1:] + [length]):
+        if not start + 8 <= end <= length:
+            raise ValueError("Invalid course.kmp section offsets")
+        tag, records = struct.unpack_from(">4sH", kmp, start)
+        if tag in sections or records * strides.get(tag, 0) > end - start - 8:
+            raise ValueError("Invalid course.kmp section data")
+        sections[tag] = records
+        if tag == b"STGI" and records and "laps" in row["source"]:
+            if kmp[start + 8] != row["source"]["laps"]:
+                raise ValueError("Wrong lap count for course variant")
+    if not strides.keys() <= sections.keys():
+        raise ValueError("Incomplete course.kmp section table")
+    if not sections.get(b"KTPT") or not sections.get(b"STGI"):
+        raise ValueError("Missing course.kmp start or stage data")
+    if row["key"].startswith("dx:") and not sections.get(b"CKPT"):
+        raise ValueError("Race course.kmp has no checkpoints")
+
+    # race_map_bake.kcl_triangles indexes the prism data from offset + 16.
+    kcl = require("course.kcl", 60)
+    positions, normals, prisms, blocks = struct.unpack_from(">4I", kcl)
+    if not (60 <= positions < normals < prisms + 16 < blocks < len(kcl)
+            and (normals - positions) % 12 == 0 and (blocks - prisms) % 16 == 0):
+        raise ValueError("Invalid course.kcl section offsets")
+    vertices, directions = (normals - positions) // 12, (prisms + 16 - normals) // 12
+    for _, point, face, e1, e2, e3, _ in struct.iter_unpack(">f6H", kcl[prisms + 16:blocks]):
+        if point >= vertices or max(face, e1, e2, e3) >= directions:
+            raise ValueError("Invalid course.kcl prism index")
+
+    brres = require("course_model.brres", 24)
+    size, root = struct.unpack_from(">IH", brres, 8)
+    if (brres[:6] != b"bres\xfe\xff" or not 16 <= root <= size - 8 or size > len(brres)
+            or brres[root:root + 4] != b"root"):
+        raise ValueError("Invalid course_model.brres")
+    root_end = root + struct.unpack_from(">I", brres, root + 4)[0]
+
+    # Follow the same resource dictionaries as cook_course_objects.brres_names.
+    def entries(base):
+        if not root + 8 <= base <= root_end - 8 <= size - 8:
+            raise ValueError("Invalid course_model.brres dictionary offset")
+        length, count = struct.unpack_from(">II", brres, base)
+        if not 24 + 16 * count <= length <= root_end - base:
+            raise ValueError("Invalid course_model.brres dictionary size")
+        for i in range(count):
+            name, target = struct.unpack_from(">II", brres, base + 32 + 16 * i)
+            if base + name >= size or base + target >= size:
+                raise ValueError("Invalid course_model.brres resource offset")
+            yield base + name, base + target
+
+    label = b"3DModels(NW4R)\0"
+    models = next((group for name, group in entries(root + 8)
+                   if brres[name:name + len(label)] == label), None)
+    if models is None:
+        raise ValueError("Missing course_model.brres model dictionary")
+    for _, model in entries(models):
+        if (root_end <= model <= size - 12 and brres[model:model + 4] == b"MDL0"
+                and 12 <= struct.unpack_from(">I", brres, model + 4)[0] <= size - model):
+            break
+    else:
+        raise ValueError("Missing or truncated course_model.brres model")
+
+
+def can_accept_update(row):
+    source = row["source"]
+    # Never apply source-specific repairs to unreviewed archive revisions.
+    return (row["role"] == "playable" and source["kind"] in ("wbz", "direct", "manual_laps")
+            and not any(key in source for key in ("ai_parameters", "move_directory", "restore_retail_itembox")))
+
+
+def check_course(path, row, *, allow_updated=False):
+    """Return the decoded hash for a non-pinned update, None for an exact match."""
+    return check_decoded(read_u8(path), row, allow_updated=allow_updated)
+
+
+def check_decoded(data, row, *, allow_updated=False):
     actual = hashlib.sha256(data).hexdigest()
-    if actual == row["u8_sha256"]:
-        return
-    if member_sha256(data) != row["members_sha256"]:
-        raise ValueError(f"Course contents mismatch (decoded U8 SHA-256 {actual})")
+    if actual == row["u8_sha256"] or member_sha256(data) == row["members_sha256"]:
+        return None
+    if allow_updated and can_accept_update(row):
+        validate_course_structure(data, row)
+        return actual
+    hint = (" Add --allow-updated-courses to accept a structurally valid revision from a trusted source."
+            if can_accept_update(row) else "")
+    raise ValueError(f"Course contents mismatch (decoded U8 SHA-256 {actual}).{hint}")
 
 
 def fetch(url, destination, headers=None):
@@ -266,7 +364,8 @@ class RemoteZip(io.RawIOBase):
         if size > MAX_DOWNLOAD:
             raise ValueError("ZIP range exceeds the size limit")
         byte_range = f"{start}-{start + size - 1}"
-        request = Request(self.url, headers={"User-Agent": USER_AGENT, "Range": "bytes=" + byte_range})
+        request = Request(self.url, headers={"User-Agent": USER_AGENT, "Range": "bytes=" + byte_range,
+                                             "Accept-Encoding": "identity"})
         for attempt in range(3):
             try:
                 with urlopen(request, timeout=25) as response:
@@ -275,7 +374,11 @@ class RemoteZip(io.RawIOBase):
                     advertised = response.headers.get("Content-Range", "")
                     match = re.fullmatch(f"bytes {byte_range}/([0-9]+)", advertised)
                     if response.status != 206 or not match:
-                        raise ValueError("The ZIP server did not return the requested byte range")
+                        # A cache may serve the whole ZIP or the wrong block. Close
+                        # without reading it, and revalidate this range on retry.
+                        request.add_header("Cache-Control", "no-cache")
+                        raise OSError(f"Expected ZIP bytes {byte_range}, got HTTP {response.status} "
+                                      f"({advertised or 'missing Content-Range'})")
                     total = int(match[1])
                     if total < start + size or self.size not in (None, total):
                         raise ValueError("The size of the remote ZIP changed during the download")
@@ -341,6 +444,7 @@ def write_manual_list(rows, args):
             downloads.setdefault(url, []).append(escape(label + " · AI data"))
 
     selection = " --keys " + " ".join(args.keys) if args.keys else ""
+    flag = " --allow-updated-courses" if args.allow_updated_courses else ""
     path = args.manual_list
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8") as out:
@@ -359,11 +463,15 @@ under the exact name shown. Keep ZIPs intact. If a host limits requests, wait be
 <p>Use the updated script and the setup in <code>docs/MANUAL-COURSE-DOWNLOADS.md</code>.
 Disc files and derived variants need no download. For the standard build paths, run from the project root.</p>
 <code>python3 tools/fetch_rd_courses.py --manual-dir data/manual-courses --output data/course-inputs --retail-courses data/extracted/Race/Course --autoadd build/auto-add""")
-        out.write(selection)
-        out.write("""</code>
+        out.write(selection + flag)
+        out.write(f"""</code>
 <p>Verify the full set before continuing with resource conversion.</p>
-<code>python3 tools/fetch_rd_courses.py --verify-only --output data/course-inputs</code>
+<code>python3 tools/fetch_rd_courses.py --verify-only --output data/course-inputs{flag}</code>
 """)
+        if args.updated:
+            out.write("<h2>Accepted updates outside the release manifest</h2>")
+            for key, digest in sorted(args.updated.items()):
+                out.write(f"<p>{key} · decoded U8 SHA-256 {digest}</p>\n")
         if invalid:
             out.write("<h2>Existing files that failed verification</h2>"
                       "<p>Check dependencies or move the affected files aside, then regenerate this list.</p>")
@@ -418,10 +526,17 @@ def stage(row, args):
     source = row["source"]
     kind = source["kind"]
     destination = args.output / (course_stem(key) + ".szs")
+
+    def accepted(digest, message):
+        if digest is None:
+            return key, message, True
+        args.updated[key] = digest
+        return key, f"WARNING: accepted updated course outside manifest (decoded U8 SHA-256 {digest})", True
+
     try:
-        if destination.exists():
-            check_course(destination, row)
-            return key, "verified existing file", True
+        if destination.exists() or destination.is_symlink():
+            digest = check_course(destination, row, allow_updated=args.allow_updated_courses)
+            return accepted(digest, "verified existing file")
         if args.verify_only or args.manual_list:
             return key, "missing", False
         if kind == "unresolved":
@@ -433,7 +548,7 @@ def stage(row, args):
             if kind == "manual_laps":
                 base_key = source["base_key"]
                 base = args.output / (course_stem(base_key) + ".szs")
-                check_course(base, args.by_key[base_key])
+                check_course(base, args.by_key[base_key], allow_updated=args.allow_updated_courses)
                 candidate.write_bytes(lap_variant(base, source["laps"]))
             elif key == "dx:191:0" and args.dx_tracks is not None and (args.dx_tracks / "191.szs").is_file():
                 shutil.copyfile(args.dx_tracks / "191.szs", candidate)
@@ -525,9 +640,9 @@ def stage(row, args):
                         extract_zip_member(archive, source["zip_member"], candidate)
                 else:
                     download.rename(candidate)
-            check_course(candidate, row)
+            digest = check_course(candidate, row, allow_updated=args.allow_updated_courses)
             candidate.replace(destination)
-        return key, "staged and verified", True
+        return accepted(digest, "staged and verified")
     except subprocess.CalledProcessError as error:
         detail = (error.stderr or error.stdout).strip()
         return key, f"wszst failed ({error.returncode}): {detail}", False
@@ -540,6 +655,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--manifest", type=Path, default=MANIFEST)
     parser.add_argument("--output", type=Path, help="Local directory for verified course inputs")
+    parser.add_argument("--allow-updated-courses", action="store_true",
+                        help="Accept structurally valid revisions of trusted public courses and report changed hashes")
     parser.add_argument("--keys", nargs="+", help="Stage just these course keys")
     parser.add_argument("--include-package-only", action="store_true",
                         help="Also include the two historical Ancient Lake archives")
@@ -590,7 +707,8 @@ def main():
     args.output = args.output.resolve()
     if not args.verify_only and not args.manual_list:
         args.output.mkdir(parents=True, exist_ok=True)
-    failures = 0
+    failures = []
+    args.updated = {}
     with ThreadPoolExecutor(max_workers=args.jobs) as pool:
         # Finish base downloads before derived variants, even with --jobs 1.
         ready = [r for r in rows if r["source"]["kind"] != "manual_laps"]
@@ -609,11 +727,41 @@ def main():
             except OSError as error:
                 parser.error(str(error))
             return 0
+        finished = 0
         for batch in (ready, variants):
-            for key, status, ok in pool.map(lambda row: stage(row, args), batch):
-                print(f"{key}: {status}", flush=True)
-                failures += not ok
-    print(f"Verified {len(requested) - failures}/{len(requested)} course inputs.")
+            # A slow transfer must not block status lines from the other workers.
+            pending = {pool.submit(stage, row, args): row["key"] for row in batch}
+            while pending:
+                done, _ = wait(pending, timeout=30, return_when=FIRST_COMPLETED)
+                if not done:
+                    active = [key for task, key in pending.items() if task.running()]
+                    print(f"Finished {finished}/{len(requested)}. Waiting for: " + " ".join(active), flush=True)
+                for task in done:
+                    del pending[task]
+                    key, status, ok = task.result()
+                    finished += 1
+                    print(f"{key}: {status}", flush=True)
+                    if not ok:
+                        failures.append(key)
+    accepted = len(requested) - len(failures)
+    if args.updated:
+        print(f"Accepted {accepted}/{len(requested)} course inputs "
+              f"({accepted - len(args.updated)} verified, {len(args.updated)} updated).")
+        if not args.verify_only:
+            report = args.output / "rd-course-updates.json"
+            try:
+                with tempfile.TemporaryDirectory(dir=args.output) as tmp:
+                    path = Path(tmp) / report.name
+                    path.write_text(json.dumps({"decoded_u8_sha256": args.updated}, sort_keys=True, indent=2)
+                                    + "\n", encoding="utf-8")
+                    path.replace(report)
+                print(f"Updates accepted in this run: {report}")
+            except OSError as error:
+                parser.error(f"Could not save update report: {error}")
+    else:
+        print(f"Verified {accepted}/{len(requested)} course inputs.")
+    if failures:
+        print("Failed keys: " + " ".join(sorted(failures)))
     if failures and not args.verify_only and not args.manual_dir:
         print("Download trouble? See docs/MANUAL-COURSE-DOWNLOADS.md for offline import.")
     return 1 if failures else 0

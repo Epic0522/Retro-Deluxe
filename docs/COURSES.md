@@ -32,7 +32,7 @@ Use a prepared [RD workspace](BUILD.md#resource-prerequisites). Converting selec
 
 - Your US RMCE01 extraction at `data/extracted/`, including `Race/Common.szs` and the original `Race/Course/` directory for shared effects. Pass `--extracted PATH` to use an existing extraction elsewhere or `--disc PATH` to extract your own ISO or WBFS.
 - The [build tools](../README.md#requirements), including Node.js, tex3ds and a host C++ compiler. WBZ decoding also uses Wiimms SZS Tools. Use `--wszst PATH` if needed. The first online run can install Python and exporter dependencies. It never fetches course files in slot mode.
-- For the program, install the devkitPro 3DS toolchain and put the [matching generated inputs](../config/generated-inputs.json) under `build/generated/mkw/`. The mapper creates `course_catalog.hpp` and `course_effect_roots.hpp`. The other 72 shared inputs still need to be available. A populated build also generates its own lighting and map tables.
+- For the program, install the devkitPro 3DS toolchain and put the [matching generated inputs](../config/generated-inputs.json) under `build/generated/mkw/`. The [header repair step](BUILD.md#repair-generated-headers) checks 69 shared files. The mapper generates catalog, effect, lighting, bloom, solar shadow and map tables for your actual selection.
 
 A source checkout and a disc alone cannot create all shared RD assets. Use `--pack-only` to convert the selected courses without the 3DS program inputs. This produces packs and matching headers under `build/rd-slot-pack/` for development. Run the normal slot build once the shared inputs are ready to produce the matching executable.
 
@@ -46,6 +46,12 @@ python3 tools/build_rd.py --slots data/slots.csv
 The check validates paths and program inputs. Run `python3 tools/build_rd.py --slots data/slots.csv --pack-only` to build just the course data and headers. The build checks archive contents, converts the selected models, lighting, maps and effects, then builds matching packs and a 3DSX. Add `--offline` once the Python environment, gclib and `build/export_brres.mjs` are ready. Use `--cia-art` as described in the [build guide](BUILD.md#rebuild-the-program) for an optional CIA.
 
 With the default table in place you can also run **build.bat** or **build.command**. To maintain different sets, create another table with `--init-slots --slots data/other.csv` and build with `--slots data/other.csv`. Explicit stages like `--stage all` use the separate legacy workflow and ignore the default table.
+
+## Build from downloader output
+
+Run `python3 tools/build_rd.py --from-downloads` to map the playable files already staged under `data/course-inputs/`. For a different downloader output folder, append its path after `--from-downloads`. This leaves your CSV untouched. Missing slots stay empty, rejected files are listed, and at least one usable file is required. Use [compatibility mode](RD-DISTRIBUTION.md#updated-and-incomplete-downloads) for trusted revisions.
+
+Both CSV and downloader builds write `sun.json` beside the generated headers in `build/rd-slots/` or `build/rd-slot-pack/`. The mapper reuses reviewed positions for matching source data and looks for a sun disk in the sky or an active sun object on custom courses. If the direction is missing or ambiguous, it picks a repeatable random direction based on the course data. Moving the same course to another slot keeps its direction.
 
 ## Install
 

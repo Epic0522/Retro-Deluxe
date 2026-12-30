@@ -7,28 +7,31 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def generate():
+def generate(*, output=None):
+    # A source audit checks the original meshes. Re-emitting the already
+    # reviewed recipe needs no meshes and is verified by the release hash.
+    audit = output is None
     recipe = json.loads((ROOT / 'project/rd-scene-shadow-lights.json').read_text())
     points, static_points, bindings, groups, hashes = [], [], [], {}, {}
     effects = []
     surface_policy = recipe.get('rainbowSurfacePolicy', {})
     rainbow_courses = set(surface_policy.get('courses', []))
-    for pin in surface_policy.get('kclPins', []):
+    for pin in surface_policy.get('kclPins', []) if audit else ():
         path = ROOT / pin['path']
         if hashlib.sha256(path.read_bytes()).hexdigest() != pin['sha256']:
             raise ValueError('Rainbow road collision changed and needs surface review: ' + str(path))
     for course in recipe['courses']:
         for effect in course.get('effects', []):
-            for pin in effect['sources']:
+            for pin in effect['sources'] if audit else ():
                 path = ROOT / pin['path']
                 if hashlib.sha256(path.read_bytes()).hexdigest() != pin['sha256']:
                     raise ValueError('Effect-light source changed: ' + str(path))
             effects.append((course['content'], effect['name'], effect['radius']))
         for source in course['bindings']:
             path = ROOT / source['source']
-            if path not in hashes:
+            if audit and path not in hashes:
                 hashes[path] = hashlib.sha256(path.read_bytes()).hexdigest()
-            if hashes[path] != source['sha256']:
+            if audit and hashes[path] != source['sha256']:
                 raise ValueError('Local-light source changed and needs review: ' + str(path))
             if course['content'] in rainbow_courses:
                 for point in source['points']:
@@ -81,7 +84,7 @@ def generate():
     for content in recipe.get('daylightLampPolicy', {}).get('courses', []):
         lines.append(json.dumps(content) + ',')
     lines += ['};', '}']
-    (ROOT / 'include/mkw/scene_shadow_lights.hpp').write_text('\n'.join(lines) + '\n')
+    (output or ROOT / 'include/mkw/scene_shadow_lights.hpp').write_text('\n'.join(lines) + '\n')
     print('Local-light static anchors', len(static_points), 'dynamic anchors', len(points), 'bindings', len(bindings))
 
 

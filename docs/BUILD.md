@@ -4,6 +4,19 @@ Start with [Map your courses](COURSES.md) to build from any subset of local file
 
 A fresh checkout still needs shared Wii resources, interface assets and generated headers. See [resource prerequisites](#resource-prerequisites). The sections below cover the original program and optional full-catalog stages.
 
+## Repair generated headers
+
+If a comparison reports **51/74**, keep the files that passed and the Wii converter outputs that had different sizes. The latter can still supply the data needed for RD. From the RD project root, point the launcher at your local Wii conversion workspace. It reads `include/mkw/` or `build/generated/mkw/`, the extracted font under `assets/race-ui/Font/`, and original billboard models under `assets/courses/`.
+
+```sh
+python3 tools/build_rd.py --stage headers --header-source "/path/to/Wii-workspace" --from-downloads
+```
+
+Omit `--header-source` if these inputs are already in this checkout. You can also point it at an existing generated directory containing `mkw/` or at the folder of headers itself. Missing source files still require the [corresponding converters](MANUAL-RESOURCE-STAGES.md). The launcher preserves replaced files under `build/previous-headers-*/` and installs verified results in `build/generated/mkw/`. The build runs this repair automatically. `--check` only reports status.
+
+- **Slot builds** require 69 shared inputs. Use `--from-downloads` or `--slots data/slots.csv` on the headers command. No course archives are needed for this step. The slot build generates the catalog, effects, lighting, bloom, solar shadows and map data for your selection.
+- **Original program** requires 74 inputs. Omit the slot option. The repair step regenerates reviewed shadow declarations, draw ranges and catalog metadata. It accepts the original lighting and bloom tables or regenerates and checks them against the 443 pinned inputs in `data/course-inputs/` and RMCE01 `data/extracted/Race/Common.szs`. Activate the project Python environment for regeneration. The original Wii tables cover only 42 archives.
+
 ## Rebuild the program
 
 Install devkitARM, libctru and the devkitPro 3DS tools including picasso and 3dsxtool. The default SDK locations are `C:\devkitPro` and `/opt/devkitpro`. Set `DEVKITPRO` for other locations.
@@ -56,6 +69,14 @@ The build fetches missing pinned gclib, CFL Tool and noclip dependencies as thei
 
 ### Resume courses
 
+For a mismatch on `dx:43:1` or `dx:192:0`, update the repository and retry the affected keys. Both WBZ files need a stage speed factor of 1.0 to match the original hashes.
+
+```sh
+python3 tools/build_rd.py --stage courses --keys dx:43:1 dx:192:0
+```
+
+If other downloads have changed, see [updated and incomplete downloads](RD-DISTRIBUTION.md#updated-and-incomplete-downloads). You can build a partial set directly with `python3 tools/build_rd.py --from-downloads`.
+
 Keep `data/course-inputs/`. If the server throttles downloads, open `build/manual-courses.html` and follow the [manual download guide](MANUAL-COURSE-DOWNLOADS.md). The default course stage tries local files in `data/manual-courses/` first, then fetches remaining inputs online. Use `--manual-dir` to disable online course fetching or `--offline` to disable all dependency and course downloads.
 
 ```sh
@@ -91,6 +112,7 @@ Paths are relative to the repository root. This table covers the launcher's main
 | Stage | Required local work | What the script does |
 | --- | --- | --- |
 | `convert` | Prepare the [stock Wii assets](../project/wii-stock-assets.json), including the original `race.pak`, model lists, roster, garage, driver effects and battle balloon receipts. Supply RD maps and effect banks for non-stock courses. | Checks course inputs, bundles exporters, unpacks common assets and fonts, prepares audio and start lines, cooks the playable courses and generates catalog, map and race data. |
+| `headers` | Supply Wii conversion outputs or existing RD headers. | Repair shared or original program tables. |
 | `pack` | Finish the interface, racer LOD, Mii, preview and other resource stages. Prepare [loose resources](MANUAL-BUILD.md#3-pack-the-sd-resources). | Packs the menu, race assets and overlays, both course bundles and loose resources into five files in `build/rd-packs/`. |
 | `all` | Supply all of the above and the generated program inputs. | Runs preparation, conversion, compilation and packing, then stages the program, five packs and loose media under `build/rd-sd/3ds/rd-3ds/`. This end-to-end path still needs full validation. |
 

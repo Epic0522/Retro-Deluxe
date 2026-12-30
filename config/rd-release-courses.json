@@ -2020,7 +2020,8 @@
         "kind": "wbz",
         "id": 14859,
         "page": "https://ct.wiimm.de/i/14859",
-        "url": "https://ct.wiimm.de/d/14859"
+        "url": "https://ct.wiimm.de/d/14859",
+        "speed_factor": 1.0
       }
     },
     {
@@ -5836,7 +5837,8 @@
         "kind": "wbz",
         "id": 19304,
         "page": "https://ct.wiimm.de/i/19304",
-        "url": "https://ct.wiimm.de/d/19304"
+        "url": "https://ct.wiimm.de/d/19304",
+        "speed_factor": 1.0
       }
     },
     {

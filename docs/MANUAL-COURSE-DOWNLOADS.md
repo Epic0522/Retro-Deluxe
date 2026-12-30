@@ -60,7 +60,7 @@ To import everything available, omit the key filter.
 python3 tools/fetch_rd_courses.py --manual-dir data/manual-courses --output data/course-inputs --retail-courses data/extracted/Race/Course --autoadd build/auto-add
 ```
 
-The importer decodes WBZ files with `wszst`, applies the required course edits, reads the selected ZIP members, copies 40 disc inputs and builds five variants from verified bases. Only verified files enter `data/course-inputs/`, where the build expects them. Missing files produce errors without triggering online requests. Successful imports survive a partial run. Repeat step 1 to refresh the checklist.
+The importer decodes WBZ files with `wszst`, applies the required course edits, reads the selected ZIP members, copies 40 disc inputs and builds five variants from verified bases. By default only verified files enter `data/course-inputs/`, where the build expects them. Missing files produce errors without triggering online requests. Successful imports survive a partial run. Repeat step 1 to refresh the checklist. See [updated and incomplete downloads](RD-DISTRIBUTION.md#updated-and-incomplete-downloads) for trusted updates and building from a partial import.
 
 ## 3. Verify and resume the build
 

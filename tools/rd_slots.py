@@ -62,6 +62,39 @@ def read_slots(path):
     return selected
 
 
+def downloaded(directory):
+    """Only slot-backed filenames from the downloader. Never scan arbitrary archives."""
+    from fetch_rd_courses import course_stem
+    selected = {}
+    for row in layout()[1]:
+        path = directory / (course_stem(row['key']) + '.szs')
+        if row['public_input'] and path.is_file():
+            selected[row['key']] = dict(file=str(path), label=row['display_name'] or row['name'])
+    if not selected:
+        raise ValueError(f'No playable downloads in {directory}. Run --stage courses first.')
+    return selected
+
+
+def verify_downloads(selected, allow_updated):
+    from fetch_rd_courses import MANIFEST, load_manifest, check_course
+    import struct
+    entries = {r['key']: r for r in load_manifest(MANIFEST) if r['role'] == 'playable'}
+    valid = {}
+    for key, item in selected.items():
+        try:
+            digest = check_course(Path(item['file']), entries[key], allow_updated=allow_updated)
+        except (ValueError, OSError, IndexError, RuntimeError, struct.error) as exc:
+            print(f'{key}: skipped invalid download: {exc}', file=sys.stderr)
+            continue
+        if digest:
+            print(f'{key}: WARNING: using updated course (decoded U8 SHA-256 {digest})')
+        valid[key] = item
+    if not valid:
+        raise ValueError('No usable course downloads. Check the errors above.')
+    print(f'Using {len(valid)}/{len(selected)} playable downloads present.', flush=True)
+    return valid
+
+
 def configure(selected):
     profile, rows = layout()
     labels = [None] * len(profile['RaceCourseNames'])
@@ -153,6 +186,8 @@ def worker():
     from pack_rd_sd import write_pack
     job = json.loads((ROOT / 'job.json').read_text())
     selected = job['selected']
+    if job['downloaded']:
+        selected = verify_downloads(selected, job['allow_updated'])
     profile, rows = configure(selected)
     (ROOT / CATALOG).write_text(json.dumps(profile))
     game = ROOT / 'sd-card' / SD
@@ -184,21 +219,35 @@ def worker():
             write_pack(game, sorted(names), dest / f'slots-{i}.pak')
     roots += ['default:return false;', '}', '}', '}']
     (ROOT / 'include/mkw/course_effect_roots.hpp').write_text('\n'.join(roots)+'\n')
+    import rd_sun
+    import cook_course_lighting as lighting
+    from configure_rd_lighting import bloom_header, parse_bloom
+    rd_sun.generate(ROOT, rows, ROOT/'result')
+    blooms = []
+    for row in rows:
+        content = row['slot_content']
+        source = ROOT/'assets/courses'/content/'posteffect/posteffect.bblm'
+        if source.is_file():
+            blooms.append((f'Race/Course/{content}.szs', parse_bloom(source.read_bytes())))
+    (ROOT/'include/mkw/course_bloom.hpp').write_text(bloom_header(blooms))
+    lights = []
     if rows:
-        import cook_course_lighting as lighting
         lightset = ROOT / 'assets/common/lightset'
         default_light = (lightset / 'default.blight').read_bytes()
         default_map = (lightset / 'default.blmap').read_bytes()
         lights = [(f"Race/Course/{r['slot_content']}.szs",
                    lighting.course_lighting(Path(selected[r['key']]['file']), default_light, default_map))
                   for r in rows]
-        (ROOT / 'include/mkw/course_lighting.hpp').write_text(lighting.header(lights))
+    (ROOT / 'include/mkw/course_lighting.hpp').write_text(lighting.header(lights))
     configure_rd_maps.main()
     configure_retro_deluxe.main()
 
 
 def build(args, cli):
-    selected = read_slots(args.slots)
+    selected = downloaded(args.from_downloads) if args.from_downloads else read_slots(args.slots)
+    if not args.pack_only:
+        from rd_headers import repair
+        repair(args.headers, args.header_source, mapped=True)
     print(f'{len(selected)} assigned slots. No course downloads.', flush=True)
     issues = [] if args.pack_only else cli.program.preflight(args.headers, mapped=True)
     if issues:
@@ -240,22 +289,22 @@ def build(args, cli):
                 target = work / (key.replace(':', '_') + '.szs')
                 cli.run(decoder, 'decompress', '--u8', '--autoadd-path', autoadd, '--dest', target, source)
                 item['file'] = str(target)
-        (work / 'job.json').write_text(json.dumps(dict(selected=selected, extracted=str(extracted))))
+        (work / 'job.json').write_text(json.dumps(dict(
+            selected=selected, extracted=str(extracted), downloaded=bool(args.from_downloads),
+            allow_updated=args.allow_updated_courses)))
         cli.run(cli.VENV if cli.VENV.is_file() else sys.executable, work / 'tools/rd_slots.py', '--worker', cwd=work)
         headers = work / 'result/headers/mkw'
         headers.mkdir(parents=True)
-        for name in ('course_catalog.hpp', 'course_effect_roots.hpp', 'rd_map_assets.hpp'):
+        for name in cli.program.SLOT_HEADERS:
             shutil.copyfile(work / 'include/mkw' / name, headers / name)
-        if selected:
-            shutil.copyfile(work / 'include/mkw/course_lighting.hpp', headers / 'course_lighting.hpp')
         if not args.pack_only:
             cli.program.build(args.headers, args.jobs, args.cia_art, args.cia_version,
                               slot_headers=headers.parent, game=work / 'result' / SD)
         dest = cli.BUILD / ('rd-slot-pack' if args.pack_only else 'rd-slots')
         if dest.exists():
             allowed = {SD / name for name in ('rd-3ds.3dsx', 'slots-0.pak', 'slots-1.pak')}
-            allowed.update(Path('headers/mkw') / name for name in (
-                'course_catalog.hpp', 'course_effect_roots.hpp', 'rd_map_assets.hpp', 'course_lighting.hpp'))
+            allowed.update(Path('headers/mkw') / name for name in cli.program.SLOT_HEADERS)
+            allowed.add(Path('sun.json'))
             if dest.is_symlink() or any(p.is_symlink() or (p.is_file() and p.relative_to(dest) not in allowed)
                                         for p in dest.rglob('*')):
                 raise ValueError(f'Unexpected files in {dest}. Move them aside before rebuilding.')

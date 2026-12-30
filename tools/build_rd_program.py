@@ -11,6 +11,8 @@ import devkitpro as sdk
 
 ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / 'build'
+SLOT_HEADERS = ('course_catalog.hpp', 'course_effect_roots.hpp', 'rd_map_assets.hpp',
+                'course_lighting.hpp', 'course_bloom.hpp', 'course_shadow_lights.hpp')
 OBJ = BUILD / 'rd-objects'
 GAME = ROOT / 'sd-card/3ds/rd-3ds'
 ARM = ['-march=armv6k', '-mtune=mpcore', '-mfloat-abi=hard', '-mtp=soft']
@@ -31,16 +33,23 @@ def preflight(headers, mapped=False):
     if not sources or len(sources) != len(set(sources)):
         issues.append('Empty or duplicate entries in docs/MANUAL-PROGRAM-SOURCES.txt')
     issues += ['Missing source ' + s for s in sources if not (ROOT / s).is_file()]
+    from rd_headers import LIGHTS, catalog_lighting, matches
     files = json.loads((ROOT / 'config/generated-inputs.json').read_text())['files']
     for name, expected in files.items():
-        if mapped and name in ('mkw/course_catalog.hpp', 'mkw/course_effect_roots.hpp'):
+        if mapped and name.removeprefix('mkw/') in SLOT_HEADERS:
             continue
         path = next((base / name for base in (headers, ROOT / 'include')
                      if (base / name).is_file()), None)
         if path is None:
             issues.append(f'Missing generated input {name}')
-        elif (digest(path) != expected['sha256'] and
-              hashlib.sha256(path.read_bytes().replace(b'\r\n', b'\n')).hexdigest() != expected['sha256']):
+        elif not matches(path.read_bytes(), expected):
+            if path.name in LIGHTS:
+                try:
+                    if path.read_bytes().replace(b'\r\n', b'\n') == catalog_lighting(ROOT)[path.name]:
+                        continue
+                except (ImportError, OSError, ValueError) as exc:
+                    issues.append(f'{path.name}: {exc}')
+                    continue
             issues.append(f'Generated input differs from the RD manifest: {path}')
     return issues
 
@@ -113,7 +122,7 @@ def libraries(jobs):
 def build(headers, jobs, art=None, version=505, *, slot_headers=None, game=GAME):
     issues = preflight(headers, mapped=slot_headers is not None)
     if slot_headers:
-        for name in ('course_catalog.hpp', 'course_effect_roots.hpp', 'rd_map_assets.hpp'):
+        for name in SLOT_HEADERS:
             if not (slot_headers / 'mkw' / name).is_file():
                 issues.append('Missing slot header ' + name)
     if issues:

@@ -171,6 +171,8 @@ def courses(args):
     decoder = shutil.which(str(args.wszst))
     common = ['--output', COURSES, '--retail-courses', retail, '--autoadd', autoadd,
               '--wszst', decoder or args.wszst, '--jobs', min(args.jobs, 3)]
+    if args.allow_updated_courses:
+        common.append('--allow-updated-courses')
     if args.keys:
         common += ['--keys', *args.keys]
     if decoder and retail.is_dir() and not (autoadd / 'itembox.brres').is_file():
@@ -196,7 +198,9 @@ def courses(args):
         checklist = BUILD / 'manual-courses.html'
         py('fetch_rd_courses', *common, '--manual-list', checklist)
         raise ValueError(f'Course preparation failed. See {checklist} and docs/MANUAL-COURSE-DOWNLOADS.md. '
-                         'Keep data/course-inputs and rerun after adding the missing files.') from None
+                         'Keep data/course-inputs and rerun to resume. To build the usable subset, run '
+                         'python3 tools/build_rd.py --from-downloads '
+                         'with the same --allow-updated-courses setting and your disc/extraction.') from None
 
 
 def prepare(args):
@@ -300,9 +304,12 @@ def stage_sd():
 def check(args):
     import rd_slots
     csv = args.slots or rd_slots.DEFAULT
-    mapped = args.stage == 'auto' and (args.slots or csv.exists())
+    mapped = args.from_downloads or args.slots or (args.stage == 'auto' and csv.exists())
     if mapped:
-        print(f'Assigned slots: {len(rd_slots.read_slots(csv))}. Unassigned slots are optional.')
+        if args.from_downloads:
+            print(f'Playable slot files present: {len(rd_slots.downloaded(args.from_downloads))} (presence only)')
+        elif csv.exists():
+            print(f'Assigned slots: {len(rd_slots.read_slots(csv))}. Unassigned slots are optional.')
     issues = [] if args.pack_only else program.preflight(args.headers, mapped=bool(mapped))
     for issue in issues:
         print(issue)
@@ -324,9 +331,15 @@ def check(args):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--stage', choices=('auto', 'prepare', 'courses', 'convert', 'pack', 'program', 'all'),
+    parser.add_argument('--stage', choices=('auto', 'prepare', 'courses', 'headers', 'convert', 'pack', 'program', 'all'),
                         default='auto', help='auto uses data/slots.csv, builds a prepared program or creates a blank slot table')
-    parser.add_argument('--slots', type=Path, help='Use a local slot CSV with --stage auto')
+    mapping = parser.add_mutually_exclusive_group()
+    mapping.add_argument('--from-downloads', type=Path, nargs='?', const=COURSES, metavar='DIR',
+                         help='Build playable slots already staged by the downloader (default data/course-inputs)')
+    parser.add_argument('--allow-updated-courses', action='store_true',
+                        help='Accept structurally valid updates from trusted sources during download or slot import')
+    parser.add_argument('--header-source', type=Path, help='Local Wii converter output or generated headers to import')
+    mapping.add_argument('--slots', type=Path, help='Use a local slot CSV with --stage auto')
     parser.add_argument('--pack-only', action='store_true', help='Generate slot packs and headers without compiling the program')
     parser.add_argument('--init-slots', action='store_true', help='Create an empty slot CSV without overwriting')
     parser.add_argument('--extracted', type=Path, help='Existing RMCE01 extraction for a slot build')
@@ -353,29 +366,40 @@ def main():
             setattr(args, key, value.expanduser().resolve())
     os.chdir(ROOT)
     os.environ['PYTHONUTF8'] = '1'
+    sys.path.insert(0, str(ROOT / 'vendor/gclib'))
     os.environ['PYTHONPATH'] = str(ROOT / 'vendor/gclib') + os.pathsep + os.environ.get('PYTHONPATH', '')
     os.environ['PATH'] = os.pathsep.join([str(sdk.root() / 'tools/bin'), str(sdk.root() / 'devkitARM/bin'),
                                          os.environ.get('PATH', '')])
     stage = args.stage
-    if stage != 'auto' and (args.slots or args.init_slots or args.extracted or args.pack_only):
+    if args.allow_updated_courses and not (stage in ('courses','prepare') or args.from_downloads):
+        parser.error('Use --allow-updated-courses with --stage courses, --stage prepare or --from-downloads')
+    if args.from_downloads and args.init_slots:
+        parser.error('Choose --from-downloads or --init-slots')
+    if stage not in ('auto', 'headers') and (args.slots or args.from_downloads):
+        parser.error('Use slot inputs with --stage auto or --stage headers')
+    if stage != 'auto' and (args.init_slots or args.extracted or args.pack_only):
         parser.error('Slot options require --stage auto')
     if args.pack_only and (args.cia_art or args.init_slots):
         parser.error('--pack-only requires a slot table and cannot create a CIA')
-    if args.pack_only and not args.slots:
+    if args.pack_only and not args.slots and not args.from_downloads:
         args.slots = DATA / 'slots.csv'
     if args.check:
         return check(args)
     BUILD.mkdir(exist_ok=True)
+    from rd_headers import repair
+    if stage == 'headers':
+        repair(args.headers, args.header_source, mapped=bool(args.slots or args.from_downloads))
+        return 0
     if stage == 'auto':
         import rd_slots
         if args.init_slots:
             return rd_slots.template(args.slots or rd_slots.DEFAULT)
-        if args.slots or rd_slots.DEFAULT.exists():
+        if args.from_downloads or args.slots or rd_slots.DEFAULT.exists():
             args.slots = args.slots or rd_slots.DEFAULT
             if args.extracted and args.disc:
                 parser.error('Choose --disc or --extracted')
             return rd_slots.build(args, sys.modules[__name__])
-        if args.extracted or args.disc or args.cfl or args.music or args.manual_dir or program.preflight(args.headers):
+        if args.extracted or args.disc or args.cfl or args.music or args.manual_dir or (not args.header_source and program.preflight(args.headers)):
             return rd_slots.template(rd_slots.DEFAULT)
         stage = 'program'
     print('Retro Deluxe build:', stage, flush=True)
@@ -397,6 +421,7 @@ def main():
             py('fetch_rd_courses', '--output', COURSES, '--verify-only')
         convert(args)
     if stage in ('program', 'all'):
+        repair(args.headers, args.header_source)
         program.build(args.headers, args.jobs, args.cia_art, args.cia_version)
         if stage == 'program':
             print('Program only. Use matching RD SD resources.')

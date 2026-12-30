@@ -6,6 +6,8 @@ not a newly validated from-disc recipe. `{py}`, `{disc}`, `{jobs}` are placehold
 Rows referencing removed batch entrypoints must be split as described in
 MANUAL-BUILD.md; those entrypoints are unavailable.
 
+The Wii lighting and bloom commands below produce stock tables. Run [RD header repair](BUILD.md#repair-generated-headers) after the Wii converters. Slot builds generate their own course tables.
+
 | Stage | Explicit operation / former inputs | Expected outputs |
 | --- | --- | --- |
 | Node packages | `npm ci --no-audit --no-fund` | `node_modules/.package-lock.json` |

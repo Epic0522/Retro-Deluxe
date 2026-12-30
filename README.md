@@ -64,6 +64,8 @@ You can also double-click [build.bat](build.bat) on Windows or [build.command](b
 
 ### Other tools
 
+Already used the downloader? Run `python3 tools/build_rd.py --from-downloads` to [build from a partial download](docs/RD-DISTRIBUTION.md#updated-and-incomplete-downloads). For generated files stuck at 51/74, see [repair generated headers](docs/BUILD.md#repair-generated-headers).
+
 The [build guide](docs/BUILD.md) covers program-only builds and shared assets. The [downloader](docs/RD-DISTRIBUTION.md), [manual import](docs/MANUAL-COURSE-DOWNLOADS.md) and [download links](docs/COURSE-DOWNLOAD-LINKS.md) are optional sources. The [manual build reference](docs/MANUAL-BUILD.md) documents the full legacy workflow.
 
 ## Installing and running

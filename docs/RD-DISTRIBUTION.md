@@ -6,6 +6,23 @@
 
 Start in the project root after [extracting the disc](MANUAL-BUILD.md#1-prepare-the-workspace). Keep the virtual environment active. Use a fresh `data/course-inputs` directory for the first build.
 
+## Updated and incomplete downloads
+
+Keep `data/course-inputs/`. A result like `434/443` counts downloader inputs, including one reserved file. Rerun the downloader to reuse matching files. For `dx:43:1` and `dx:192:0`, update the repository and retry with `python3 tools/build_rd.py --stage courses --keys dx:43:1 dx:192:0`. The WBZ conversion now applies the expected speed setting.
+
+If the download stops, run `python3 tools/fetch_rd_courses.py --verify-only --output data/course-inputs` in the prepared environment. The final `Failed keys` line lists missing or mismatched files without downloading anything. During transfers, `Waiting for` identifies active jobs after 30 seconds without a completion. A waiting job can still finish successfully.
+
+To build only the playable files already present, use a [prepared slot workspace](COURSES.md#build-from-downloader-output) and run `python3 tools/build_rd.py --from-downloads`. No CSV or full download is required.
+
+For a different release from a source you trust, opt in to structural checks on changed courses. Run the first command to resume downloading and the second to build the usable selection, even if some downloads failed.
+
+```sh
+python3 tools/build_rd.py --stage courses --allow-updated-courses --jobs 1
+python3 tools/build_rd.py --from-downloads --allow-updated-courses
+```
+
+The standalone downloader accepts the same flag for downloads, manual import, checklists and `--verify-only`. It reports exact matches and updates separately. A run that stages revised courses writes their decoded hashes to `rd-course-updates.json` in the output folder. A structural check examines the U8 archive, course layout, collision and model. It cannot establish the identity or playability of a revision. Disc inputs, reserved files and patches tied to specific source bytes still require exact matches. Keep the default strict check for the original full-catalog conversion.
+
 ## 1. Prepare the WBZ decoder
 
 Install [Wiimms SZS Tools](https://szs.wiimm.de/wszst/). Build its auto-add directory once from your RMCE01 extraction. The three demo archives supply extra objects and lighting.

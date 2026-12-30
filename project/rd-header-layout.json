@@ -1,0 +1,3910 @@
+{
+  "no_sky": [
+    "rd_dx_120_1",
+    "rd_dx_121_1",
+    "rd_dx_122_1",
+    "rd_dx_123_2",
+    "rd_dx_125_2",
+    "rd_dx_128_1",
+    "rd_dx_131_2",
+    "rd_dx_132_2",
+    "rd_dx_133_1",
+    "rd_dx_134_2",
+    "rd_dx_137_2",
+    "rd_dx_138_2",
+    "rd_dx_140_1",
+    "rd_dx_144_2",
+    "rd_dx_149_1",
+    "rd_dx_149_2",
+    "rd_dx_149_3",
+    "rd_dx_149_4",
+    "rd_dx_150_1",
+    "rd_dx_156_1",
+    "rd_dx_160_5",
+    "rd_dx_163_5",
+    "rd_dx_164_4",
+    "rd_dx_168_4",
+    "rd_dx_170_2",
+    "rd_dx_175_2",
+    "rd_dx_183_1",
+    "rd_dx_204_0",
+    "rd_dx_205_0",
+    "rd_dx_206_0",
+    "rd_dx_207_0",
+    "rd_dx_208_0",
+    "rd_dx_208_1",
+    "rd_dx_209_0"
+  ],
+  "effects": [
+    {
+      "asset": 3,
+      "roots": [
+        "rk_koopaBallS",
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_dossun",
+        "rk_pochaYogan",
+        "rk_pochaYoganS"
+      ]
+    },
+    {
+      "asset": 4,
+      "roots": []
+    },
+    {
+      "asset": 5,
+      "roots": [
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 6,
+      "roots": []
+    },
+    {
+      "asset": 7,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_choropuMoko1",
+        "rk_choropuMoko0",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 9,
+      "roots": []
+    },
+    {
+      "asset": 11,
+      "roots": [
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 14,
+      "roots": []
+    },
+    {
+      "asset": 17,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_woodbox",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 24,
+      "roots": []
+    },
+    {
+      "asset": 25,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_snowHDirt",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 26,
+      "roots": [
+        "rk_DKrockGC",
+        "rk_pochaYogan",
+        "rk_pochaYoganS"
+      ]
+    },
+    {
+      "asset": 27,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 29,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_s",
+        "rk_pgnSlider_s",
+        "rk_pgnSpin_m_l"
+      ]
+    },
+    {
+      "asset": 31,
+      "roots": [
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_flamePoleL",
+        "rk_dossun",
+        "rk_pochaYogan",
+        "rk_pochaYoganS",
+        "rk_weed",
+        "rk_koopaFire",
+        "rk_koopaFireL"
+      ]
+    },
+    {
+      "asset": 32,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 37,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_crabHide",
+        "rk_crabPocha",
+        "rk_crab",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 39,
+      "roots": [
+        "rk_dossun",
+        "rk_pochaYogan",
+        "rk_pochaYoganS"
+      ]
+    },
+    {
+      "asset": 40,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 42,
+      "roots": [
+        "rk_pgnSpin_s",
+        "rk_pgnSlider_s",
+        "rk_woodbox"
+      ]
+    },
+    {
+      "asset": 43,
+      "roots": [
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_dossun",
+        "rk_pochaYogan",
+        "rk_pochaYoganS"
+      ]
+    },
+    {
+      "asset": 45,
+      "roots": [
+        "rk_weed",
+        "rk_stone"
+      ]
+    },
+    {
+      "asset": 47,
+      "roots": [
+        "rk_pgnSpin_m_l",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 51,
+      "roots": [
+        "rk_dossun",
+        "rk_pochaYogan",
+        "rk_pochaYoganS"
+      ]
+    },
+    {
+      "asset": 53,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_mud",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 54,
+      "roots": [
+        "rk_dossun",
+        "rk_DKrockGC",
+        "rk_pochaYogan",
+        "rk_pochaYoganS",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 57,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 59,
+      "roots": [
+        "rk_sanbo",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 60,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_hanaSmk",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 61,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 63,
+      "roots": [
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 65,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_m_l",
+        "rk_hanaSmk"
+      ]
+    },
+    {
+      "asset": 66,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 67,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_dkCannon",
+        "rk_DKrockGC",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 68,
+      "roots": []
+    },
+    {
+      "asset": 69,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_steam",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 70,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_koopaBallS",
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_dossun",
+        "rk_pochaYogan",
+        "rk_pochaYoganS",
+        "rk_volcTail",
+        "rk_volcFire_L",
+        "rk_volcErupt",
+        "rk_volcBrk"
+      ]
+    },
+    {
+      "asset": 71,
+      "roots": [
+        "rk_entry"
+      ]
+    },
+    {
+      "asset": 73,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS"
+      ]
+    },
+    {
+      "asset": 75,
+      "roots": [
+        "rk_pgnSpin_m_l",
+        "rk_crabHide",
+        "rk_crabPocha",
+        "rk_crab",
+        "rk_weed",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 76,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_sanbo"
+      ]
+    },
+    {
+      "asset": 77,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_woodbox",
+        "rk_weed",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 78,
+      "roots": [
+        "rk_crabHide",
+        "rk_crabPocha",
+        "rk_crab",
+        "rk_DKrockGC",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 79,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 80,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_DKrockGC",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 81,
+      "roots": []
+    },
+    {
+      "asset": 85,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_choropuMoko1",
+        "rk_choropuMoko0",
+        "rk_weed",
+        "rk_flower"
+      ]
+    },
+    {
+      "asset": 86,
+      "roots": [
+        "rk_dossun",
+        "rk_pochaYogan",
+        "rk_pochaYoganS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 88,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 89,
+      "roots": [
+        "rk_choropuMoko1",
+        "rk_choropuMoko0",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 90,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 91,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_woodbox",
+        "rk_block",
+        "rk_steam",
+        "rk_alarm",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 92,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 93,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 94,
+      "roots": [
+        "rk_dkCannon",
+        "rk_dkCannonSnw",
+        "rk_snowHDirt",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 95,
+      "roots": [
+        "rk_truckChimSmkWCalc",
+        "rk_truckChimSmkW_A",
+        "rk_truckChimSmkW_B",
+        "rk_truckChimSmkW1T",
+        "rk_truckChimSmkW1TS"
+      ]
+    },
+    {
+      "asset": 96,
+      "roots": [
+        "rk_stoneTile"
+      ]
+    },
+    {
+      "asset": 97,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_epropeller",
+        "rk_epropellerS",
+        "rk_weed",
+        "rk_stone"
+      ]
+    },
+    {
+      "asset": 98,
+      "roots": [
+        "rk_dkCannon",
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_hanaSmk",
+        "rk_leaf_effect",
+        "rk_leaf_effectDash",
+        "rk_karehayamaS",
+        "rk_karehayama0S",
+        "rk_truckChimSmkWCalc",
+        "rk_truckChimSmkW_A",
+        "rk_truckChimSmkW_B",
+        "rk_truckChimSmkW1T",
+        "rk_truckChimSmkW1TS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 99,
+      "roots": [
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_pochaYogan",
+        "rk_pochaYoganS",
+        "rk_volcTail",
+        "rk_volcFire_L",
+        "rk_volcErupt",
+        "rk_volcBrk",
+        "rk_stoneVolc"
+      ]
+    },
+    {
+      "asset": 100,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_sanbo"
+      ]
+    },
+    {
+      "asset": 101,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 102,
+      "roots": [
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_koopaBallS",
+        "rk_dossun",
+        "rk_pochaYogan",
+        "rk_pochaYoganS",
+        "rk_weed",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 103,
+      "roots": [
+        "rk_StarRing",
+        "rk_entry"
+      ]
+    },
+    {
+      "asset": 104,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 105,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 107,
+      "roots": [
+        "rk_woodbox",
+        "rk_steam"
+      ]
+    },
+    {
+      "asset": 109,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 110,
+      "roots": [
+        "rk_dossun",
+        "rk_StarRing",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 111,
+      "roots": [
+        "rk_karehayamaS",
+        "rk_karehayama0S",
+        "rk_DKrockGC",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 112,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_karehayamaS",
+        "rk_karehayama0S",
+        "rk_truckChimSmkWCalc",
+        "rk_truckChimSmkW_A",
+        "rk_truckChimSmkW_B",
+        "rk_truckChimSmkW1T",
+        "rk_truckChimSmkW1TS",
+        "rk_woodbox",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 114,
+      "roots": [
+        "rk_StarRing",
+        "rk_steam"
+      ]
+    },
+    {
+      "asset": 116,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_crabHide",
+        "rk_crabPocha",
+        "rk_crab",
+        "rk_woodbox",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 118,
+      "roots": [
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_dossun",
+        "rk_pochaYogan",
+        "rk_pochaYoganS"
+      ]
+    },
+    {
+      "asset": 120,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 121,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS"
+      ]
+    },
+    {
+      "asset": 122,
+      "roots": [
+        "rk_snowHDirt",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 124,
+      "roots": [
+        "rk_sanbo",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 127,
+      "roots": [
+        "rk_dkCannon",
+        "rk_truckChimSmkWCalc",
+        "rk_truckChimSmkW_A",
+        "rk_truckChimSmkW_B",
+        "rk_truckChimSmkW1T",
+        "rk_truckChimSmkW1TS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 128,
+      "roots": [
+        "rk_StarRing",
+        "rk_woodbox",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 133,
+      "roots": [
+        "rk_pgnSpin_m_l"
+      ]
+    },
+    {
+      "asset": 139,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_s",
+        "rk_pgnSlider_s",
+        "rk_pgnSpin_m_l",
+        "rk_snowHDirt"
+      ]
+    },
+    {
+      "asset": 140,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_StarRing",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 142,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_s",
+        "rk_pgnSlider_s",
+        "rk_pgnSpin_m_l",
+        "rk_choropuMoko1",
+        "rk_choropuMoko0",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 143,
+      "roots": [
+        "rk_weed",
+        "rk_stone"
+      ]
+    },
+    {
+      "asset": 145,
+      "roots": [
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 146,
+      "roots": [
+        "rk_pgnSpin_m_l",
+        "rk_crabHide",
+        "rk_crabPocha",
+        "rk_crab",
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_weed",
+        "rk_snowRoad0",
+        "rk_snowRoad1",
+        "rk_stone"
+      ]
+    },
+    {
+      "asset": 147,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 148,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS"
+      ]
+    },
+    {
+      "asset": 149,
+      "roots": []
+    },
+    {
+      "asset": 150,
+      "roots": [
+        "rk_truckChimSmkWCalc",
+        "rk_truckChimSmkW_A",
+        "rk_truckChimSmkW_B",
+        "rk_truckChimSmkW1T",
+        "rk_truckChimSmkW1TS",
+        "rk_weed",
+        "rk_stone"
+      ]
+    },
+    {
+      "asset": 151,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_koopaBallS",
+        "rk_DKrockGC",
+        "rk_weed",
+        "rk_stoneTile"
+      ]
+    },
+    {
+      "asset": 152,
+      "roots": [
+        "rk_woodbox",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 153,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_woodbox",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 154,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_volcTail",
+        "rk_volcFire_L",
+        "rk_volcErupt",
+        "rk_volcBrk",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 155,
+      "roots": [
+        "rk_karehayamaS",
+        "rk_karehayama0S",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 156,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 157,
+      "roots": [
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_volcTail",
+        "rk_volcFire_L",
+        "rk_volcErupt",
+        "rk_volcBrk"
+      ]
+    },
+    {
+      "asset": 158,
+      "roots": []
+    },
+    {
+      "asset": 159,
+      "roots": [
+        "rk_dossun",
+        "rk_weed",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 161,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_dossun",
+        "rk_weed",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 162,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_karehayamaS",
+        "rk_karehayama0S"
+      ]
+    },
+    {
+      "asset": 166,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 171,
+      "roots": [
+        "rk_dkCannon",
+        "rk_karehayamaS",
+        "rk_karehayama0S",
+        "rk_DKrockGC",
+        "rk_weed",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 172,
+      "roots": [
+        "rk_weed",
+        "rk_stone"
+      ]
+    },
+    {
+      "asset": 173,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_dossun",
+        "rk_hanaSmk",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 174,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_truckChimSmkWCalc",
+        "rk_truckChimSmkW_A",
+        "rk_truckChimSmkW_B",
+        "rk_truckChimSmkW1T",
+        "rk_truckChimSmkW1TS",
+        "rk_weed",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 176,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_dossun"
+      ]
+    },
+    {
+      "asset": 177,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_m_l",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 179,
+      "roots": []
+    },
+    {
+      "asset": 180,
+      "roots": [
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 181,
+      "roots": []
+    },
+    {
+      "asset": 182,
+      "roots": [
+        "rk_dossun",
+        "rk_entry"
+      ]
+    },
+    {
+      "asset": 183,
+      "roots": [
+        "rk_dossun",
+        "rk_entry"
+      ]
+    },
+    {
+      "asset": 185,
+      "roots": []
+    },
+    {
+      "asset": 186,
+      "roots": [
+        "rk_dossun",
+        "rk_pochaYogan",
+        "rk_pochaYoganS",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 187,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_m_l",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 188,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_m_l",
+        "rk_snowRoad0",
+        "rk_snowRoad1",
+        "rk_stone"
+      ]
+    },
+    {
+      "asset": 189,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_truckChimSmkWCalc",
+        "rk_truckChimSmkW_A",
+        "rk_truckChimSmkW_B",
+        "rk_truckChimSmkW1T",
+        "rk_truckChimSmkW1TS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 190,
+      "roots": []
+    },
+    {
+      "asset": 191,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_crabHide",
+        "rk_crabPocha",
+        "rk_crab",
+        "rk_epropeller",
+        "rk_epropellerS",
+        "rk_choropuMoko1",
+        "rk_choropuMoko0"
+      ]
+    },
+    {
+      "asset": 192,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_woodbox"
+      ]
+    },
+    {
+      "asset": 193,
+      "roots": [
+        "rk_StarRing"
+      ]
+    },
+    {
+      "asset": 194,
+      "roots": [
+        "rk_karehayamaS",
+        "rk_karehayama0S"
+      ]
+    },
+    {
+      "asset": 195,
+      "roots": [
+        "rk_koopaFire",
+        "rk_koopaFireL",
+        "rk_dossun",
+        "rk_pochaYogan",
+        "rk_pochaYoganS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 196,
+      "roots": [
+        "rk_pochaYogan",
+        "rk_pochaYoganS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 198,
+      "roots": [
+        "rk_entry"
+      ]
+    },
+    {
+      "asset": 201,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_pochaYogan",
+        "rk_pochaYoganS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 203,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_m_l",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 204,
+      "roots": []
+    },
+    {
+      "asset": 205,
+      "roots": []
+    },
+    {
+      "asset": 206,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_s",
+        "rk_pgnSlider_s"
+      ]
+    },
+    {
+      "asset": 207,
+      "roots": [
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_pochaYogan",
+        "rk_pochaYoganS"
+      ]
+    },
+    {
+      "asset": 208,
+      "roots": []
+    },
+    {
+      "asset": 209,
+      "roots": []
+    },
+    {
+      "asset": 210,
+      "roots": []
+    },
+    {
+      "asset": 211,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 212,
+      "roots": []
+    },
+    {
+      "asset": 213,
+      "roots": [
+        "rk_pochaYogan",
+        "rk_pochaYoganS"
+      ]
+    },
+    {
+      "asset": 214,
+      "roots": []
+    },
+    {
+      "asset": 215,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 216,
+      "roots": []
+    },
+    {
+      "asset": 217,
+      "roots": []
+    },
+    {
+      "asset": 218,
+      "roots": []
+    },
+    {
+      "asset": 219,
+      "roots": []
+    },
+    {
+      "asset": 220,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 221,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_koopaBallS",
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_dossun",
+        "rk_pochaYogan",
+        "rk_pochaYoganS",
+        "rk_volcTail",
+        "rk_volcFire_L",
+        "rk_volcErupt",
+        "rk_volcBrk"
+      ]
+    },
+    {
+      "asset": 222,
+      "roots": [
+        "rk_entry"
+      ]
+    },
+    {
+      "asset": 223,
+      "roots": []
+    },
+    {
+      "asset": 224,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS"
+      ]
+    },
+    {
+      "asset": 225,
+      "roots": []
+    },
+    {
+      "asset": 226,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS"
+      ]
+    },
+    {
+      "asset": 227,
+      "roots": [
+        "rk_pochaYogan",
+        "rk_pochaYoganS"
+      ]
+    },
+    {
+      "asset": 228,
+      "roots": []
+    },
+    {
+      "asset": 229,
+      "roots": []
+    },
+    {
+      "asset": 230,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "W_rk_truckChimSmkW_A",
+        "W_rk_truckChimSmkW_B",
+        "W_rk_truckChimSmkW1T",
+        "W_rk_truckChimSmkW1TS"
+      ]
+    },
+    {
+      "asset": 231,
+      "roots": []
+    },
+    {
+      "asset": 232,
+      "roots": []
+    },
+    {
+      "asset": 233,
+      "roots": [
+        "rk_dossun",
+        "rk_qsandDossun"
+      ]
+    },
+    {
+      "asset": 234,
+      "roots": [
+        "rk_entry"
+      ]
+    },
+    {
+      "asset": 235,
+      "roots": [
+        "rk_choropuMoko1",
+        "rk_choropuMoko0",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 236,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 237,
+      "roots": [
+        "rk_StarRing",
+        "rk_entry"
+      ]
+    },
+    {
+      "asset": 238,
+      "roots": [
+        "rk_weed",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 239,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 240,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_s",
+        "rk_pgnSlider_s",
+        "rk_pgnSpin_m_l",
+        "rk_choropuMoko1",
+        "rk_choropuMoko0",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 241,
+      "roots": [
+        "rk_weed",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 242,
+      "roots": []
+    },
+    {
+      "asset": 243,
+      "roots": [
+        "rk_crabHide",
+        "rk_crabPocha",
+        "rk_crab",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 244,
+      "roots": []
+    },
+    {
+      "asset": 245,
+      "roots": []
+    },
+    {
+      "asset": 246,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 247,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 248,
+      "roots": []
+    },
+    {
+      "asset": 249,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 250,
+      "roots": [
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_dossun",
+        "rk_pochaYogan",
+        "rk_pochaYoganS"
+      ]
+    },
+    {
+      "asset": 251,
+      "roots": []
+    },
+    {
+      "asset": 252,
+      "roots": []
+    },
+    {
+      "asset": 253,
+      "roots": []
+    },
+    {
+      "asset": 254,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_choropuMoko1",
+        "rk_choropuMoko0",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 255,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_choropuMoko1",
+        "rk_choropuMoko0",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 256,
+      "roots": []
+    },
+    {
+      "asset": 257,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_crabHide",
+        "rk_crabPocha",
+        "rk_crab",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 258,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_s",
+        "rk_pgnSlider_s",
+        "rk_crabHide",
+        "rk_crabPocha",
+        "rk_crab",
+        "rk_weed",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 259,
+      "roots": [
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_dossun",
+        "rk_pochaYogan",
+        "rk_pochaYoganS"
+      ]
+    },
+    {
+      "asset": 260,
+      "roots": [
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_dossun",
+        "rk_pochaYogan",
+        "rk_pochaYoganS"
+      ]
+    },
+    {
+      "asset": 261,
+      "roots": [
+        "rk_koopaFire",
+        "rk_koopaFireL",
+        "rk_dossun",
+        "rk_pochaYogan",
+        "rk_pochaYoganS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 262,
+      "roots": []
+    },
+    {
+      "asset": 263,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_choropuMoko1",
+        "rk_choropuMoko0",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 264,
+      "roots": [
+        "rk_choropuMoko1",
+        "rk_choropuMoko0",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 265,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_crabHide",
+        "rk_crabPocha",
+        "rk_crab",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 266,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_s",
+        "rk_pgnSlider_s",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 267,
+      "roots": []
+    },
+    {
+      "asset": 268,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_s",
+        "rk_pgnSlider_s"
+      ]
+    },
+    {
+      "asset": 269,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_m_l",
+        "rk_snowHDirt"
+      ]
+    },
+    {
+      "asset": 270,
+      "roots": [
+        "rk_volcTail",
+        "rk_volcFire_L",
+        "rk_volcErupt",
+        "rk_volcBrk",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 271,
+      "roots": [
+        "rk_dossun"
+      ]
+    },
+    {
+      "asset": 272,
+      "roots": [
+        "rk_dossun",
+        "rk_entry"
+      ]
+    },
+    {
+      "asset": 273,
+      "roots": [
+        "rk_choropuMoko1",
+        "rk_choropuMoko0"
+      ]
+    },
+    {
+      "asset": 274,
+      "roots": [
+        "rk_choropuMoko1",
+        "rk_choropuMoko0"
+      ]
+    },
+    {
+      "asset": 275,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_crabHide",
+        "rk_crabPocha",
+        "rk_crab",
+        "rk_stone"
+      ]
+    },
+    {
+      "asset": 276,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_crabHide",
+        "rk_crabPocha",
+        "rk_crab",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 277,
+      "roots": [
+        "rk_stone"
+      ]
+    },
+    {
+      "asset": 278,
+      "roots": [
+        "rk_DKrockGC",
+        "rk_stone"
+      ]
+    },
+    {
+      "asset": 279,
+      "roots": [
+        "rk_sanbo"
+      ]
+    },
+    {
+      "asset": 280,
+      "roots": [
+        "rk_sanbo"
+      ]
+    },
+    {
+      "asset": 281,
+      "roots": [
+        "rk_pgnSpin_m_l"
+      ]
+    },
+    {
+      "asset": 282,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_snowHDirt",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 283,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS"
+      ]
+    },
+    {
+      "asset": 284,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_DKrockGC"
+      ]
+    },
+    {
+      "asset": 285,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 286,
+      "roots": []
+    },
+    {
+      "asset": 287,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 288,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_s",
+        "rk_pgnSlider_s",
+        "rk_pgnSpin_m_l"
+      ]
+    },
+    {
+      "asset": 289,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 290,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 291,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 292,
+      "roots": [
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_flamePoleL",
+        "rk_koopaFire",
+        "rk_koopaFireL",
+        "rk_dossun",
+        "rk_pochaYogan",
+        "rk_pochaYoganS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 293,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 294,
+      "roots": [
+        "rk_pgnSpin_s",
+        "rk_pgnSlider_s",
+        "rk_choropuMoko1",
+        "rk_choropuMoko0",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 295,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_dkCannon",
+        "rk_weed",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 296,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS"
+      ]
+    },
+    {
+      "asset": 297,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 298,
+      "roots": []
+    },
+    {
+      "asset": 299,
+      "roots": [
+        "rk_entry"
+      ]
+    },
+    {
+      "asset": 300,
+      "roots": [
+        "rk_entry"
+      ]
+    },
+    {
+      "asset": 301,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 302,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 303,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 304,
+      "roots": [
+        "rk_crabHide",
+        "rk_crabPocha",
+        "rk_crab",
+        "rk_weed",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 305,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 306,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_m_l",
+        "rk_weed",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 307,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 308,
+      "roots": [
+        "rk_dossun",
+        "rk_pochaYogan",
+        "rk_pochaYoganS"
+      ]
+    },
+    {
+      "asset": 309,
+      "roots": [
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_flamePoleL",
+        "rk_dossun",
+        "rk_pochaYogan",
+        "rk_pochaYoganS",
+        "rk_stone"
+      ]
+    },
+    {
+      "asset": 310,
+      "roots": [
+        "rk_dossun",
+        "rk_pochaYogan",
+        "rk_pochaYoganS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 311,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 312,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS"
+      ]
+    },
+    {
+      "asset": 313,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS"
+      ]
+    },
+    {
+      "asset": 314,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 315,
+      "roots": [
+        "rk_pgnSpin_s",
+        "rk_pgnSlider_s"
+      ]
+    },
+    {
+      "asset": 316,
+      "roots": [
+        "rk_dossun",
+        "rk_pochaYogan",
+        "rk_pochaYoganS"
+      ]
+    },
+    {
+      "asset": 317,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 318,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 319,
+      "roots": []
+    },
+    {
+      "asset": 320,
+      "roots": []
+    },
+    {
+      "asset": 321,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_crabHide",
+        "rk_crabPocha",
+        "rk_crab",
+        "rk_volcTail",
+        "rk_volcFire_L",
+        "rk_volcErupt",
+        "rk_volcBrk",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 322,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_crabHide",
+        "rk_crabPocha",
+        "rk_crab",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 323,
+      "roots": [
+        "rk_crabHide",
+        "rk_crabPocha",
+        "rk_crab",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 324,
+      "roots": []
+    },
+    {
+      "asset": 325,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_s",
+        "rk_pgnSlider_s",
+        "rk_pgnSpin_m_l",
+        "rk_choropuMoko1",
+        "rk_choropuMoko0"
+      ]
+    },
+    {
+      "asset": 326,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_s",
+        "rk_pgnSlider_s",
+        "rk_snowHDirt",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 327,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_s",
+        "rk_pgnSlider_s",
+        "rk_pgnSpin_m_l",
+        "rk_woodbox",
+        "rk_snowHDirt",
+        "rk_snowRoad0",
+        "rk_snowRoad1",
+        "rk_stone"
+      ]
+    },
+    {
+      "asset": 328,
+      "roots": [
+        "rk_snowHDirt"
+      ]
+    },
+    {
+      "asset": 329,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_woodbox"
+      ]
+    },
+    {
+      "asset": 330,
+      "roots": []
+    },
+    {
+      "asset": 331,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 332,
+      "roots": [
+        "rk_pgnSpin_s",
+        "rk_pgnSlider_s",
+        "rk_sanbo",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 333,
+      "roots": [
+        "rk_pgnSpin_s",
+        "rk_pgnSlider_s",
+        "rk_sanbo",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 334,
+      "roots": [
+        "rk_dossun",
+        "rk_pochaYogan",
+        "rk_pochaYoganS"
+      ]
+    },
+    {
+      "asset": 335,
+      "roots": [
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_dossun",
+        "rk_truckChimSmkWCalc",
+        "rk_truckChimSmkW_A",
+        "rk_truckChimSmkW_B",
+        "rk_truckChimSmkW1T",
+        "rk_truckChimSmkW1TS",
+        "rk_pochaYogan",
+        "rk_pochaYoganS"
+      ]
+    },
+    {
+      "asset": 336,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_truckChimSmkWCalc",
+        "rk_truckChimSmkW_A",
+        "rk_truckChimSmkW_B",
+        "rk_truckChimSmkW1T",
+        "rk_truckChimSmkW1TS",
+        "rk_volcTail",
+        "rk_volcFire_L",
+        "rk_volcErupt",
+        "rk_volcBrk",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 337,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_DKrockGC",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 338,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_dkCannon",
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_DKrockGC",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 339,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_stone"
+      ]
+    },
+    {
+      "asset": 340,
+      "roots": [
+        "rk_pgnSpin_s",
+        "rk_pgnSlider_s",
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_dossun",
+        "rk_pochaYogan",
+        "rk_pochaYoganS"
+      ]
+    },
+    {
+      "asset": 341,
+      "roots": [
+        "rk_entry",
+        "rk_epropeller",
+        "rk_epropellerS",
+        "rk_volcTail",
+        "rk_volcFire_L",
+        "rk_volcErupt",
+        "rk_volcBrk"
+      ]
+    },
+    {
+      "asset": 342,
+      "roots": [
+        "rk_entry"
+      ]
+    },
+    {
+      "asset": 343,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 344,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 345,
+      "roots": []
+    },
+    {
+      "asset": 346,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 347,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_sanbo",
+        "rk_karehayamaS"
+      ]
+    },
+    {
+      "asset": 348,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 349,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_epropeller",
+        "rk_epropellerS",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 350,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS"
+      ]
+    },
+    {
+      "asset": 351,
+      "roots": [
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 352,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_m_l",
+        "rk_steam",
+        "rk_weed",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 353,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_s",
+        "rk_pgnSlider_s",
+        "rk_pgnSpin_m_l",
+        "rk_crabHide",
+        "rk_crabPocha",
+        "rk_crab",
+        "rk_dossun",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 354,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 355,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_snowHDirt"
+      ]
+    },
+    {
+      "asset": 356,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_dkCannon",
+        "rk_DKrockGC",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 357,
+      "roots": [
+        "rk_entry"
+      ]
+    },
+    {
+      "asset": 358,
+      "roots": [
+        "rk_StarRing",
+        "rk_entry"
+      ]
+    },
+    {
+      "asset": 359,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 360,
+      "roots": []
+    },
+    {
+      "asset": 361,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS"
+      ]
+    },
+    {
+      "asset": 362,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS"
+      ]
+    },
+    {
+      "asset": 363,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_crabHide",
+        "rk_crabPocha",
+        "rk_crab"
+      ]
+    },
+    {
+      "asset": 364,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 365,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_m_l",
+        "rk_crabHide",
+        "rk_crabPocha",
+        "rk_crab",
+        "rk_weed",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 366,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_sanbo"
+      ]
+    },
+    {
+      "asset": 367,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_woodbox",
+        "rk_weed",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 368,
+      "roots": [
+        "rk_DKrockGC"
+      ]
+    },
+    {
+      "asset": 369,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 370,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 371,
+      "roots": [
+        "rk_DKrockGC",
+        "rk_snowHDirt",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 372,
+      "roots": [
+        "rk_epropeller",
+        "rk_epropellerS"
+      ]
+    },
+    {
+      "asset": 373,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed",
+        "rk_stone"
+      ]
+    },
+    {
+      "asset": 374,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 375,
+      "roots": [
+        "rk_volcTail",
+        "rk_volcFire_L",
+        "rk_volcErupt",
+        "rk_volcBrk",
+        "rk_woodbox",
+        "rk_choropuMoko1",
+        "rk_choropuMoko0"
+      ]
+    },
+    {
+      "asset": 376,
+      "roots": [
+        "rk_dkCannon",
+        "rk_karehayamaS",
+        "rk_karehayama0S",
+        "rk_volcTail",
+        "rk_volcFire_L",
+        "rk_volcErupt",
+        "rk_volcBrk",
+        "rk_woodbox",
+        "rk_choropuMoko1",
+        "rk_choropuMoko0"
+      ]
+    },
+    {
+      "asset": 377,
+      "roots": [
+        "rk_mud",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 378,
+      "roots": [
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 379,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_choropuMoko1",
+        "rk_choropuMoko0",
+        "rk_weed",
+        "rk_flower"
+      ]
+    },
+    {
+      "asset": 380,
+      "roots": []
+    },
+    {
+      "asset": 381,
+      "roots": [
+        "rk_StarRing",
+        "rk_entry",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 382,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 383,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 384,
+      "roots": [
+        "rk_choropuMoko1",
+        "rk_choropuMoko0",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 385,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 386,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_woodbox",
+        "rk_block",
+        "rk_steam",
+        "rk_alarm",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 387,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 388,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 389,
+      "roots": [
+        "rk_dkCannon",
+        "rk_dkCannonSnw",
+        "rk_snowHDirt",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 390,
+      "roots": [
+        "rk_truckChimSmkWCalc",
+        "rk_truckChimSmkW_A",
+        "rk_truckChimSmkW_B",
+        "rk_truckChimSmkW1T",
+        "rk_truckChimSmkW1TS"
+      ]
+    },
+    {
+      "asset": 391,
+      "roots": [
+        "rk_stoneTile"
+      ]
+    },
+    {
+      "asset": 392,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_epropeller",
+        "rk_epropellerS",
+        "rk_weed",
+        "rk_stone"
+      ]
+    },
+    {
+      "asset": 393,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_dkCannon",
+        "rk_hanaSmk",
+        "rk_leaf_effect",
+        "rk_leaf_effectDash",
+        "rk_karehayamaS",
+        "rk_karehayama0S",
+        "rk_truckChimSmkWCalc",
+        "rk_truckChimSmkW_A",
+        "rk_truckChimSmkW_B",
+        "rk_truckChimSmkW1T",
+        "rk_truckChimSmkW1TS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 394,
+      "roots": [
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_pochaYogan",
+        "rk_pochaYoganS",
+        "rk_volcTail",
+        "rk_volcFire_L",
+        "rk_volcErupt",
+        "rk_volcBrk",
+        "rk_stoneVolc"
+      ]
+    },
+    {
+      "asset": 395,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_sanbo"
+      ]
+    },
+    {
+      "asset": 396,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 397,
+      "roots": [
+        "rk_koopaBallS",
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_dossun",
+        "rk_pochaYogan",
+        "rk_pochaYoganS",
+        "rk_weed",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 398,
+      "roots": [
+        "rk_StarRing",
+        "rk_entry"
+      ]
+    },
+    {
+      "asset": 399,
+      "roots": [
+        "rk_StarRing",
+        "rk_entry"
+      ]
+    },
+    {
+      "asset": 400,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_s",
+        "rk_pgnSlider_s",
+        "rk_woodbox",
+        "rk_snowHDirt",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 401,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_s",
+        "rk_pgnSlider_s",
+        "rk_pgnSpin_m_l",
+        "rk_woodbox",
+        "rk_snowHDirt",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 402,
+      "roots": [
+        "rk_StarRing",
+        "rk_entry"
+      ]
+    },
+    {
+      "asset": 403,
+      "roots": [
+        "rk_entry"
+      ]
+    },
+    {
+      "asset": 404,
+      "roots": [
+        "rk_StarRing"
+      ]
+    },
+    {
+      "asset": 405,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 406,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_s",
+        "rk_pgnSlider_s",
+        "rk_pgnSpin_m_l",
+        "rk_choropuMoko1",
+        "rk_choropuMoko0",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 407,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_s",
+        "rk_pgnSlider_s",
+        "rk_pgnSpin_m_l",
+        "rk_karehayamaS",
+        "rk_karehayama0S",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 408,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_s",
+        "rk_pgnSlider_s",
+        "rk_pgnSpin_m_l",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 409,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_s",
+        "rk_pgnSlider_s",
+        "rk_pgnSpin_m_l",
+        "rk_choropuMoko1",
+        "rk_choropuMoko0",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 410,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_karehayamaS",
+        "rk_karehayama0S",
+        "rk_woodbox",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 411,
+      "roots": [
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_dossun",
+        "rk_pochaYogan",
+        "rk_pochaYoganS"
+      ]
+    },
+    {
+      "asset": 412,
+      "roots": [
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 413,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_s",
+        "rk_pgnSlider_s",
+        "rk_pgnSpin_m_l",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 414,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 415,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 416,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_hanaSmk",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 417,
+      "roots": []
+    },
+    {
+      "asset": 418,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_steam",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 419,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 420,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_crabHide",
+        "rk_crabPocha",
+        "rk_crab",
+        "rk_weed",
+        "rk_stone"
+      ]
+    },
+    {
+      "asset": 421,
+      "roots": [
+        "rk_woodbox",
+        "rk_steam"
+      ]
+    },
+    {
+      "asset": 422,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_woodbox",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 423,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 424,
+      "roots": [
+        "rk_karehayamaS",
+        "rk_karehayama0S",
+        "rk_DKrockGC",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 425,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_karehayamaS",
+        "rk_karehayama0S",
+        "rk_truckChimSmkWCalc",
+        "rk_truckChimSmkW_A",
+        "rk_truckChimSmkW_B",
+        "rk_truckChimSmkW1T",
+        "rk_truckChimSmkW1TS",
+        "rk_woodbox",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 426,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_crabHide",
+        "rk_crabPocha",
+        "rk_crab",
+        "rk_woodbox",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 427,
+      "roots": [
+        "rk_StarRing",
+        "rk_steam"
+      ]
+    },
+    {
+      "asset": 428,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_DKrockGC",
+        "rk_weed",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 429,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_crabHide",
+        "rk_crabPocha",
+        "rk_crab",
+        "rk_woodbox",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 430,
+      "roots": [
+        "rk_dkCannon",
+        "rk_dkCannonSnw",
+        "rk_dossun",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 431,
+      "roots": [
+        "rk_sanbo",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 432,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_woodbox",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 433,
+      "roots": [
+        "rk_dossun",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 434,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_snowRoad0",
+        "rk_snowRoad1",
+        "rk_stone"
+      ]
+    },
+    {
+      "asset": 435,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_steam",
+        "rk_stoneTile"
+      ]
+    },
+    {
+      "asset": 436,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_dkCannon",
+        "rk_dkCannonSnw",
+        "rk_snowHDirt",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 437,
+      "roots": [
+        "rk_dkCannon"
+      ]
+    },
+    {
+      "asset": 438,
+      "roots": [
+        "rk_koopaBallS",
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_flamePoleL",
+        "rk_koopaFire",
+        "rk_koopaFireL",
+        "rk_DKrockGC",
+        "rk_pochaYogan",
+        "rk_pochaYoganS"
+      ]
+    },
+    {
+      "asset": 439,
+      "roots": [
+        "rk_entry",
+        "rk_stone"
+      ]
+    },
+    {
+      "asset": 440,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 441,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 442,
+      "roots": [
+        "rk_stone"
+      ]
+    },
+    {
+      "asset": 443,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_s",
+        "rk_pgnSlider_s",
+        "rk_pgnSpin_m_l",
+        "rk_snowHDirt"
+      ]
+    },
+    {
+      "asset": 444,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_hanaSmk",
+        "rk_truckChimSmkWCalc",
+        "rk_truckChimSmkW_A",
+        "rk_truckChimSmkW_B",
+        "rk_truckChimSmkW1T",
+        "rk_truckChimSmkW1TS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 445,
+      "roots": []
+    },
+    {
+      "asset": 446,
+      "roots": [
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 447,
+      "roots": [
+        "rk_pgnSpin_m_l",
+        "rk_crabHide",
+        "rk_crabPocha",
+        "rk_crab",
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_weed",
+        "rk_snowRoad0",
+        "rk_snowRoad1",
+        "rk_stone"
+      ]
+    },
+    {
+      "asset": 448,
+      "roots": [
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_weed",
+        "rk_stone"
+      ]
+    },
+    {
+      "asset": 449,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 450,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_karehayamaS",
+        "rk_karehayama0S"
+      ]
+    },
+    {
+      "asset": 451,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 452,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_dkCannon",
+        "rk_dkCannonSnw",
+        "rk_weed",
+        "rk_snowHDirt",
+        "rk_snowRoad0",
+        "rk_snowRoad1",
+        "rk_stone"
+      ]
+    },
+    {
+      "asset": 453,
+      "roots": []
+    },
+    {
+      "asset": 454,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_dossun",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 455,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_woodbox"
+      ]
+    },
+    {
+      "asset": 456,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 457,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_s",
+        "rk_pgnSlider_s",
+        "rk_flamePole",
+        "rk_flamePoleFoot"
+      ]
+    },
+    {
+      "asset": 458,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 459,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_choropuMoko1",
+        "rk_choropuMoko0",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 460,
+      "roots": []
+    },
+    {
+      "asset": 461,
+      "roots": [
+        "rk_dossun",
+        "rk_pochaYogan",
+        "rk_pochaYoganS",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 462,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_dossun"
+      ]
+    },
+    {
+      "asset": 463,
+      "roots": [
+        "rk_dkCannon",
+        "rk_weed",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 464,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_m_l",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 465,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_truckChimSmkWCalc",
+        "rk_truckChimSmkW_A",
+        "rk_truckChimSmkW_B",
+        "rk_truckChimSmkW1T",
+        "rk_truckChimSmkW1TS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 466,
+      "roots": []
+    },
+    {
+      "asset": 467,
+      "roots": []
+    },
+    {
+      "asset": 468,
+      "roots": [
+        "rk_alarm"
+      ]
+    },
+    {
+      "asset": 469,
+      "roots": []
+    },
+    {
+      "asset": 470,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_pochaYogan",
+        "rk_pochaYoganS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 471,
+      "roots": [
+        "rk_koopaBallS",
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_koopaFire",
+        "rk_koopaFireL",
+        "rk_dossun",
+        "rk_pochaYogan",
+        "rk_pochaYoganS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 472,
+      "roots": [
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_weed",
+        "rk_stone"
+      ]
+    },
+    {
+      "asset": 473,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_dossun",
+        "rk_weed",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 474,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_karehayamaS",
+        "rk_karehayama0S"
+      ]
+    },
+    {
+      "asset": 475,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 476,
+      "roots": [
+        "rk_sanbo"
+      ]
+    },
+    {
+      "asset": 477,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_dossun",
+        "rk_weed",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 478,
+      "roots": [
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_weed",
+        "rk_stone"
+      ]
+    },
+    {
+      "asset": 479,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_dossun",
+        "rk_weed",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 480,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_karehayamaS",
+        "rk_karehayama0S"
+      ]
+    },
+    {
+      "asset": 481,
+      "roots": [
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 482,
+      "roots": [
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_weed",
+        "rk_stone"
+      ]
+    },
+    {
+      "asset": 483,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 484,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_dkCannon",
+        "rk_dkCannonSnw",
+        "rk_weed",
+        "rk_snowHDirt",
+        "rk_snowRoad0",
+        "rk_snowRoad1",
+        "rk_stone"
+      ]
+    },
+    {
+      "asset": 485,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_dkCannon",
+        "rk_dkCannonSnw",
+        "rk_weed",
+        "rk_snowHDirt",
+        "rk_snowRoad0",
+        "rk_snowRoad1",
+        "rk_stone"
+      ]
+    },
+    {
+      "asset": 486,
+      "roots": [
+        "rk_weed",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 487,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_dossun",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 488,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 489,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_dossun",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 490,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 491,
+      "roots": [
+        "rk_choropuMoko1",
+        "rk_choropuMoko0"
+      ]
+    },
+    {
+      "asset": 492,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_choropuMoko1",
+        "rk_choropuMoko0",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 493,
+      "roots": [
+        "rk_crabHide",
+        "rk_crabPocha",
+        "rk_crab",
+        "rk_woodbox",
+        "rk_weed",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 494,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_dossun"
+      ]
+    },
+    {
+      "asset": 495,
+      "roots": [
+        "rk_dossun",
+        "rk_karehayamaS",
+        "rk_karehayama0S",
+        "rk_DKrockGC",
+        "rk_weed",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 496,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_dossun"
+      ]
+    },
+    {
+      "asset": 497,
+      "roots": [
+        "rk_dossun",
+        "rk_weed",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 498,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_dossun",
+        "rk_weed",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 499,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 500,
+      "roots": [
+        "rk_dkCannon",
+        "rk_karehayamaS",
+        "rk_karehayama0S",
+        "rk_DKrockGC",
+        "rk_weed",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 505,
+      "roots": []
+    },
+    {
+      "asset": 506,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 507,
+      "roots": [
+        "rk_karehayamaS",
+        "rk_karehayama0S",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 508,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_hanaSmk",
+        "rk_DKrockGC",
+        "rk_weed",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 509,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 510,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 501,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 502,
+      "roots": [
+        "rk_weed",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 503,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 504,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 511,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 600,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 601,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 602,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_woodbox",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 603,
+      "roots": [
+        "rk_truckChimSmkWCalc",
+        "rk_truckChimSmkW_A",
+        "rk_truckChimSmkW_B",
+        "rk_truckChimSmkW1T",
+        "rk_truckChimSmkW1TS"
+      ]
+    },
+    {
+      "asset": 604,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 605,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS"
+      ]
+    },
+    {
+      "asset": 606,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS"
+      ]
+    },
+    {
+      "asset": 607,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_dkCannon",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 608,
+      "roots": [
+        "rk_dossun",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 610,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_woodbox",
+        "rk_weed",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 611,
+      "roots": [
+        "rk_snowHDirt",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 612,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_pgnSpin_m_l",
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_dossun",
+        "rk_sanbo",
+        "rk_weed",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 613,
+      "roots": [
+        "rk_koopaBallS",
+        "rk_flamePole",
+        "rk_flamePoleFoot",
+        "rk_DKrockGC",
+        "rk_pochaYogan",
+        "rk_pochaYoganS",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 614,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 615,
+      "roots": []
+    },
+    {
+      "asset": 617,
+      "roots": [
+        "rk_woodbox",
+        "rk_weed",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 619,
+      "roots": [
+        "rk_weed",
+        "rk_snowRoad0",
+        "rk_snowRoad1"
+      ]
+    },
+    {
+      "asset": 620,
+      "roots": [
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 621,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed",
+        "rk_stone"
+      ]
+    },
+    {
+      "asset": 622,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 623,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_weed"
+      ]
+    },
+    {
+      "asset": 624,
+      "roots": [
+        "rk_weed",
+        "rk_stone"
+      ]
+    },
+    {
+      "asset": 625,
+      "roots": [
+        "rk_pochaWater",
+        "rk_pochaWaterS",
+        "rk_dkCannon",
+        "rk_hanaSmk",
+        "rk_leaf_effect",
+        "rk_leaf_effectDash",
+        "rk_karehayamaS",
+        "rk_karehayama0S",
+        "rk_truckChimSmkWCalc",
+        "rk_truckChimSmkW_A",
+        "rk_truckChimSmkW_B",
+        "rk_truckChimSmkW1T",
+        "rk_truckChimSmkW1TS",
+        "rk_mud"
+      ]
+    },
+    {
+      "asset": 626,
+      "roots": [
+        "rk_dossun",
+        "rk_entry"
+      ]
+    }
+  ]
+}

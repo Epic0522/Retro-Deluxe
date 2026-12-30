@@ -3,9 +3,7 @@
 import json
 import re
 from pathlib import Path
-from cook_retro_deluxe import entries
 from course_catalog import ROOT
-from import_courses import kmp_database
 
 ROUTE_LABELS = {
     'dx:149:0': 'Rooftops', 'dx:149:1': 'Beachfront', 'dx:149:2': 'Pier',
@@ -69,8 +67,12 @@ def race_cup_pages(rows):
 
 
 def main():
-    rows = entries()
+    from cook_retro_deluxe import entries
     profile = json.loads((ROOT / 'project/deluxe-official-catalog.json').read_text())
+    emit(profile, entries(), ROOT / 'include/mkw')
+
+
+def emit(profile, rows, output, sky_keys=None):
     race_count = sum(e['category'] != 'bt' and not e['variant'] for e in rows)
     battle_count = sum(e['category'] == 'bt' and not e['variant'] for e in rows)
     cup_pages = race_cup_pages(rows)
@@ -125,7 +127,7 @@ def main():
         original = base[e['category'], e['index']]
         fields = [quote(course_display_name(e)), f"static_cast<Kinoko::Course>({e['native_slot']})",
                   quote('Race/Course/' + e['content'] + '.szs'), quote('models/' + e['content'] + '.list'),
-                  quote('models/' + e['content'] + '_sky.list') if (folder / 'vrcorn_model.brres').is_file() else '""',
+                  quote('models/' + e['content'] + '_sky.list') if (e['content'] in sky_keys if sky_keys is not None else (folder / 'vrcorn_model.brres').is_file()) else '""',
                   quote(cup), 'true' if e.get('selectable', True) else 'false', 'false', quote(e['content']), str(e['music_slot']), str(original), str(e['variant']),
                   'true' if e['category'] == 'bt' else 'false',quote(music(e)),quote(music(e,True)),str(e.get('variant_type',1)),str(e['asset_index'])]
         lines.append('{' + ','.join(fields) + '},')
@@ -231,7 +233,7 @@ inline bool variantAllowed(unsigned base,unsigned variant,unsigned mask){
     else:
         helpers = helpers.replace('    @TIME_TRIAL_FILTER@\n','')
     lines.insert(-2, helpers)
-    (ROOT / 'include/mkw/course_catalog.hpp').write_text('\n'.join(lines))
+    (output / 'course_catalog.hpp').write_text('\n'.join(lines))
     native_courses = [-1]*32
     for e in rows:
         if 'stock_course' in e:
@@ -239,7 +241,7 @@ inline bool variantAllowed(unsigned base,unsigned variant,unsigned mask){
             assert 0<=slot<32 and native_courses[slot]==-1
             native_courses[slot]=e['runtime_index']
     assert all(i>=0 for i in native_courses), 'All original courses need an identity-preserving save route'
-    (ROOT/'include/mkw/rd_native_save_courses.hpp').write_text(
+    (output/'rd_native_save_courses.hpp').write_text(
         '#pragma once\nnamespace mkw {\ninline constexpr unsigned NativeSaveCourses[]={'+
         ','.join(map(str,native_courses))+'};\n}\n')
     print('Catalog', len(rows))
